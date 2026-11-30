@@ -2271,3 +2271,31 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .included-list, .v2 .option-list { padding: 20px; }
   .v2 .hero-visual img { max-height: 420px; object-fit: cover; width: 100%; }
 }
+
+/* ---------- 仕上げ：バッジ・価格・階層（2026-11-30 v5） ---------- */
+.v2 .status-dot { background: #0a9d74; box-shadow: 0 0 0 4px rgba(10, 157, 116, 0.18); width: 9px; height: 9px; }
+.v2 .status-badge { font-size: 0.95rem; font-weight: 600; padding: 8px 18px; }
+.v2 .price-value { font-size: 1.3rem; font-weight: 700; color: var(--accent); }
+.v2 .price-list li { padding: 16px 28px; align-items: center; }
+.v2 .trust-desc { margin-top: 0; min-height: 5.7em; }
+.v2 .price-label { min-height: 2.6em; }
+.v2 .about-name { font-size: 1.6rem; }
+.v2 .note { font-size: 0.9rem; color: #6b665e; }
+.v2 .flow-steps span:not(:last-child)::after { color: var(--accent); font-weight: 700; font-size: 1.05rem; }
+.footer-nav a { padding: 0.2rem 0.55rem; }
+.footer-nav a:not(:last-child)::after { margin-left: 0; }
+
+/* ---------- スマホ最適化：表示サイズを全体に一回り小さく（2026-11-30 v6） ---------- */
+@media (max-width: 768px) {
+  .v2 h1 { font-size: 1.5rem; }
+  .v2 h2 { font-size: 1.08rem; }
+  .v2 .section-title { font-size: 1.3rem; }
+  .v2 .contact-lead { font-size: 0.98rem; }
+  .v2 .hero-visual img { max-height: 320px; }
+  .v2 .about-visual { max-width: 240px; }
+  .v2 .about-name { font-size: 1.4rem; }
+  .v2 .price-image { padding-bottom: 62%; }
+  .v2 .price-value { font-size: 1.12rem; }
+  .v2 .trust-main { font-size: 1.02rem; }
+  .v2 .gallery-item img { max-height: 320px; }
+}
