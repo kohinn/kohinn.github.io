@@ -2299,3 +2299,21 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .trust-main { font-size: 1.02rem; }
   .v2 .gallery-item img { max-height: 320px; }
 }
+
+/* ---------- スマホ最適化2：間隔を寄せて視認性を上げる（2026-11-30 v7） ---------- */
+@media (max-width: 768px) {
+  .v2 .works, .v2 .trust, .v2 .home-price { padding-top: 32px; padding-bottom: 32px; }
+  .v2 h2 { margin: 26px 0 10px; }
+  .v2 .section-contact h2 { margin: 30px 0 10px; }
+  .v2 .section-title { font-size: 1.22rem; }
+  .v2 .section-head { margin-bottom: 18px; }
+  .v2 .trust-cards { gap: 12px; }
+  .v2 .trust-card { padding: 18px 16px; }
+  .v2 .price-cards { gap: 14px; }
+  .v2 .price-list li { padding: 11px 16px; }
+  .v2 .price-name { font-size: 1rem; }
+  .v2 .option-list li, .v2 .included-list li { padding: 11px 0; }
+  .v2 .ask-card { padding: 20px 18px; margin: 30px 0 4px; }
+  .v2 main p, .v2 main li { line-height: 1.68; }
+  html[lang="ja"] .v2 main p, html[lang="ja"] .v2 main li { line-height: 1.8; }
+}
