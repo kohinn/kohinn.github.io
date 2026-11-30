@@ -2192,3 +2192,15 @@ body.menu-open .header-nav {
 @media (max-width: 480px) { .v2 .contact-actions .btn { width: 100%; text-align: center; } }
 .v2 .price-card .price-label { font-size: 1rem; font-weight: 700; color: var(--color-text); margin-top: 10px; }
 .v2 .price-use { font-weight: 500; color: var(--color-muted); font-size: 0.88rem; }
+.v2 .contact-record { text-align: center; margin: -8px 0 20px; font-size: 0.9rem; font-weight: 700; color: var(--accent); }
+.v2 .about-record { margin: 14px 0 0; font-size: 0.9rem; font-weight: 700; color: var(--accent); }
+
+/* Selected が5枚のとき、最後の段を中央に寄せる */
+@media (min-width: 769px) {
+  .v2 .works-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
+  .v2 .works-grid:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
+  .v2 .works-grid:has(> :nth-child(5):last-child) > :nth-child(4) { grid-column: 2 / span 2; }
+}
+@media (max-width: 768px) and (min-width: 481px) {
+  .v2 .works-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); justify-self: center; }
+}
