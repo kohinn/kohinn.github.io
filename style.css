@@ -2351,3 +2351,7 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .hero-visual { max-width: 300px; justify-self: center; }
   .v2 .works, .v2 .trust, .v2 .home-price { padding-top: 28px; padding-bottom: 28px; }
 }
+
+/* ---------- About：実績まわりの余白を広げる（2026-11-30 v11） ---------- */
+.v2 .record-title { margin-top: 2.4em; margin-bottom: 0.7em; }
+.v2 .record-list { line-height: 2; margin-bottom: 0.5em; }
