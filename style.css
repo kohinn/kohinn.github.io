@@ -2204,3 +2204,5 @@ body.menu-open .header-nav {
 .v2 .lang a { color: var(--color-text); }
 .v2 .price-note { font-size: 0.95rem; }
 .v2 .price-use-line { display: block; margin-top: 2px; font-size: 0.85rem; font-weight: 400; line-height: 1.6; color: var(--color-muted); }
+
+.v2 .record-title { font-size: 1rem; margin: 1.4em 0 0.5em; }
