@@ -584,7 +584,7 @@ body.menu-open .header-nav {
 .footer-nav a:not(:last-child)::after {
   content: "・";
   margin-left: 0.6rem;
-  color: var(--color-border);
+  color: var(--color-muted);
 }
 
 .footer-follow {
@@ -630,7 +630,7 @@ body.menu-open .header-nav {
 
 .footer-copy {
   margin-top: 1rem;
-  color: #999;
+  color: #767676;
   font-size: 0.85rem;
 }
 
@@ -902,7 +902,7 @@ body.menu-open .header-nav {
 }
 
 .price-desc {
-  font-size: 0.76rem;
+  font-size: 0.85rem;
   color: var(--color-muted);
   margin: 0;
   line-height: 1.4;
@@ -2195,16 +2195,12 @@ body.menu-open .header-nav {
 .v2 .contact-record { text-align: center; margin: -8px 0 20px; font-size: 0.9rem; font-weight: 700; color: var(--accent); }
 .v2 .about-record { margin: 14px 0 0; font-size: 0.9rem; font-weight: 700; color: var(--accent); }
 
-/* Selected が5枚のとき、最後の段を中央に寄せる */
-@media (min-width: 769px) {
-  .v2 .works-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
-  .v2 .works-grid:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
-  .v2 .works-grid:has(> :nth-child(5):last-child) > :nth-child(4) { grid-column: 2 / span 2; }
-}
-@media (max-width: 768px) and (min-width: 481px) {
-  .v2 .works-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); justify-self: center; }
-}
 .v2 .record-fold { margin-top: 14px; border-top: 0; padding-top: 0; }
 .v2 .record-fold summary { font-size: 0.9rem; color: var(--accent); }
 .v2 .record-list { list-style: none; margin: 6px 0 0; padding: 0; line-height: 1.9; font-size: 0.92rem; }
 .v2 .record-year { display: inline-block; min-width: 4.5em; font-weight: 700; margin-right: 6px; }
+
+/* ---------- 可読性まわりの調整（2026-11-30） ---------- */
+.v2 .lang a { color: var(--color-text); }
+.v2 .price-note { font-size: 0.95rem; }
+.v2 .price-use-line { display: block; margin-top: 2px; font-size: 0.85rem; font-weight: 400; line-height: 1.6; color: var(--color-muted); }
