@@ -2206,3 +2206,26 @@ body.menu-open .header-nav {
 .v2 .price-use-line { display: block; margin-top: 2px; font-size: 0.85rem; font-weight: 400; line-height: 1.6; color: var(--color-muted); }
 
 .v2 .record-title { font-size: 1rem; margin: 1.4em 0 0.5em; }
+
+/* ---------- 磨き込み：配置・幅・余白の統一（2026-11-30 v3） ---------- */
+.v2 .home-price { max-width: 1160px; }
+.v2 .works, .v2 .trust, .v2 .home-price { padding-top: 56px; padding-bottom: 56px; }
+.v2 .about-cta { max-width: 880px; margin-left: auto; margin-right: auto; width: 100%; }
+.v2 .trust-card { display: flex; flex-direction: column; }
+.v2 .trust-desc { margin-top: auto; padding-top: 6px; }
+.v2 .price-card { display: flex; flex-direction: column; }
+.v2 .price-desc { margin-top: auto; padding-top: 8px; }
+.v2 .section-contact h2 { font-size: 1.3rem; margin: 56px 0 14px; text-align: left; }
+.v2 .section-contact > h2:first-of-type { margin-top: 40px; }
+.v2 .section-contact .contact-sub { text-align: left; }
+.v2 .flow-steps span { flex: 1 1 0; text-align: center; }
+.v2 .flow-steps span:not(:last-child)::after { color: var(--color-muted); }
+.v2 .contact-form input, .v2 .contact-form textarea { font-family: inherit; }
+.v2 .contact-submit { display: block; margin: 1.3rem auto 0; font-size: 1rem; padding: 0.85rem 2.4rem; border-radius: 999px; }
+.v2 .header-nav a.active { color: var(--color-text); font-weight: 600; }
+.v2 .lang a.active { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.footer-nav a { padding: 0.2rem 0.35rem; }
+.footer-nav a:not(:last-child)::after { margin-left: 0.35rem; }
+.v2 .about-links a { min-width: 104px; text-align: center; }
+.v2 .record-year { min-width: 3.4em; }
+.v2 .gallery-item img { object-position: center 15%; }
