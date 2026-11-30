@@ -2332,3 +2332,22 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
 @media (max-width: 768px) {
   .v2 .hero-visual img { max-height: none; }
 }
+
+/* ---------- 文字サイズの統一＋項目の長さ調整（2026-11-30 v10） ---------- */
+.v2 h1 { font-size: 1.75rem; }
+.v2 .section-title { font-size: 1.45rem; }
+.v2 h2, .v2 .section-contact h2 { font-size: 1.2rem; }
+.v2 .about-name { font-size: 1.5rem; }
+.v2 .trust-main { font-size: 1.12rem; }
+.v2 .price-label { font-size: 1.05rem; }
+.v2 .hero-visual { max-width: 400px; justify-self: end; width: 100%; }
+@media (max-width: 768px) {
+  .v2 h1 { font-size: 1.45rem; }
+  .v2 .section-title { font-size: 1.2rem; }
+  .v2 h2, .v2 .section-contact h2 { font-size: 1.08rem; }
+  .v2 .about-name { font-size: 1.3rem; }
+  .v2 .trust-main { font-size: 1.02rem; }
+  .v2 .trust-desc { min-height: 0; }
+  .v2 .hero-visual { max-width: 300px; justify-self: center; }
+  .v2 .works, .v2 .trust, .v2 .home-price { padding-top: 28px; padding-bottom: 28px; }
+}
