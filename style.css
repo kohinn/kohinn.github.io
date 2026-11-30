@@ -2326,3 +2326,9 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .price-card .price-desc { margin-top: 8px; }
   .v2 .price-label { min-height: 0; }
 }
+
+/* ---------- ヒーロー画像（エマ）を切らずに全体表示（2026-11-30 v9） ---------- */
+.v2 .hero-visual { aspect-ratio: 1100 / 1760; }
+@media (max-width: 768px) {
+  .v2 .hero-visual img { max-height: none; }
+}
