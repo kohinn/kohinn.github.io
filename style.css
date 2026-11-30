@@ -2171,3 +2171,24 @@ body.menu-open .header-nav {
     transform: none;
   }
 }
+
+/* =========================
+   Contact (簡易版・2026-11)
+========================= */
+.v2 .contact-lead { font-size: 1.05rem; line-height: 1.9; text-align: center; margin: 0 0 24px; }
+.v2 .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 12px; }
+.v2 .contact-actions .btn { cursor: pointer; font-family: inherit; }
+.v2 .contact-sub { text-align: center; font-size: 0.9rem; color: var(--color-muted, #6b665e); margin: 8px 0 24px; }
+.v2 .price-cards { grid-template-columns: repeat(3, 1fr); max-width: none; }
+.v2 .price-use { font-weight: 700; margin: 6px 0 2px; font-size: 0.95rem; }
+.v2 .price-card .price-desc { margin: 0; font-size: 0.85rem; }
+.v2 .included-list, .v2 .ask-list { margin: 8px 0 16px; padding-left: 1.4em; line-height: 1.9; }
+.v2 .included-list { list-style: "✓ "; }
+.v2 .fold { margin-top: 40px; border-top: 1px solid #e3dfd6; padding-top: 16px; }
+.v2 .fold summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.v2 .fold-body h3 { font-size: 0.95rem; margin: 18px 0 6px; }
+.v2 .fold-body ul { margin: 0 0 8px; padding-left: 1.3em; line-height: 1.8; }
+@media (max-width: 768px) { .v2 .price-cards { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .v2 .contact-actions .btn { width: 100%; text-align: center; } }
+.v2 .price-card .price-label { font-size: 1rem; font-weight: 700; color: var(--color-text); margin-top: 10px; }
+.v2 .price-use { font-weight: 500; color: var(--color-muted); font-size: 0.88rem; }
