@@ -2229,3 +2229,45 @@ body.menu-open .header-nav {
 .v2 .about-links a { min-width: 104px; text-align: center; }
 .v2 .record-year { min-width: 3.4em; }
 .v2 .gallery-item img { object-position: center 15%; }
+
+/* ---------- 読みやすさとスマホ対応（2026-11-30 v4） ---------- */
+.v2 main p, .v2 main li { line-height: 1.9; }
+html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
+.v2 .section-title, .v2 .section-contact h2, .v2 .about-h2 { font-weight: 700; }
+.v2 .works, .v2 .trust, .v2 .home-price { padding-top: 80px; padding-bottom: 80px; }
+.v2 .trust-card { padding: 32px 28px; }
+.v2 .price-card { padding: 28px; }
+.v2 .included-list, .v2 .option-list, .v2 .ask-card, .v2 .about-block, .v2 .fold {
+  background: var(--surface);
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(60, 50, 30, 0.05);
+}
+.v2 .included-list, .v2 .option-list { padding: 24px 28px; }
+.v2 .ask-card { padding: 28px 32px; margin: 56px 0 8px; }
+.v2 .ask-card h2 { margin-top: 0; }
+.v2 .about-block { padding: 28px 32px; }
+.v2 .fold { padding: 20px 28px; }
+.v2 .price-list { border: none; box-shadow: 0 8px 24px rgba(60, 50, 30, 0.05); }
+.v2 .price-list li + li, .v2 .option-list li + li { border-top: none; }
+.v2 .price-list li { padding: 20px 28px; }
+.v2 .option-list li { padding: 16px 0; }
+.v2 .contact-form input { min-height: 52px; font-size: 16px; padding: 14px 16px; }
+.v2 .contact-form textarea { font-size: 16px; padding: 14px 16px; }
+
+@media (max-width: 768px) {
+  .v2 .works, .v2 .trust, .v2 .home-price { padding-top: 56px; padding-bottom: 56px; }
+  .v2 .btn { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; }
+  .v2 .hero-actions .btn, .v2 .contact-actions .btn { width: 100%; }
+  .v2 .flow-steps { flex-wrap: wrap; overflow-x: visible; }
+  .v2 .flow-steps span { flex: 1 1 40%; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+  .v2 .filter-tabs button { min-height: 44px; padding: 10px 18px; }
+  .v2 .lang a { display: inline-block; padding: 10px 4px; }
+  .footer-nav a { display: inline-block; padding: 10px 6px; }
+  .v2 .about-links a { padding: 10px 18px; }
+  .v2 .contact-form textarea { min-height: 120px; }
+  .v2 .price-card, .v2 .trust-card { padding: 24px 20px; }
+  .v2 .ask-card, .v2 .about-block { padding: 24px 20px; }
+  .v2 .included-list, .v2 .option-list { padding: 20px; }
+  .v2 .hero-visual img { max-height: 420px; object-fit: cover; width: 100%; }
+}
