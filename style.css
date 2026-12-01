@@ -2382,3 +2382,21 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
 @media (max-width: 768px) {
   .v2 .about-intro { grid-template-columns: 1fr 104px; grid-template-areas: "text visual"; }
 }
+
+/* ---------- Contact開閉式（スマホのみ）＋料金カード詰め＋About統合レイアウト（2026-12-01 v15） ---------- */
+.v2 .sp-fold-btn { display: none; }
+.v2 .about-intro { align-items: start; }
+.v2 .about-block .record-title { margin-top: 0; }
+@media (max-width: 768px) {
+  .v2 .price-card { grid-template-columns: 96px 1fr; grid-template-rows: auto auto auto auto 1fr; align-content: start; padding: 12px; }
+  .v2 .price-cards { gap: 10px; }
+  .v2 .sp-fold-btn { display: block; width: 100%; padding: 14px 30px 14px 4px; background: none; border: none; font: inherit; font-size: 1.05rem; font-weight: 700; text-align: left; color: var(--color-text); cursor: pointer; position: relative; }
+  .v2 .sp-fold-btn::after { content: "▽"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 0.85rem; color: var(--accent); transition: transform 0.2s ease; }
+  .v2 .sp-fold.open .sp-fold-btn::after { transform: translateY(-50%) rotate(180deg); }
+  .v2 .sp-fold-body { display: none; }
+  .v2 .sp-fold.open .sp-fold-body { display: block; }
+  .v2 .ask-card .sp-fold-body h2 { display: none; }
+  .v2 .ask-card .sp-fold-btn { padding-top: 0; }
+  .v2 .about-intro { display: block; overflow: hidden; }
+  .v2 .about-visual { float: right; width: 104px; max-width: 104px; margin: 0 0 8px 12px; }
+}
