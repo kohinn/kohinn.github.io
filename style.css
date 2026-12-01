@@ -2377,3 +2377,8 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .about-visual { max-width: 104px; }
   .v2 .about-body { margin-top: 22px; }
 }
+
+/* ---------- About：スマホもPCと同じ並び（文章が左・イラストが右）（2026-12-01 v14） ---------- */
+@media (max-width: 768px) {
+  .v2 .about-intro { grid-template-columns: 1fr 104px; grid-template-areas: "text visual"; }
+}
