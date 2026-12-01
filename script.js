@@ -143,6 +143,16 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  /* スマホ用：開閉式セクション（Contact） */
+  document.querySelectorAll(".sp-fold-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const fold = btn.closest(".sp-fold");
+      if (!fold) return;
+      const open = fold.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
   /* Scroll Fade */
   const fadeItems = document.querySelectorAll(".fade-in");
   if (fadeItems.length) {
