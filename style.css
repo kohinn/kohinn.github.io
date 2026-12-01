@@ -2400,3 +2400,13 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .about-intro { display: block; overflow: hidden; }
   .v2 .about-visual { float: right; width: 104px; max-width: 104px; margin: 0 0 8px 12px; }
 }
+
+/* ---------- 料金カードの高さを中身に合わせる＋Aboutスマホも左右並び（2026-12-01 v16） ---------- */
+@media (max-width: 768px) {
+  .v2 .price-card:has(.price-image) { display: flex; flex-direction: row; align-items: stretch; gap: 12px; padding: 12px; }
+  .v2 .price-card:has(.price-image) .price-image { flex: 0 0 104px; grid-row: auto; height: auto; padding-bottom: 0; margin-bottom: 0; }
+  .v2 .price-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .v2 .price-info .price-label { margin-top: 0; }
+  .v2 .about-intro { display: grid; grid-template-columns: 1fr 140px; grid-template-areas: "text visual"; gap: 14px; align-items: start; }
+  .v2 .about-visual { float: none; width: auto; max-width: 140px; margin: 0; }
+}
