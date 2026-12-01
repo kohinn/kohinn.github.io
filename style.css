@@ -2365,3 +2365,15 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .price-use { margin: 0 0 2px; }
   .v2 .price-card .price-desc { margin-top: 0; }
 }
+
+/* ---------- About組み替え＋SNSボタン小型化（2026-12-01 v13） ---------- */
+.v2 .about-intro { grid-template-columns: 1fr 300px; }
+.v2 .about-head { grid-area: text; }
+.v2 .about-body { max-width: 880px; margin: 30px auto 0; }
+.v2 .about-links { gap: 8px; }
+.v2 .about-links a { min-width: 0; padding: 9px 18px; font-size: 0.92rem; }
+@media (max-width: 768px) {
+  .v2 .about-intro { grid-template-columns: 104px 1fr; grid-template-areas: "visual text"; gap: 14px; }
+  .v2 .about-visual { max-width: 104px; }
+  .v2 .about-body { margin-top: 22px; }
+}
