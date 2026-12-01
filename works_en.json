@@ -1,5 +1,20 @@
 [
   {
+    "id": "original-serena-bunny",
+    "title": "Original Character",
+    "image": "images/serena-bunny.webp",
+    "thumb": "thumbs/original-serena-bunny-t.webp",
+    "medium": "thumbs/original-serena-bunny-m.webp",
+    "large": "thumbs/original-serena-bunny-l.webp",
+    "w": 1600,
+    "h": 2263,
+    "date": "2026-12",
+    "series": "original",
+    "description": "",
+    "tools": "CLIP STUDIO PAINT PRO",
+    "release": "Dec 2026"
+  },
+  {
     "id": "Oumiya Emma1",
     "title": "ENVTuber<br>\"Oumiya Emma\" Fan Art",
     "image": "https://kohinn.github.io/kohinn-images/Oumiya Emma_12.webp",
