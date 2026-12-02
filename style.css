@@ -2488,3 +2488,19 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .about-h2 { padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
   .v2 .about-block .record-title { padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
 }
+
+/* ---------- Contact料金カード：スマホは縦並びで読みやすく（2026-12-02 v19） ---------- */
+@media (max-width: 768px) {
+  /* カード同士の間隔を広げる */
+  .v2 .price-cards { gap: 18px; }
+  /* 横並びをやめ、イラスト→メニュー名→価格→用途の縦並びに */
+  .v2 .price-card:has(.price-image) { flex-direction: column; align-items: stretch; gap: 0; padding: 16px; }
+  .v2 .price-card:has(.price-image) .price-image { flex: none; width: 100%; height: 0; padding-bottom: 115%; margin-bottom: 14px; }
+  .v2 .price-info { display: block; }
+  /* 価格をいちばん目立たせる */
+  .v2 .price-info .price-label { font-size: 1rem; margin: 0 0 2px; }
+  .v2 .price-info .price-amount { font-size: 1.5rem; font-weight: 700; color: var(--accent); margin: 0 0 6px; line-height: 1.3; }
+  /* 用途・補足は小さく薄く */
+  .v2 .price-info .price-use { font-size: 0.88rem; margin: 0 0 2px; }
+  .v2 .price-info .price-desc { font-size: 0.82rem; color: var(--color-muted); }
+}
