@@ -2533,3 +2533,13 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   /* ブロック同士の間隔を少し詰めて、スクロール量を減らす */
   .v2 .about-block { margin-top: 36px; }
 }
+
+/* ---------- Contact詳細：折りたたみ内のチェックリストを二重カードにしない（2026-12-02 v22） ---------- */
+.v2 details.fold .included-list {
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 2px 0 0 1.4em;
+  margin: 10px 0 0;
+}
