@@ -2523,3 +2523,13 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .price-value { font-size: 1.4rem; }
   .v2 .price-info .price-amount { font-size: 1.5rem; }
 }
+
+/* ---------- About：スマホのレイアウト改善（要点を上に・画像は小さく右上）（2026-12-02 v21） ---------- */
+@media (max-width: 768px) {
+  /* 画像を小さく右上に回し込み、名前と本文がすぐ読めるようにする。本文は画像の下では全幅 */
+  .v2 .about-intro { display: block; overflow: hidden; }
+  .v2 .about-visual { float: right; width: 112px; max-width: 112px; margin: 4px 0 10px 14px; }
+  .v2 .about-name { font-size: 1.4rem; }
+  /* ブロック同士の間隔を少し詰めて、スクロール量を減らす */
+  .v2 .about-block { margin-top: 36px; }
+}
