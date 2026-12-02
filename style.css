@@ -2479,3 +2479,5 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .works-grid:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
   .v2 .works-grid:has(> :nth-child(5):last-child) > :nth-child(4) { grid-column: 2 / span 2; }
 }
+.v2 .details-title { margin-top: 8px; }
+.v2 .details-lead { text-align: left; margin: 4px 0 16px; }
