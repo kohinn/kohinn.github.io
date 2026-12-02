@@ -2472,3 +2472,10 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .about-intro { display: grid; grid-template-columns: 1fr; grid-template-areas: "text" "visual"; gap: 20px; align-items: start; }
   .v2 .about-visual { float: none; width: 100%; max-width: 230px; margin: 0; justify-self: end; }
 }
+
+/* Home: 作品が5枚のとき、最後の段を中央に寄せる */
+@media (min-width: 769px) {
+  .v2 .works-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
+  .v2 .works-grid:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
+  .v2 .works-grid:has(> :nth-child(5):last-child) > :nth-child(4) { grid-column: 2 / span 2; }
+}
