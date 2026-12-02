@@ -2473,11 +2473,18 @@ html[lang="en"] .v2 main p, html[lang="en"] .v2 main li { line-height: 1.75; }
   .v2 .about-visual { float: none; width: 100%; max-width: 230px; margin: 0; justify-self: end; }
 }
 
-/* Home: 作品が5枚のとき、最後の段を中央に寄せる */
-@media (min-width: 769px) {
-  .v2 .works-grid:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
-  .v2 .works-grid:has(> :nth-child(5):last-child) > * { grid-column: span 2; }
-  .v2 .works-grid:has(> :nth-child(5):last-child) > :nth-child(4) { grid-column: 2 / span 2; }
+/* ---------- About：スマホの読みやすさ（行間・余白・区切り）（2026-12-02 v18） ---------- */
+@media (max-width: 768px) {
+  /* 本文：行間を広げ、段落の間隔をそろえる */
+  .v2 .about-text p { line-height: 1.95; margin: 0 0 1em; }
+  .v2 .about-text p:last-child { margin-bottom: 0; }
+  .v2 .about-lead { line-height: 1.95; margin-bottom: 14px; }
+  .v2 .about-list li { padding-top: 12px; padding-bottom: 12px; line-height: 1.85; }
+  .v2 .about-note { font-size: 0.95rem; line-height: 1.85; }
+  .v2 .record-list { font-size: 0.95rem; }
+  /* カードの内側に少し余裕を持たせる */
+  .v2 .about-block { padding: 28px 22px; }
+  /* 見出しの下に細い線を入れ、セクションの区切りをはっきりさせる */
+  .v2 .about-h2 { padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+  .v2 .about-block .record-title { padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
 }
-.v2 .details-title { margin-top: 8px; }
-.v2 .details-lead { text-align: left; margin: 4px 0 16px; }
