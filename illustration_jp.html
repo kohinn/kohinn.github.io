@@ -1,115 +1,108 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Kohinn | Illustration</title>
-  <meta name="description" content="Kohinn のイラスト作品一覧ページ。キャラクターイラスト・VTuber・ファンアートなどの制作実績を紹介。">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..700&family=Poppins:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="style.css">
-  <link rel="preload" href="works.json" as="fetch" crossorigin>
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-V286NXLCKF');
-  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kohinn | Illustration</title>
+<meta name="description" content="Kohinn のイラスト作品一覧ページ。キャラクターイラスト・VTuber・ファンアートなどの制作実績を紹介。" />
+<meta property="og:title" content="Kohinn | Illustration" />
+<meta property="og:description" content="Kohinn のイラスト作品一覧ページ。キャラクターイラスト・VTuber・ファンアートなどの制作実績を紹介。" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://studio.kohinn-art.workers.dev/img/og_image.png" />
+<link rel="alternate" hreflang="en" href="https://studio.kohinn-art.workers.dev/illustration.html" /><link rel="alternate" hreflang="ja" href="https://studio.kohinn-art.workers.dev/illustration_jp.html" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V286NXLCKF');</script>
 </head>
-<body class="v2">
-<div class="splash" id="splash" hidden>
-  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></div>
-  <div class="splash-bar"><i></i></div>
+<body>
+<div class="splash" id="splash" role="presentation" aria-hidden="true">
+      <div class="splash-logo"><span class="splash-K">K</span><span>o</span><span>h</span><span class="wm-i">ı</span><span>n</span><span>n</span></div>
+      <p class="splash-sub">Illustrator</p>
+      <div class="splash-bar"><i></i></div>
+      <p class="splash-skip">TAP TO SKIP</p>
+    </div>
+<div class="viewport">
+
+      <div class="site">
+        <header class="s-head">
+          <div class="s-head-in">
+            <a class="logo" href="index_jp.html" aria-label="Kohinn — Illustrator"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">イラストレーター</span></a>
+            <div class="head-right">
+              <a href="contact_jp.html" class="head-cta">依頼する</a>
+              <button type="button" class="burger" aria-expanded="false"><span class="bars"><i></i><i></i><i></i></span><span>メニュー</span></button>
+            </div>
+            <nav class="drawer">
+              <a class="d-link" href="index_jp.html"><span>ホーム</span><span class="arr">›</span></a>
+              <a class="d-link on" href="illustration_jp.html"><span>イラスト</span><span class="arr">›</span></a>
+              <a class="d-link" href="about_jp.html"><span>プロフィール</span><span class="arr">›</span></a>
+              <a class="d-link" href="contact_jp.html"><span>お問い合わせ</span><span class="arr">›</span></a>
+              <div class="d-sep"></div>
+              <div class="d-label">リンク</div>
+              <a class="d-ext" href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.artstation.com/kohinn" target="_blank" rel="noopener">ArtStation<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skeb<span class="arr">↗</span></a>
+            <a class="d-ext" href="illustration.html">English<span class="arr">›</span></a></nav>
+          </div>
+        </header>
+
+        <div class="wrap">
+          <div class="page-title">
+            <span class="kicker">ギャラリー</span>
+            <h1>イラスト</h1>
+            <p>ファンアートとオリジナルキャラクターの作例集です。</p>
+          </div>
+
+          <div class="chips" style="margin-top:22px">
+            <button type="button" class="chip" data-filter="all" aria-pressed="true">すべて</button>
+            <button type="button" class="chip" data-filter="fanart" aria-pressed="false">ファンアート</button>
+            <button type="button" class="chip" data-filter="original" aria-pressed="false">オリジナル</button>
+          </div>
+
+          <div class="works"><article class="work tile" data-cat="original"><div class="ph"><img src="thumbs/original-serena-bunny-m.webp" alt="Original character Serena in a bunny outfit" data-zoom><span class="cat-chip g">オリジナル</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Serena</h3><p>オリジナルキャラクター／全身</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/oumiya-emma1-m.webp" alt="Oumiya Emma のファンアート（バストアップ）" data-zoom><span class="cat-chip">ファンアート</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Oumiya Emma</h3><p>VTuberファンアート／バストアップ</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya5-m.webp" alt="Zentreya のファンアート（バストアップ）" data-zoom><span class="cat-chip">ファンアート</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuberファンアート／バストアップ</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya4-m.webp" alt="Zentreya のファンアート（バストアップ）" data-zoom><span class="cat-chip">ファンアート</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuberファンアート／バストアップ</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya3-m.webp" alt="Zentreya のファンアート（バストアップ）" data-zoom><span class="cat-chip">ファンアート</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuberファンアート／バストアップ</p></div></article><article class="work tile" data-cat="original"><div class="ph tall"><img src="thumbs/original-serena-m.webp" alt="オリジナルキャラクター・セレナの全身立ち絵" data-zoom><span class="cat-chip g">オリジナル</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Serena</h3><p>オリジナルキャラクター／全身</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/sunaffy-m.webp" alt="Fan art of Snuffy — full illustration with a beach background" data-zoom><span class="cat-chip">ファンアート</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Snuffy</h3><p>一枚絵／背景あり</p></div></article><div class="tile-more tile" data-cat="all fanart original">
+              <h3>ラフ・制作途中の絵</h3>
+              <p>ラフや制作途中の絵は、描いたタイミングでこちらに投稿しています：</p>
+              <p><a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X →</a><br><a href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram →</a></p>
+            </div></div>
+
+          <p class="fan-note">ファンアートについて：描かせていただいたご本人様は、個人利用の範囲で自由にお使いいただけます。その他の方は個人利用のみ可能です。商用利用、素材としての使用、収益につながる利用は禁止します。商用利用をご希望の場合は事前にご相談ください。無断の商用利用が確認された場合は、利用料をご請求する場合があります。なお、権利元（所属事務所等）にガイドラインがある場合は、そちらが優先されます。</p>
+
+          <div class="cta-band">
+            <div>
+              <h2>気に入ってもらえたら</h2>
+              <p>このクオリティで依頼を受け付けています。料金と依頼フォームは Contact ページにあります。</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-green" href="contact_jp.html">Contact へ</a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="s-foot">
+          <div class="wrap s-foot-in">
+            <span class="foot-brand"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">イラストレーター</span></span><span class="copy">© 2026 Kohinn</span>
+            <a class="foot-privacy" href="privacy_jp.html">プライバシーポリシー</a>
+            <span class="rights">当サイトに掲載されているイラスト・文章等の著作物の無断転載・無断使用を禁止します。また、AI学習への利用も禁止します。</span>
+            <span class="ext">
+              <a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+              <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+              <a href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+              <a href="https://www.artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+              <a href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skeb</a>
+            </span>
+            
+          </div>
+        </footer>
+      </div>
+    
 </div>
-
-
-<header class="header">
-  <div class="header-inner">
-    <div class="logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
-
-    <div class="lang"><a href="illustration_jp.html" class="active">JP</a> / <a href="illustration.html">EN</a></div>
-    <button class="burger" id="burgerBtn" aria-label="メニューを開く"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<nav class="menu" id="navMenu">
-  <div class="menu-inner">
-    <h2 class="menu-title">MENU</h2>
-    <ul class="menu-nav">
-      <li><a href="index_jp.html">Home</a></li>
-      <li><a href="illustration_jp.html">Illustration</a></li>
-      <li><a href="about_jp.html">About</a></li>
-      <li><a href="contact_jp.html">Contact</a></li>
-    </ul>
-    <hr>
-    <ul class="menu-follow">
-      <li><a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener"><span class="icon icon-x"></span>X</a></li>
-      <li><a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener"><span class="icon icon-pixiv"></span>Pixiv</a></li>
-      <li><a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener"><span class="icon icon-instagram"></span>Instagram</a></li>
-      <li><a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener"><span class="icon icon-bluesky"></span>Bluesky</a></li>
-      <li><a href="https://artstation.com/kohinn" target="_blank" rel="noopener"><span class="icon icon-artstation"></span>ArtStation</a></li>
-    </ul>
-    <hr>
-  </div>
-</nav>
-
-<main>
-
-  <!-- =========================
-       作品一覧（自動生成）
-  ========================== -->
-  <section class="illust-page">
-    <header class="section-head">
-      <h1 class="section-title">ILLUSTRATION</h1>
-      <p class="section-sub">作品一覧</p>
-    </header>
-
-    <div class="filter-tabs">
-      <button data-filter="all" class="active">All</button>
-      <button data-filter="original">Original</button>
-      <button data-filter="fanart">Fan Art</button>
-    </div>
-
-    <div class="gallery" id="gallery"></div>
-
-    <p class="fan-note">ファンアートについて：描かせていただいたご本人様は、個人利用の範囲で自由にお使いいただけます。その他の方は個人利用のみ可能です。商用利用・素材としての使用・収益につながる利用は禁止します。また、個人利用の範囲であっても、AI学習・AIサービスへの読み込み（入力）は禁止します。権利元のガイドラインがある場合は、そちらが優先されます。</p>
-
-    <!-- 一覧を見たあとの導線 -->
-    <div class="about-cta">
-      <p class="about-cta-text">イラストのご依頼・ご相談は、こちらから。</p>
-      <a href="contact_jp.html" class="btn btn-primary">料金・ご依頼はこちら</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-follow footer-follow-text">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
-      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
-    </div>
-    <div class="footer-logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
-    <nav class="footer-nav">
-      <a href="index_jp.html">Home</a>
-      <a href="illustration_jp.html">Illustration</a>
-      <a href="about_jp.html">About</a>
-      <a href="contact_jp.html">Contact</a>
-    </nav>
-    <p class="footer-privacy"><a href="privacy_jp.html">プライバシーポリシー</a></p>
-    <p class="footer-copy">© 2026 Kohinn</p>
-    <p class="footer-rights">当サイトに掲載されているイラスト・文章等の著作物の無断転載・無断使用を禁止します。また、AI学習への利用も禁止します。</p>
-  </div>
-</footer>
-
 <script src="script.js"></script>
 </body>
 </html>
