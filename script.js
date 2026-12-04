@@ -51,7 +51,7 @@
           } else {
             var cls = '';
             var isDec2026 = (y === 2026 && m === 11);
-            var busyDec2026 = [5, 8, 9, 10, 11, 12];
+            var busyDec2026 = [5, 8, 9, 10, 11, 12, 29, 30, 31];
             if (day === today) cls = 'today';
             else if (!isDec2026 && day < today) cls = 'off';
             if (isDec2026) {
