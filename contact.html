@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Kohinn | Contact</title>
   <meta name="description" content="Commission pricing, terms and inquiry form for illustrator Kohinn.">
 
@@ -32,16 +33,15 @@
   </script>
 </head>
 <body class="v2">
+<div class="splash" id="splash" hidden>
+  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></div>
+  <div class="splash-bar"><i></i></div>
+</div>
+
 
 <header class="header">
   <div class="header-inner">
-    <div class="logo"><a href="index.html">Kohinn</a></div>
-    <!-- PC: Always visible nav / Mobile: Hamburger menu -->
-    <nav class="header-nav" aria-label="Main menu">
-      <a href="illustration.html">Illustration</a>
-      <a href="about.html">About</a>
-      <a href="contact.html" class="active">Contact</a>
-    </nav>
+    <div class="logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
 
     <div class="lang"><a href="contact_jp.html">JP</a> / <a href="contact.html" class="active">EN</a></div>
     <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -86,6 +86,7 @@
         <div class="price-amount">From $35</div>
         <p class="price-use">For avatars, profile pics, thumbnails</p>
         <p class="price-desc">Upper body · no background</p>
+        <button type="button" class="plan-pick" data-plan="Bust-up">Choose this plan</button>
         </div>
       </div>
       <div class="price-card">
@@ -95,6 +96,7 @@
         <div class="price-amount">From $55</div>
         <p class="price-use">For stream models, overlays, announcements</p>
         <p class="price-desc">Full body · no background</p>
+        <button type="button" class="plan-pick" data-plan="Full body">Choose this plan</button>
         </div>
       </div>
       <div class="price-card">
@@ -104,6 +106,7 @@
         <div class="price-amount">From $100</div>
         <p class="price-use">For key visuals and big announcements</p>
         <p class="price-desc">Full body + detailed background</p>
+        <button type="button" class="plan-pick" data-plan="Full body + background">Choose this plan</button>
         </div>
       </div>
   </div>
@@ -111,18 +114,36 @@
   <div class="flow-steps"><span>1. Inquiry</span><span>2. Quote & payment</span><span>3. Rough check</span><span>4. Final art & delivery</span></div>
   <p class="contact-sub">I usually reply within 2 days.</p>
 
+  <h2>Options at a glance</h2>
+  <p class="contact-sub">Common add-on prices. The final price is always confirmed in your quote.</p>
+  <ul class="option-list"><li><span class="option-name">Simple background<span class="option-desc">Solid color, gradient, etc.</span></span><span class="option-value">+$20~</span></li><li><span class="option-name">R-18<span class="option-desc">Adults only — please ask first</span></span><span class="option-value">+$20~</span></li><li><span class="option-name">Rush delivery<span class="option-desc">Normal is 2–3 weeks. Not always available</span></span><span class="option-value">+50% of base price</span></li><li><span class="option-name">Commercial use<span class="option-desc">Merch, ads, redistribution, etc.</span></span><span class="option-value">Ask me</span></li></ul>
+
   <h2>Use the form</h2>
   <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="1faf647c-2bcd-4228-893e-3fa7fe0c7e55">
     <input type="hidden" name="subject" value="Inquiry from Kohinn site">
+    <input type="hidden" name="redirect" value="https://studio.kohinn-art.workers.dev/thanks">
     <label for="name">Name</label>
     <input type="text" id="name" name="name" required>
     <label for="email">Email</label>
     <input type="email" id="email" name="email" required>
+    <label for="plan">Plan you're interested in</label>
+    <select id="plan" name="plan">
+      <option value="">Not decided yet</option>
+      <option>Bust-up</option>
+      <option>Full body</option>
+      <option>Full body + background</option>
+    </select>
     <label for="message">What would you like drawn?</label>
     <textarea id="message" name="message" rows="5" required placeholder="e.g. A full-body illustration of my character for streaming."></textarea>
+    <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit" class="contact-submit">Send</button>
+  <p class="form-note">If you don't hear back within 2 days, I may have missed your message — please contact me via <a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">DM on X</a>.</p>
   </form>
+
+  <div class="skeb-box">
+    <p>Prefer a request-style commission, without prior consultation?<br><a href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Requests via Skeb →</a></p>
+  </div>
 
   <hr>
 
@@ -144,9 +165,7 @@
   <details class="fold">
     <summary>Add-ons, turnaround &amp; payment</summary>
     <div class="fold-body">
-  <ul class="option-list"><li><span class="option-name">Simple background<span class="option-desc">Solid color, gradient, etc.</span></span><span class="option-value">+$20~</span></li><li><span class="option-name">R-18<span class="option-desc">Adults only — please ask first</span></span><span class="option-value">+$20~</span></li><li><span class="option-name">Rush delivery<span class="option-desc">Normal is 2–3 weeks. Not always available</span></span><span class="option-value">+50% of base price</span></li><li><span class="option-name">Commercial use<span class="option-desc">Merch, ads, redistribution, etc.</span></span><span class="option-value">Ask me</span></li></ul>
-
-  <p class="price-meta">Turnaround: about 2–3 weeks / Payment: in advance, before work begins (PayPal)</p>
+    <p class="price-meta">Turnaround: about 2–3 weeks / Payment: in advance, before work begins. PayPal (invoice) is standard — if you need a different payment method, please ask and I'll do my best to accommodate.</p>
   <p class="note">* Prices are estimates. I'll send a formal quote after hearing your request.</p>
     </div>
   </details>
@@ -160,8 +179,36 @@
       <ul><li>Available as an add-on (+$20 and up). Clients 18+ and adult characters only.</li><li>Scope: revealing, sexy artwork. I do not draw explicit genitals or hardcore sexual content. Please ask me about specifics first.</li><li>I don't show R-18 samples on this site, but I'm happy to discuss your request.</li></ul>
       <h3>What I can't accept</h3>
       <ul><li>Excessive violence</li><li>R-18 content of characters who look underage</li><li>Fan works of real people</li><li>Anything against public order and morals</li></ul>
+      <h3>Fan art use &amp; AI</h3>
+      <ul><li>Fan art: if you are the person depicted, you are free to use the artwork within the scope of personal use. For everyone else, personal use only. Commercial use, use as source material, or any use connected to revenue is prohibited — if you would like to use a piece commercially, please ask first. If unauthorized commercial use is found, I may charge a usage fee.</li><li>Even within personal use, uploading my illustrations to AI services, or using them for AI training, is prohibited.</li><li>Where the rights holder has official guidelines, those guidelines take precedence.</li></ul>
       <p class="note">Fan art of existing characters is accepted only within the rights holder's guidelines. Major direction changes after the rough check may cost extra.</p>
     </div>
+  </details>
+
+  <h2>FAQ</h2>
+  <details class="fold">
+    <summary>Is it OK if this is my first commission?</summary>
+    <div class="fold-body"><p>Yes, of course. Just tell me the kind of art you want — that's enough to start. I'll guide you through the rest.</p></div>
+  </details>
+  <details class="fold">
+    <summary>What should I prepare?</summary>
+    <div class="fold-body"><p>Reference images of your character (if you have them), the size you'd like (bust-up, full body, with background), and where you'll use it (stream, icon, etc.). It's fine if some of these aren't decided yet.</p></div>
+  </details>
+  <details class="fold">
+    <summary>How long does it take?</summary>
+    <div class="fold-body"><p>About 2–3 weeks from the start of production. I usually reply to inquiries within 2 days.</p></div>
+  </details>
+  <details class="fold">
+    <summary>How many revisions are free?</summary>
+    <div class="fold-body"><p>Minor revisions are free up to 2 times, after the rough sketch check. Major direction changes after the rough may cost extra.</p></div>
+  </details>
+  <details class="fold">
+    <summary>How and when do I pay?</summary>
+    <div class="fold-body"><p>Payment is in advance, before work begins, via PayPal (invoice) as standard. If you need a different payment method, please ask — I'll do my best to accommodate.</p></div>
+  </details>
+  <details class="fold">
+    <summary>Can I use the artwork commercially?</summary>
+    <div class="fold-body"><p>Please ask first. Merchandise, advertising and redistribution need a separate agreement, and the fee depends on the use.</p></div>
   </details>
 </section>
 
@@ -169,24 +216,23 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo">Kohinn</div>
-
+    <div class="footer-follow footer-follow-text">
+      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+    </div>
+    <div class="footer-logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
     <nav class="footer-nav">
       <a href="index.html">Home</a>
       <a href="illustration.html">Illustration</a>
       <a href="about.html">About</a>
-      <a href="contact.html" class="active">Contact</a>
+      <a href="contact.html">Contact</a>
     </nav>
-
-    <div class="footer-follow">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" aria-label="X"><span class="icon icon-x"></span></a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" aria-label="Pixiv"><span class="icon icon-pixiv"></span></a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" aria-label="Instagram"><span class="icon icon-instagram"></span></a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" aria-label="Bluesky"><span class="icon icon-bluesky"></span></a>
-      <a href="https://artstation.com/kohinn" target="_blank" aria-label="ArtStation"><span class="icon icon-artstation"></span></a>
-    </div>
-    
-    <p class="footer-copy">©2026 Kohinn</p>
+    <p class="footer-privacy"><a href="privacy.html">Privacy Policy</a></p>
+    <p class="footer-copy">© 2026 Kohinn</p>
+    <p class="footer-rights">All illustrations and text on this site may not be reproduced or used without permission. Use of any content for AI training is also prohibited.</p>
   </div>
 </footer>
 

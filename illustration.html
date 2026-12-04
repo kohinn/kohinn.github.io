@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Kohinn | Illustration</title>
-  <meta name="description" content="Kohinn's illustration portfolio featuring original character art, VTuber designs, and fan art.">
+  <meta name="description" content="Kohinn's illustration portfolio featuring original characters and fan art.">
 
   <!-- OGP & hreflang -->
   <meta property="og:title" content="Kohinn | Illustration Gallery">
@@ -33,16 +34,15 @@
   </script>
 </head>
 <body class="v2">
+<div class="splash" id="splash" hidden>
+  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></div>
+  <div class="splash-bar"><i></i></div>
+</div>
+
 
 <header class="header">
   <div class="header-inner">
-    <div class="logo"><a href="index.html">Kohinn</a></div>
-    <!-- PC: Always visible nav / Mobile: Hamburger menu -->
-    <nav class="header-nav" aria-label="Main menu">
-      <a href="illustration.html" class="active">Illustration</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
 
     <div class="lang"><a href="illustration_jp.html">JP</a> / <a href="illustration.html" class="active">EN</a></div>
     <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -89,6 +89,8 @@
 
     <div class="gallery" id="gallery"></div>
 
+    <p class="fan-note">About fan art: if you are the person depicted, please feel free to use the artwork for personal use. For everyone else, personal use only — commercial use, use as source material, or any use connected to revenue is prohibited. Even within personal use, uploading these illustrations to AI services or using them for AI training is prohibited. Where the rights holder has official guidelines, those guidelines take precedence.</p>
+
     <!-- CTA after viewing gallery -->
     <div class="about-cta">
       <p class="about-cta-text">Interested in commissioning an illustration? Feel free to reach out.</p>
@@ -100,24 +102,23 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo">Kohinn</div>
-
+    <div class="footer-follow footer-follow-text">
+      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+    </div>
+    <div class="footer-logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
     <nav class="footer-nav">
       <a href="index.html">Home</a>
-      <a href="illustration.html" class="active">Illustration</a>
+      <a href="illustration.html">Illustration</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
-
-    <div class="footer-follow">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" aria-label="X"><span class="icon icon-x"></span></a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" aria-label="Pixiv"><span class="icon icon-pixiv"></span></a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" aria-label="Instagram"><span class="icon icon-instagram"></span></a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" aria-label="Bluesky"><span class="icon icon-bluesky"></span></a>
-      <a href="https://artstation.com/kohinn" target="_blank" aria-label="ArtStation"><span class="icon icon-artstation"></span></a>
-    </div>
-    
-    <p class="footer-copy">©2026 Kohinn</p>
+    <p class="footer-privacy"><a href="privacy.html">Privacy Policy</a></p>
+    <p class="footer-copy">© 2026 Kohinn</p>
+    <p class="footer-rights">All illustrations and text on this site may not be reproduced or used without permission. Use of any content for AI training is also prohibited.</p>
   </div>
 </footer>
 

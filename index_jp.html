@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Kohinn | キャラクターイラスト &amp; ポートフォリオ</title>
 
-  <meta name="description" content="Kohinn は、キャラクターイラスト・キャラクターデザインを中心に活動するイラストレーターです。">
+  <meta name="description" content="Kohinn は、VTuberやオリジナルキャラクターのイラストを制作するイラストレーターです。ご依頼受付中。">
 
   <!-- OGP & hreflang -->
   <meta property="og:title" content="Kohinn | キャラクターイラスト &amp; ポートフォリオ">
@@ -34,17 +35,15 @@
   </script>
 </head>
 <body class="home-page v2">
+<div class="splash" id="splash" hidden>
+  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></div>
+  <div class="splash-bar"><i></i></div>
+</div>
+
 
 <header class="header">
   <div class="header-inner">
-    <div class="logo"><a href="index_jp.html">Kohinn</a></div>
-
-    <!-- PC: 常時表示のナビ / スマホ: ハンバーガーに切り替え -->
-    <nav class="header-nav" aria-label="メインメニュー">
-      <a href="illustration_jp.html">Illustration</a>
-      <a href="about_jp.html">About</a>
-      <a href="contact_jp.html">Contact</a>
-    </nav>
+    <div class="logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
 
     <div class="lang"><a href="index_jp.html" class="active">JP</a> / <a href="index.html">EN</a></div>
     <button class="burger" id="burgerBtn" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -117,28 +116,69 @@
 
 
 
+  <!-- 料金の要約（詳細は Contact ページに集約） -->
+  <section class="home-price">
+    <header class="section-head">
+      <h2 class="section-title">PRICE</h2>
+      <p class="section-sub">料金の目安</p>
+    </header>
+    <ul class="price-list">
+      <li><span class="price-name">バストアップ<span class="price-use-line">配信アイコン・サムネ用</span></span><span class="price-value">5,000円〜</span></li>
+      <li><span class="price-name">全身<span class="price-use-line">立ち絵・キャラクター資料用</span></span><span class="price-value">8,000円〜</span></li>
+      <li><span class="price-name">背景つき全身<span class="price-use-line">メインビジュアル・大きな告知に</span></span><span class="price-value">15,000円〜</span></li>
+    </ul>
+    <p class="section-link"><a href="contact_jp.html" class="arrow-link">料金とご依頼の流れを詳しく見る →</a></p>
+  </section>
+
+  <!-- 対応可能日カレンダー（自動生成） -->
+  <section class="avail">
+    <header class="section-head">
+      <h2 class="section-title">AVAILABILITY</h2>
+      <p class="section-sub">今月の対応可能日</p>
+    </header>
+    <p class="avail-lead">「受付中／休止中」の表示ではなく、実際に制作を始められる日をカレンダーで示しています。○の日を開始日に選べます。納品は制作開始から2〜3週間が目安です。</p>
+    <div class="avail-calendar" data-cal></div>
+    <ul class="avail-legend">
+      <li><span class="lg-open">○</span> 対応可能</li>
+      <li><span class="lg-busy">12</span> 対応不可（用事あり）</li>
+      <li><span class="lg-today"></span> 今日</li>
+    </ul>
+    <p class="avail-note">対応可能日は予定に合わせて都度更新しています。このカレンダーが今月の最新です。</p>
+  </section>
+
+  <!-- お知らせ -->
+  <section class="news">
+    <header class="section-head">
+      <h2 class="section-title">NEWS</h2>
+      <p class="section-sub">お知らせ</p>
+    </header>
+    <ul class="news-list">
+      <li><time datetime="2026-12-01">2026.12.01</time><span>新しいイラストを追加しました。バニー衣装のセレナです（Illustrationページ）。</span></li>
+      <li><time datetime="2026-11-30">2026.11.30</time><span>返信の目安を「2日以内」に更新しました。</span></li>
+    </ul>
+  </section>
+
 </main>
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo">Kohinn</div>
-
+    <div class="footer-follow footer-follow-text">
+      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+    </div>
+    <div class="footer-logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
     <nav class="footer-nav">
       <a href="index_jp.html">Home</a>
       <a href="illustration_jp.html">Illustration</a>
       <a href="about_jp.html">About</a>
       <a href="contact_jp.html">Contact</a>
     </nav>
-
-    <div class="footer-follow">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" aria-label="X"><span class="icon icon-x"></span></a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" aria-label="Pixiv"><span class="icon icon-pixiv"></span></a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" aria-label="Instagram"><span class="icon icon-instagram"></span></a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" aria-label="Bluesky"><span class="icon icon-bluesky"></span></a>
-      <a href="https://artstation.com/kohinn" target="_blank" aria-label="ArtStation"><span class="icon icon-artstation"></span></a>
-    </div>
-
-    <p class="footer-copy">©2026 Kohinn</p>
+    <p class="footer-privacy"><a href="privacy_jp.html">プライバシーポリシー</a></p>
+    <p class="footer-copy">© 2026 Kohinn</p>
+    <p class="footer-rights">当サイトに掲載されているイラスト・文章等の著作物の無断転載・無断使用を禁止します。また、AI学習への利用も禁止します。</p>
   </div>
 </footer>
 
