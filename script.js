@@ -543,36 +543,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  /* ---- Availability calendar: auto-generated for the current month ----
-     To mark days as unavailable, add an entry below, e.g. "2027-01": [1, 2] */
-  const UNAVAILABLE = { "2026-12": [5, 8, 9, 10, 11, 12] };
-  document.querySelectorAll("[data-cal]").forEach((el) => {
-    const now = new Date();
-    const y = now.getFullYear(), mo = now.getMonth(), today = now.getDate();
-    const startDay = new Date(y, mo, 1).getDay();
-    const days = new Date(y, mo + 1, 0).getDate();
-    const key = `${y}-${String(mo + 1).padStart(2, "0")}`;
-    const busy = UNAVAILABLE[key] || [];
-    const title = LANG === "en"
-      ? now.toLocaleString("en-US", { month: "long" }) + " " + y
-      : `${y}年${mo + 1}月`;
-    const dows = LANG === "en" ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
-                               : ["日", "月", "火", "水", "木", "金", "土"];
-    let html = `<div class="cal-title">${title}</div><div class="cal-grid">`;
-    dows.forEach(d => { html += `<div class="cal-dow">${d}</div>`; });
-    for (let i = 0; i < startDay; i++) html += `<div></div>`;
-    for (let d = 1; d <= days; d++) {
-      const isBusy = busy.includes(d);
-      const cls = ["cal-day"];
-      if (isBusy) cls.push("busy");
-      if (d < today) cls.push("past");
-      if (d === today) cls.push("today");
-      const dot = (!isBusy && d >= today) ? `<span class="dot">○</span>` : `<span class="dot"></span>`;
-      html += `<div class="${cls.join(" ")}"><span>${d}</span>${dot}</div>`;
-    }
-    html += `</div>`;
-    el.innerHTML = html;
-  });
+  /* ---- Availability calendar ----
+     Built by the module at the top of this file (buildCalendars),
+     which renders the styled <table> calendar that style.css defines.
+     A second builder that used to live here overwrote it with
+     unstyled .cal-grid markup and broke the layout, so it was removed. */
 
   /* ---- Lightbox for the Illustration gallery ---- */
   const galleryEl = document.getElementById("gallery");
