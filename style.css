@@ -112,9 +112,11 @@
       .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 46px; align-items: center; position: relative; }
       .kicker { display: inline-flex; align-items: center; gap: 9px; font-size: 11.5px; font-weight: 700; letter-spacing: .22em; color: var(--green-deep); text-transform: uppercase; }
       .kicker::before { content: ""; width: 9px; height: 9px; background: var(--grad); display: inline-block; border-radius: 2px; }
-      .hero h1 { font-size: 41px; font-weight: 900; letter-spacing: .01em; margin: 18px 0 16px; color: var(--ink); }
+      /* feedback6: strengthen hero hierarchy — h1 one step larger (weight
+         already 900 max), lead one step smaller and lighter gray, wider gap */
+      .hero h1 { font-size: 46px; font-weight: 900; letter-spacing: .01em; margin: 18px 0 20px; color: var(--ink); }
       .hero h1 .g { color: #0b9484; }
-      .hero .lead { color: var(--sub); font-size: 15px; line-height: 1.9; }
+      .hero .lead { color: #6d7f88; font-size: 14px; line-height: 1.9; }
       .fact-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 28px; }
       .fact { border: 1px solid var(--line); background: #fff; padding: 9px 14px; font-size: 13px; font-weight: 700; color: var(--ink); border-radius: 8px; }
       .fact span { color: var(--faint); font-weight: 700; font-size: 10.5px; display: block; line-height: 1.3; letter-spacing: .12em; text-transform: uppercase; }
@@ -454,8 +456,8 @@
         .drawer { right: 16px; top: calc(100% + 8px); width: min(268px, calc(100vw - 32px)); }
         .hero { padding: 42px 0 34px; }
         .hero-grid { grid-template-columns: 1fr; gap: 20px; }
-        .hero h1 { font-size: 26px; margin: 12px 0 10px; }
-        .hero .lead { font-size: 13.5px; line-height: 1.8; }
+        .hero h1 { font-size: 30px; margin: 12px 0 14px; }
+        .hero .lead { font-size: 12.5px; line-height: 1.8; }
         .fact-row { margin: 16px 0 18px; gap: 6px; }
         .fact { padding: 7px 10px; font-size: 12px; }
         .fact b { font-size: 14px; }
