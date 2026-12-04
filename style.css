@@ -41,7 +41,7 @@
         background: rgba(255,255,255,.96); backdrop-filter: blur(8px);
       }
       .s-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
-      .s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
+      .s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; max-width: 1020px; margin: 0 auto; min-height: 66px; position: relative; }
       .logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 0; }
       .logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .34em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
       /* Original wordmark: standard sans letterforms, tuned tracking,
@@ -61,13 +61,24 @@
         display: inline-flex; align-items: center; gap: 6px; text-decoration: none; white-space: nowrap;
         background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 13px; min-height: 40px;
         color: var(--faint); font-size: 12px; font-weight: 700; letter-spacing: .1em;
+        box-sizing: border-box;
       }
-      .lang-pill .lp-cur { color: var(--ink); }
+      /* feedback3: mark the current language with a filled chip so it reads
+         at a glance (previously .lp-cur only changed text color, and the
+         pill's faint base color was overridden by ".site a", leaving both
+         languages the same color) */
+      .lang-pill .lp-cur {
+        color: var(--green-deep); background: var(--pale);
+        box-shadow: inset 0 0 0 1px var(--pale-line);
+        border-radius: 999px; padding: 2px 8px; font-weight: 800;
+      }
+      .lang-pill span:not(.lp-cur):not(.lp-sep) { color: var(--faint); }
       .lang-pill .lp-sep { color: var(--line); font-weight: 400; }
       .burger {
         display: inline-flex; align-items: center; gap: 9px; cursor: pointer; font: inherit;
         background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px 8px 13px; min-height: 40px;
         color: var(--ink); font-size: 12px; font-weight: 700; letter-spacing: .14em;
+        box-sizing: border-box;
       }
       .burger .bars { display: inline-flex; flex-direction: column; gap: 4px; }
       .burger .bars i { display: block; width: 17px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .18s ease, opacity .18s ease; }
@@ -123,7 +134,7 @@
       .btn-line-w { background: #fff; border-color: var(--line); color: var(--ink); }
       .hero-img { position: relative; }
       .hero-img::after { content: ""; position: absolute; right: -10px; bottom: -10px; width: 54px; height: 54px; border-right: 3px solid var(--teal); border-bottom: 3px solid var(--teal); border-bottom-right-radius: 10px; }
-      .hero-img img { width: 100%; height: 440px; object-fit: cover; object-position: top center; border-radius: 10px; }
+      .hero-img img { width: 100%; height: 500px; object-fit: cover; object-position: top center; border-radius: 10px; }
       .hero-cap { font-size: 11.5px; color: var(--faint); margin-top: 16px; letter-spacing: .06em; text-align: right; }
 
       /* availability calendar (JS-generated) */
@@ -414,12 +425,13 @@
       @container (max-width: 560px) {
         .site { font-size: 14px; }
         .wrap { padding: 0 16px; }
-        .s-head-in { padding: 0 10px; min-height: 50px; gap: 6px; }
+        .s-head-in { padding: 0 10px; min-height: 58px; gap: 6px; }
         .wm { font-size: 17px; }
         .head-cta { padding: 8px 13px; font-size: 11.5px; }
         .burger { padding: 7px 12px 7px 11px; min-height: 36px; font-size: 11px; }
         .head-right { gap: 6px; }
         .lang-pill { padding: 6px 9px; min-height: 34px; font-size: 11px; gap: 4px; letter-spacing: .06em; }
+        .lang-pill .lp-cur { padding: 1px 6px; }
         .burger { letter-spacing: .08em; }
         .head-cta { letter-spacing: .03em; }
         /* feedback2: unclutter the mobile header — hide the CTA pill (the hero
@@ -438,7 +450,7 @@
         .fact b { font-size: 14px; }
         .btn { padding: 12px 18px; min-height: 44px; font-size: 13.5px; }
         .btn-row .btn { flex: 1 1 auto; }
-        .hero-img img { height: 250px; }
+        .hero-img img { height: 300px; }
         .hero-img::after, .about-grid .ph::after { width: 34px; height: 34px; right: -6px; bottom: -6px; }
         .hero-cap { text-align: left; margin-top: 10px; }
         .sec { padding: 30px 0 4px; }
