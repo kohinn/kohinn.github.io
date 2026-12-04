@@ -192,6 +192,11 @@
       .work .meta { padding: 13px 15px 15px; }
       .work .meta h3 { font-size: 15px; }
       .work .meta p { font-size: 12px; color: var(--faint); }
+      /* feedback2: declutter Illustration tiles — smaller, quieter category
+         chip and a smaller, lighter single-line category caption under the
+         work name (the zoom badge was removed from the markup) */
+      .work.tile .cat-chip { font-size: 9px; padding: 3px 8px; letter-spacing: .08em; top: 8px; left: 8px; }
+      .work.tile .meta p { font-size: 11px; margin-top: 3px; letter-spacing: .03em; }
       .tile-more {
         border: 1px solid var(--line); border-radius: 12px; background: var(--soft);
         display: flex; flex-direction: column; justify-content: center; padding: 24px; min-height: 200px; gap: 8px;
@@ -377,8 +382,6 @@
 
       /* lightbox (Illustration samples) */
       .site img[data-zoom] { cursor: zoom-in; }
-      .zoom-badge { position: absolute; right: 10px; bottom: 10px; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.94); display: grid; place-items: center; box-shadow: 0 2px 8px rgba(23,66,84,.2); pointer-events: none; }
-      .zoom-badge svg { width: 16px; height: 16px; }
       .lb { position: absolute; inset: 0; z-index: 60; background: rgba(22,34,40,.92); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 26px; font-family: "Noto Sans JP", sans-serif; }
       .lb[hidden] { display: none !important; }
       .lb img { max-width: 100%; max-height: calc(100% - 96px); object-fit: contain; border-radius: 8px; }
@@ -412,13 +415,19 @@
         .site { font-size: 14px; }
         .wrap { padding: 0 16px; }
         .s-head-in { padding: 0 10px; min-height: 50px; gap: 6px; }
-        .wm { font-size: 18px; }
+        .wm { font-size: 17px; }
         .head-cta { padding: 8px 13px; font-size: 11.5px; }
         .burger { padding: 7px 12px 7px 11px; min-height: 36px; font-size: 11px; }
         .head-right { gap: 6px; }
         .lang-pill { padding: 6px 9px; min-height: 34px; font-size: 11px; gap: 4px; letter-spacing: .06em; }
         .burger { letter-spacing: .08em; }
         .head-cta { letter-spacing: .03em; }
+        /* feedback2: unclutter the mobile header — hide the CTA pill (the hero
+           and drawer keep the commission route) and make the burger icon-only
+           so logo + language pill + burger fit one line without wrapping */
+        .head-cta { display: none; }
+        .burger { gap: 0; padding: 7px 11px; }
+        .burger > span:not(.bars) { display: none; }
         .drawer { right: 16px; top: calc(100% + 8px); width: min(268px, calc(100vw - 32px)); }
         .hero { padding: 42px 0 34px; }
         .hero-grid { grid-template-columns: 1fr; gap: 20px; }
@@ -456,6 +465,9 @@
         .plan { flex-direction: row; align-items: stretch; border-radius: 10px; box-shadow: none !important; min-height: 86px; width: 100%; }
         .plan .ph { width: 60px; flex: none; }
         .plan .ph img, .plan.s1 .ph img, .plan.s2 .ph img, .plan.s3 .ph img { height: 100%; min-height: 82px; }
+        /* feedback2: zoom the bust-up sample to a head-to-chest crop so the
+           plan difference reads at a glance next to the full-body card */
+        .plan.s1 .ph img { transform: scale(2.25); transform-origin: 50% 0; }
         .plan .body, .plan.pick .body { flex: 1 1 auto; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto; column-gap: 12px; align-content: center; padding: 10px 14px 11px 12px; }
         .plan .step-label { grid-column: 1; grid-row: 1; font-size: 9px; line-height: 1.4; }
         .plan h3 { grid-column: 1; grid-row: 2; font-size: 15px; display: block; line-height: 1.35; white-space: normal; }
@@ -535,3 +547,11 @@
 /* ---- production additions ---- */
 .viewport { container-type: inline-size; position: relative; }
 .lb { position: fixed; }
+
+/* feedback2: between the container breakpoint (560px) and 640px viewport
+   width, apply the same uncluttered header (no CTA pill, icon-only burger) */
+@media (max-width: 640px) {
+  .site .head-cta { display: none; }
+  .site .burger { gap: 0; }
+  .site .burger > span:not(.bars) { display: none; }
+}
