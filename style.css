@@ -138,7 +138,9 @@
          downward shift on the img) without changing the frame size —
          waist-up composition; the bunny ears crop at the top on purpose */
       .hero-frame { border-radius: 10px; overflow: hidden; }
-      .hero-img img { width: 100%; height: 500px; object-fit: cover; object-position: 50% 26%; transform: scale(1.29); transform-origin: 50% 20%; }
+      /* feedback5: shift the character right (translateX before the scale)
+         so the bust sits at the horizontal center of the frame, lower area */
+      .hero-img img { width: 100%; height: 500px; object-fit: cover; object-position: 50% 26%; transform: translateX(30px) scale(1.29); transform-origin: 50% 20%; }
       .hero-cap { font-size: 11.5px; color: var(--faint); margin-top: 16px; letter-spacing: .06em; text-align: right; }
 
       /* availability calendar (JS-generated) */
@@ -459,7 +461,7 @@
         .fact b { font-size: 14px; }
         .btn { padding: 12px 18px; min-height: 44px; font-size: 13.5px; }
         .btn-row .btn { flex: 1 1 auto; }
-        .hero-img img { height: 300px; transform: scale(1.06); transform-origin: 50% 50%; }
+        .hero-img img { height: 300px; transform: translateX(19px) scale(1.15); transform-origin: 50% 35%; }
         .hero-img::after, .about-grid .ph::after { width: 34px; height: 34px; right: -6px; bottom: -6px; }
         .hero-cap { text-align: left; margin-top: 10px; }
         .sec { padding: 44px 0 10px; }
