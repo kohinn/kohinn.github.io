@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Kohinn | Contact</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,16 +20,15 @@
   </script>
 </head>
 <body class="v2">
+<div class="splash" id="splash" hidden>
+  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></div>
+  <div class="splash-bar"><i></i></div>
+</div>
+
 
 <header class="header">
   <div class="header-inner">
-    <div class="logo"><a href="index_jp.html">Kohinn</a></div>
-    <!-- PC: 常時表示のナビ / スマホ: ハンバーガーに切り替え -->
-    <nav class="header-nav" aria-label="メインメニュー">
-      <a href="illustration_jp.html">Illustration</a>
-      <a href="about_jp.html">About</a>
-      <a href="contact_jp.html" class="active">Contact</a>
-    </nav>
+    <div class="logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
 
     <div class="lang"><a href="contact_jp.html" class="active">JP</a> / <a href="contact.html">EN</a></div>
     <button class="burger" id="burgerBtn" aria-label="メニューを開く"><span></span><span></span><span></span></button>
@@ -72,6 +72,7 @@
         <div class="price-amount">5,000円〜</div>
         <p class="price-use">アイコン・プロフィール・サムネに</p>
         <p class="price-desc">上半身中心・背景なし</p>
+        <button type="button" class="plan-pick" data-plan="バストアップ">この内容で相談する</button>
         </div>
       </div>
       <div class="price-card">
@@ -81,6 +82,7 @@
         <div class="price-amount">8,000円〜</div>
         <p class="price-use">立ち絵・配信画面・告知に</p>
         <p class="price-desc">全身・背景なし</p>
+        <button type="button" class="plan-pick" data-plan="全身">この内容で相談する</button>
         </div>
       </div>
       <div class="price-card">
@@ -90,6 +92,7 @@
         <div class="price-amount">15,000円〜</div>
         <p class="price-use">メインビジュアル・大きな告知に</p>
         <p class="price-desc">全身＋描き込みのある背景</p>
+        <button type="button" class="plan-pick" data-plan="背景つき全身">この内容で相談する</button>
         </div>
       </div>
   </div>
@@ -97,18 +100,36 @@
   <div class="flow-steps"><span>①ご相談</span><span>②お見積り・お支払い</span><span>③ラフ確認</span><span>④清書・納品</span></div>
   <p class="contact-sub">返信の目安：2日以内</p>
 
+  <h2>オプション早見表</h2>
+  <p class="contact-sub">よくあるオプションの料金目安です。最終金額は必ず見積もりで確定します。</p>
+  <ul class="option-list"><li><span class="option-name">簡単な背景<span class="option-desc">単色・グラデーションなど</span></span><span class="option-value">＋3,000円〜</span></li><li><span class="option-name">R-18<span class="option-desc">18歳以上の方のみ。事前にご相談ください</span></span><span class="option-value">＋3,000円〜</span></li><li><span class="option-name">短納期<span class="option-desc">通常は2〜3週間。お受けできない場合もあります</span></span><span class="option-value">基本料金の＋50%〜</span></li><li><span class="option-name">商用利用<span class="option-desc">グッズ化・広告・二次配布など</span></span><span class="option-value">ご相談</span></li></ul>
+
   <h2>フォームから相談する</h2>
   <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="1faf647c-2bcd-4228-893e-3fa7fe0c7e55">
     <input type="hidden" name="subject" value="Kohinnサイトからのご相談">
+    <input type="hidden" name="redirect" value="https://studio.kohinn-art.workers.dev/thanks_jp">
     <label for="name">お名前</label>
     <input type="text" id="name" name="name" required>
     <label for="email">メールアドレス</label>
     <input type="email" id="email" name="email" required>
+    <label for="plan">ご希望のメニュー</label>
+    <select id="plan" name="plan">
+      <option value="">まだ決まっていない</option>
+      <option>バストアップ</option>
+      <option>全身</option>
+      <option>背景つき全身</option>
+    </select>
     <label for="message">ご相談内容</label>
     <textarea id="message" name="message" rows="5" required placeholder="例）キャラクターの全身を、配信用に描いてほしいです。"></textarea>
+    <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit" class="contact-submit">送信する</button>
+  <p class="form-note">2日以内に返信がない場合、確認漏れの可能性があります。お手数ですが、<a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">XのDM</a>にて直接ご連絡ください。</p>
   </form>
+
+  <div class="skeb-box">
+    <p>事前の相談なしで、リクエスト形式で頼みたい方はこちら<br><a href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">リクエスト形式のご依頼はこちら（Skeb）→</a></p>
+  </div>
 
   <hr>
 
@@ -130,9 +151,7 @@
   <details class="fold">
     <summary>オプションと納期・お支払い</summary>
     <div class="fold-body">
-  <ul class="option-list"><li><span class="option-name">簡単な背景<span class="option-desc">単色・グラデーションなど</span></span><span class="option-value">＋3,000円〜</span></li><li><span class="option-name">R-18<span class="option-desc">18歳以上の方のみ。事前にご相談ください</span></span><span class="option-value">＋3,000円〜</span></li><li><span class="option-name">短納期<span class="option-desc">通常は2〜3週間。お受けできない場合もあります</span></span><span class="option-value">基本料金の＋50%〜</span></li><li><span class="option-name">商用利用<span class="option-desc">グッズ化・広告・二次配布など</span></span><span class="option-value">ご相談</span></li></ul>
-
-  <p class="price-meta">納期の目安：2〜3週間　／　お支払い：制作開始前の先払い</p>
+    <p class="price-meta">納期の目安：2〜3週間　／　お支払い：制作開始前の先払い。PayPal（請求書）が基本です。銀行振込や、つなぐ等の仲介サービス経由をご希望の場合は、ご相談いただければ検討します。</p>
   <p class="note">※金額は目安です。ご内容を伺ってから、正式なお見積りをお出しします。</p>
     </div>
   </details>
@@ -146,8 +165,36 @@
       <ul><li>オプション（＋3,000円〜）として対応します。18歳以上の方、成人のキャラクターに限ります。</li><li>範囲は、露出の多いセクシーな表現までです。性器の描写や、過激な性描写はお受けしていません。詳しくは事前にご相談ください。</li><li>作例は、このサイトには掲載していません。ご希望の内容はご相談ください。</li></ul>
       <h3>対応が難しい内容</h3>
       <ul><li>過度な暴力表現</li><li>未成年に見えるキャラクターのR-18表現</li><li>特定の実在の方を対象とした二次創作</li><li>その他、公序良俗に反する内容</li></ul>
+      <h3>ファンアートの利用とAIについて</h3>
+      <ul><li>ファンアートは、描かせていただいたご本人様は個人利用の範囲で自由にお使いいただけます。その他の方は個人利用のみ可能です。商用利用・素材としての使用・収益につながる利用は禁止します。商用利用をご希望の場合は事前にご相談ください。無断の商用利用が確認された場合は、利用料をご請求する場合があります。</li><li>個人利用の範囲であっても、AI学習・AIサービスへの読み込み（入力）は禁止します。</li><li>権利元のガイドラインがある場合は、そちらが優先されます。</li></ul>
       <p class="note">既存の作品・キャラクターの二次創作は、各権利者のガイドラインで許可されている範囲のみお受けします。ラフ確認後の大幅な方向性の変更は、追加料金がかかる場合があります。</p>
     </div>
+  </details>
+
+  <h2>よくある質問</h2>
+  <details class="fold">
+    <summary>初めての依頼でも大丈夫ですか？</summary>
+    <div class="fold-body"><p>大丈夫です。「こんな絵がほしい」だけでも大丈夫ですので、気軽にご相談ください。</p></div>
+  </details>
+  <details class="fold">
+    <summary>資料は何を用意すればいいですか？</summary>
+    <div class="fold-body"><p>キャラクターの参考画像（あれば）、サイズ（バストアップ・全身・背景つき）、使いたい場面（配信・アイコンなど）の3つです。決まっていなくても大丈夫です。</p></div>
+  </details>
+  <details class="fold">
+    <summary>納期はどのくらいですか？</summary>
+    <div class="fold-body"><p>制作開始から2〜3週間が目安です。お問い合わせへの返信は2日以内を目安にしています。</p></div>
+  </details>
+  <details class="fold">
+    <summary>修正は何回まで無料ですか？</summary>
+    <div class="fold-body"><p>ラフ確認後の軽微な修正は、2回まで無料です。ラフ確認後の大幅な方向性の変更は、追加料金がかかる場合があります。</p></div>
+  </details>
+  <details class="fold">
+    <summary>支払いのタイミングと方法は？</summary>
+    <div class="fold-body"><p>制作開始前の先払いです。PayPal（請求書）が基本ですが、銀行振込や、つなぐ等の仲介サービス経由をご希望の場合はご相談いただければ検討します。</p></div>
+  </details>
+  <details class="fold">
+    <summary>商用利用はできますか？</summary>
+    <div class="fold-body"><p>事前にご相談ください。グッズ化・広告・二次配布を伴うご利用は別途のお見積もりになります。</p></div>
   </details>
 </section>
 
@@ -155,24 +202,23 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo">Kohinn</div>
-
+    <div class="footer-follow footer-follow-text">
+      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+    </div>
+    <div class="footer-logo"><a href="index_jp.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">イラストレーター</span></a></div>
     <nav class="footer-nav">
       <a href="index_jp.html">Home</a>
       <a href="illustration_jp.html">Illustration</a>
       <a href="about_jp.html">About</a>
-      <a href="contact_jp.html" class="active">Contact</a>
+      <a href="contact_jp.html">Contact</a>
     </nav>
-
-    <div class="footer-follow">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" aria-label="X"><span class="icon icon-x"></span></a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" aria-label="Pixiv"><span class="icon icon-pixiv"></span></a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" aria-label="Instagram"><span class="icon icon-instagram"></span></a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" aria-label="Bluesky"><span class="icon icon-bluesky"></span></a>
-      <a href="https://artstation.com/kohinn" target="_blank" aria-label="ArtStation"><span class="icon icon-artstation"></span></a>
-    </div>
-    
-    <p class="footer-copy">©2026 Kohinn</p>
+    <p class="footer-privacy"><a href="privacy_jp.html">プライバシーポリシー</a></p>
+    <p class="footer-copy">© 2026 Kohinn</p>
+    <p class="footer-rights">当サイトに掲載されているイラスト・文章等の著作物の無断転載・無断使用を禁止します。また、AI学習への利用も禁止します。</p>
   </div>
 </footer>
 

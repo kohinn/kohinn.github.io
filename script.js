@@ -317,3 +317,100 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
 });
+
+/* =========================================================
+   Redesign v11 additions: splash, availability calendar,
+   lightbox, plan picker
+========================================================= */
+document.addEventListener("DOMContentLoaded", () => {
+
+  /* ---- Splash: first visit only (localStorage flag) ---- */
+  const splash = document.getElementById("splash");
+  if (splash) {
+    let seen = false;
+    try { seen = !!localStorage.getItem("kohinn-splash-seen"); } catch (e) {}
+    if (!seen) {
+      splash.hidden = false;
+      let done = false;
+      const hide = () => {
+        if (done) return;
+        done = true;
+        splash.classList.add("done");
+        try { localStorage.setItem("kohinn-splash-seen", "1"); } catch (e) {}
+        setTimeout(() => { splash.hidden = true; }, 500);
+      };
+      const timer = setTimeout(hide, 2200);
+      splash.addEventListener("click", () => { clearTimeout(timer); hide(); });
+    }
+  }
+
+  /* ---- Availability calendar: auto-generated for the current month ----
+     To mark days as unavailable, add an entry below, e.g. "2027-01": [1, 2] */
+  const UNAVAILABLE = { "2026-12": [5, 8, 9, 10, 11, 12] };
+  document.querySelectorAll("[data-cal]").forEach((el) => {
+    const now = new Date();
+    const y = now.getFullYear(), mo = now.getMonth(), today = now.getDate();
+    const startDay = new Date(y, mo, 1).getDay();
+    const days = new Date(y, mo + 1, 0).getDate();
+    const key = `${y}-${String(mo + 1).padStart(2, "0")}`;
+    const busy = UNAVAILABLE[key] || [];
+    const title = LANG === "en"
+      ? now.toLocaleString("en-US", { month: "long" }) + " " + y
+      : `${y}年${mo + 1}月`;
+    const dows = LANG === "en" ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+                               : ["日", "月", "火", "水", "木", "金", "土"];
+    let html = `<div class="cal-title">${title}</div><div class="cal-grid">`;
+    dows.forEach(d => { html += `<div class="cal-dow">${d}</div>`; });
+    for (let i = 0; i < startDay; i++) html += `<div></div>`;
+    for (let d = 1; d <= days; d++) {
+      const isBusy = busy.includes(d);
+      const cls = ["cal-day"];
+      if (isBusy) cls.push("busy");
+      if (d < today) cls.push("past");
+      if (d === today) cls.push("today");
+      const dot = (!isBusy && d >= today) ? `<span class="dot">○</span>` : `<span class="dot"></span>`;
+      html += `<div class="${cls.join(" ")}"><span>${d}</span>${dot}</div>`;
+    }
+    html += `</div>`;
+    el.innerHTML = html;
+  });
+
+  /* ---- Lightbox for the Illustration gallery ---- */
+  const galleryEl = document.getElementById("gallery");
+  if (galleryEl) {
+    const lb = document.createElement("div");
+    lb.className = "lightbox";
+    lb.hidden = true;
+    lb.innerHTML = `<button class="lb-close" aria-label="Close">×</button><img alt=""><a class="lb-link" href="#"></a>`;
+    document.body.appendChild(lb);
+    const lbImg = lb.querySelector("img");
+    const lbLink = lb.querySelector(".lb-link");
+    const closeLb = () => { lb.hidden = true; document.body.classList.remove("lb-open"); };
+    lb.addEventListener("click", (e) => { if (e.target !== lbLink) closeLb(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
+    galleryEl.addEventListener("click", (e) => {
+      const a = e.target.closest(".gallery-item a");
+      if (!a) return;
+      const im = a.querySelector("img");
+      if (!im) return;
+      e.preventDefault();
+      lbImg.src = im.src.replace(/-t\.webp($|\?)/, "-l.webp$1");
+      lbImg.alt = im.alt || "";
+      lbLink.href = a.href;
+      lbLink.textContent = LANG === "en" ? "View details →" : "詳細を見る →";
+      lb.hidden = false;
+      document.body.classList.add("lb-open");
+    });
+  }
+
+  /* ---- Contact: plan picker buttons ---- */
+  document.querySelectorAll(".plan-pick").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const sel = document.getElementById("plan");
+      if (!sel) return;
+      sel.value = btn.dataset.plan;
+      sel.scrollIntoView({ behavior: "smooth", block: "center" });
+      try { sel.focus({ preventScroll: true }); } catch (e) {}
+    });
+  });
+});

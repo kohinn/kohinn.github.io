@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Kohinn | Character Illustration &amp; Portfolio</title>
 
-  <meta name="description" content="Kohinn is a character illustrator specializing in VTuber art, original characters, and character design.">
+  <meta name="description" content="Kohinn is a character illustrator creating illustrations for VTubers and original characters. Commissions are open.">
 
   <!-- OGP & hreflang -->
   <meta property="og:title" content="Kohinn | Character Illustration &amp; Portfolio">
@@ -34,17 +35,15 @@
   </script>
 </head>
 <body class="home-page v2">
+<div class="splash" id="splash" hidden>
+  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></div>
+  <div class="splash-bar"><i></i></div>
+</div>
+
 
 <header class="header">
   <div class="header-inner">
-    <div class="logo"><a href="index.html">Kohinn</a></div>
-
-    <!-- PC: Always visible nav / Mobile: Hamburger menu -->
-    <nav class="header-nav" aria-label="Main menu">
-      <a href="illustration.html">Illustration</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
 
     <div class="lang"><a href="index_jp.html">JP</a> / <a href="index.html" class="active">EN</a></div>
     <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -117,28 +116,69 @@
 
 
 
+  <!-- Price summary (details are on the Contact page) -->
+  <section class="home-price">
+    <header class="section-head">
+      <h2 class="section-title">PRICE</h2>
+      <p class="section-sub">Estimated Rates</p>
+    </header>
+    <ul class="price-list">
+      <li><span class="price-name">Bust-up<span class="price-use-line">For streaming icons &amp; thumbnails</span></span><span class="price-value">From $35</span></li>
+      <li><span class="price-name">Full Body<span class="price-use-line">For character sheets / reference sheets</span></span><span class="price-value">From $55</span></li>
+      <li><span class="price-name">Full Body + Background<span class="price-use-line">For key visuals and big announcements</span></span><span class="price-value">From $100</span></li>
+    </ul>
+    <p class="section-link"><a href="contact.html" class="arrow-link">Full Pricing &amp; How to Order →</a></p>
+  </section>
+
+  <!-- Availability calendar (auto-generated) -->
+  <section class="avail">
+    <header class="section-head">
+      <h2 class="section-title">AVAILABILITY</h2>
+      <p class="section-sub">Open Days This Month</p>
+    </header>
+    <p class="avail-lead">Instead of a vague &ldquo;open / closed&rdquo; sign, this calendar shows the actual days I can start working on an illustration. Any ○ day can be a start date — delivery is about 2–3 weeks from the start of production.</p>
+    <div class="avail-calendar" data-cal></div>
+    <ul class="avail-legend">
+      <li><span class="lg-open">○</span> Available</li>
+      <li><span class="lg-busy">12</span> Unavailable (busy)</li>
+      <li><span class="lg-today"></span> Today</li>
+    </ul>
+    <p class="avail-note">Availability is updated as plans change — this calendar always shows the latest for the current month.</p>
+  </section>
+
+  <!-- News -->
+  <section class="news">
+    <header class="section-head">
+      <h2 class="section-title">NEWS</h2>
+      <p class="section-sub">Updates</p>
+    </header>
+    <ul class="news-list">
+      <li><time datetime="2026-12-01">2026.12.01</time><span>New illustration added: Serena in a bunny outfit (see the Illustration page).</span></li>
+      <li><time datetime="2026-11-30">2026.11.30</time><span>Updated my reply timeframe to &ldquo;within 2 days&rdquo;.</span></li>
+    </ul>
+  </section>
+
 </main>
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo">Kohinn</div>
-
+    <div class="footer-follow footer-follow-text">
+      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+    </div>
+    <div class="footer-logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
     <nav class="footer-nav">
       <a href="index.html">Home</a>
       <a href="illustration.html">Illustration</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
-
-    <div class="footer-follow">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" aria-label="X"><span class="icon icon-x"></span></a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" aria-label="Pixiv"><span class="icon icon-pixiv"></span></a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" aria-label="Instagram"><span class="icon icon-instagram"></span></a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" aria-label="Bluesky"><span class="icon icon-bluesky"></span></a>
-      <a href="https://artstation.com/kohinn" target="_blank" aria-label="ArtStation"><span class="icon icon-artstation"></span></a>
-    </div>
-
-    <p class="footer-copy">©2026 Kohinn</p>
+    <p class="footer-privacy"><a href="privacy.html">Privacy Policy</a></p>
+    <p class="footer-copy">© 2026 Kohinn</p>
+    <p class="footer-rights">All illustrations and text on this site may not be reproduced or used without permission. Use of any content for AI training is also prohibited.</p>
   </div>
 </footer>
 
