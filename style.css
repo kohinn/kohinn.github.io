@@ -134,7 +134,11 @@
       .btn-line-w { background: #fff; border-color: var(--line); color: var(--ink); }
       .hero-img { position: relative; }
       .hero-img::after { content: ""; position: absolute; right: -10px; bottom: -10px; width: 54px; height: 54px; border-right: 3px solid var(--teal); border-bottom: 3px solid var(--teal); border-bottom-right-radius: 10px; }
-      .hero-img img { width: 100%; height: 500px; object-fit: cover; object-position: top center; border-radius: 10px; }
+      /* feedback4: clip wrapper so the hero photo can be reframed (zoom +
+         downward shift on the img) without changing the frame size —
+         waist-up composition; the bunny ears crop at the top on purpose */
+      .hero-frame { border-radius: 10px; overflow: hidden; }
+      .hero-img img { width: 100%; height: 500px; object-fit: cover; object-position: 50% 26%; transform: scale(1.29); transform-origin: 50% 20%; }
       .hero-cap { font-size: 11.5px; color: var(--faint); margin-top: 16px; letter-spacing: .06em; text-align: right; }
 
       /* availability calendar (JS-generated) */
@@ -181,7 +185,9 @@
       .role .go { font-size: 13px; font-weight: 700; color: var(--green-deep); margin-top: 6px; display: inline-block; }
 
       /* sections */
-      .sec { padding: 46px 0 8px; }
+      /* feedback4: widen section rhythm site-wide (gap between sections
+         54px -> 76px) */
+      .sec { padding: 62px 0 14px; }
       .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; flex-wrap: wrap; }
       .sec-head h2 { font-size: 25px; font-weight: 900; display: inline-flex; align-items: center; gap: 11px; }
       .sec-head h2::before { content: ""; width: 9px; height: 9px; background: var(--grad); flex: none; border-radius: 2px; }
@@ -354,9 +360,12 @@
       .f-field input, .f-field select, .f-field textarea {
         font: inherit; font-size: 14px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 8px;
         background: var(--soft); color: var(--ink); width: 100%;
+        /* feedback4: border-box so width:100% includes padding+border — with
+           content-box the fields stuck out ~28px past the form card's edge */
+        box-sizing: border-box;
       }
       .f-field textarea { min-height: 96px; resize: vertical; }
-      .form-card .btn { margin-top: 18px; width: 100%; }
+      .form-card .btn { margin-top: 18px; width: 100%; box-sizing: border-box; }
       .form-msg { margin-top: 12px; font-size: 13px; color: var(--green-deep); background: var(--pale); border-radius: 8px; padding: 10px 14px; }
       /* form completion screen */
       .form-done { border: 1px solid var(--pale-line); background: var(--pale); border-radius: 12px; padding: 36px 28px; text-align: center; }
@@ -450,10 +459,10 @@
         .fact b { font-size: 14px; }
         .btn { padding: 12px 18px; min-height: 44px; font-size: 13.5px; }
         .btn-row .btn { flex: 1 1 auto; }
-        .hero-img img { height: 300px; }
+        .hero-img img { height: 300px; transform: scale(1.06); transform-origin: 50% 50%; }
         .hero-img::after, .about-grid .ph::after { width: 34px; height: 34px; right: -6px; bottom: -6px; }
         .hero-cap { text-align: left; margin-top: 10px; }
-        .sec { padding: 30px 0 4px; }
+        .sec { padding: 44px 0 10px; }
         .sec-head { margin-bottom: 13px; gap: 9px; }
         .sec-head h2 { font-size: 19px; gap: 8px; }
         .sec-head p { font-size: 12.5px; }
