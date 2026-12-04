@@ -1,4 +1,203 @@
 /* =========================================================
+   Kohinn site script — ported from design mock v11.
+   (Calendar / drawer / plan picks / filter / lightbox / splash)
+   Legacy work-detail & gallery code is appended at the bottom
+   for work_detail.html / work_detail_en.html, unchanged.
+========================================================= */
+(function () {
+  var LANG = document.documentElement.lang === 'ja' ? 'jp' : 'en';
+  var STR = {
+  "en": {
+    "pick.tap": "Tap to select",
+    "pick.sel": "Selected — set in the form",
+    "lb.hint": "Click outside the image, or the × button, to close",
+    "lb.close": "Close"
+  },
+  "jp": {
+    "pick.tap": "タップで選択",
+    "pick.sel": "選択中 — フォームに反映済み",
+    "lb.hint": "画像の外側か × ボタンで閉じます",
+    "lb.close": "閉じる"
+  }
+};
+  function t(key) { return (STR[LANG] && STR[LANG][key]) || STR.en[key] || ''; }
+  var MONTHS_EN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DOW = { en: ['Su','Mo','Tu','We','Th','Fr','Sa'], jp: ['日','月','火','水','木','金','土'] };
+
+  /* ---- auto calendar: built from the viewer's current date, no manual updates ---- */
+  function buildCalendars(root) {
+    var now = new Date();
+    var y = now.getFullYear(), m = now.getMonth(), today = now.getDate();
+    var firstDow = new Date(y, m, 1).getDay();
+    var daysInMonth = new Date(y, m + 1, 0).getDate();
+    var title = LANG === 'jp' ? (y + '年' + (m + 1) + '月') : (MONTHS_EN[m] + ' ' + y);
+    var label = LANG === 'jp' ? title : (MONTHS_EN[m].toUpperCase() + ' ' + y);
+    var head = LANG === 'jp' ? ((m + 1) + '月の制作枠を受付中') : ('Now booking for ' + MONTHS_EN[m]);
+    root.querySelectorAll('[data-cal-label]').forEach(function (el) { el.textContent = label; });
+    root.querySelectorAll('[data-cal-head]').forEach(function (el) { el.textContent = head; });
+    root.querySelectorAll('[data-cal]').forEach(function (el) {
+      var dow = DOW[LANG];
+      var html = '<div class="cal-head"><b>' + title + '</b><span>AVAILABILITY</span></div><table><tr>';
+      for (var i = 0; i < 7; i++) {
+        html += '<th' + (i === 0 ? ' class="sun"' : i === 6 ? ' class="sat"' : '') + '>' + dow[i] + '</th>';
+      }
+      html += '</tr>';
+      var day = 1;
+      for (var row = 0; row < 6 && day <= daysInMonth; row++) {
+        html += '<tr>';
+        for (var col = 0; col < 7; col++) {
+          if ((row === 0 && col < firstDow) || day > daysInMonth) {
+            html += '<td></td>';
+          } else {
+            var cls = '';
+            var isDec2026 = (y === 2026 && m === 11);
+            var busyDec2026 = [5, 8, 9, 10, 11, 12];
+            if (day === today) cls = 'today';
+            else if (!isDec2026 && day < today) cls = 'off';
+            if (isDec2026) {
+              if (busyDec2026.indexOf(day) !== -1) cls = (cls ? cls + ' busy' : 'busy');
+              else cls = (cls ? cls + ' av' : 'av');
+            } else if (day >= today && (col === 0 || col === 3 || col === 6)) {
+              cls = (cls ? cls + ' av' : 'av');
+            }
+            html += '<td' + (cls ? ' class="' + cls + '"' : '') + '><span class="d">' + day + '</span></td>';
+            day++;
+          }
+        }
+        html += '</tr>';
+      }
+      html += '</table>';
+      el.innerHTML = html;
+      el.setAttribute('aria-label', title);
+    });
+  }
+
+  function wire(root) {
+    root.querySelectorAll('a[href^="#"]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        var id = el.getAttribute('href');
+        if (id.length > 1) {
+          var target = root.querySelector(id);
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ block: 'start', behavior: 'smooth' });
+          }
+        } else { e.preventDefault(); }
+      });
+    });
+    /* hamburger drawer */
+    var head = root.querySelector('.s-head');
+    var burger = root.querySelector('.burger');
+    if (head && burger) {
+      burger.addEventListener('click', function () {
+        var open = head.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      root.querySelectorAll('.drawer a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          head.classList.remove('open');
+          burger.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+    /* pricing pick -> form select */
+    var picks = root.querySelectorAll('.plan.pick');
+    var select = root.querySelector('.plan-select');
+    function syncPicks() {
+      picks.forEach(function (c) {
+        var on = c.classList.contains('sel');
+        var st = c.querySelector('.pick-state');
+        if (st) st.textContent = on ? t('pick.sel') : t('pick.tap');
+      });
+    }
+    picks.forEach(function (card) {
+      card.addEventListener('click', function () {
+        picks.forEach(function (c) { c.classList.remove('sel'); });
+        card.classList.add('sel');
+        if (select) select.value = card.getAttribute('data-plan');
+        syncPicks();
+      });
+    });
+    if (select) {
+      select.addEventListener('change', function () {
+        picks.forEach(function (c) { c.classList.toggle('sel', c.getAttribute('data-plan') === select.value); });
+        syncPicks();
+      });
+    }
+    /* illustration category filter */
+    var chips = root.querySelectorAll('.chip[data-filter]');
+    var tiles = root.querySelectorAll('.tile[data-cat]');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.getAttribute('data-filter');
+        chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        tiles.forEach(function (tl) {
+          var cats = tl.getAttribute('data-cat').split(' ');
+          tl.style.display = (f === 'all' || cats.indexOf(f) !== -1) ? '' : 'none';
+        });
+      });
+    });
+    /* lightbox */
+    var zoomImgs = root.querySelectorAll('img[data-zoom]');
+    if (zoomImgs.length) {
+      var lb = document.createElement('div');
+      lb.className = 'lb';
+      lb.hidden = true;
+      lb.innerHTML = '<button type="button" class="lb-close" aria-label="Close">&times;</button><img alt="" /><p class="lb-cap"></p><p class="lb-hint"></p>';
+      document.body.appendChild(lb);
+      var lbImg = lb.querySelector('img');
+      var lbCap = lb.querySelector('.lb-cap');
+      var lbHint = lb.querySelector('.lb-hint');
+      var lbClose = lb.querySelector('.lb-close');
+      lb.addEventListener('click', function (e) {
+        if (e.target !== lbImg) { lb.hidden = true; }
+      });
+      zoomImgs.forEach(function (im) {
+        im.addEventListener('click', function () {
+          lbImg.src = im.getAttribute('src');
+          lbImg.alt = im.getAttribute('alt') || '';
+          var tile = im.closest('.work');
+          var h = tile ? tile.querySelector('.meta h3') : null;
+          var p = tile ? tile.querySelector('.meta p') : null;
+          lbCap.textContent = (h ? h.textContent : '') + (p ? ' — ' + p.textContent : '');
+          lbHint.textContent = t('lb.hint');
+          lbClose.setAttribute('aria-label', t('lb.close'));
+          lb.hidden = false;
+        });
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    wire(document);
+    buildCalendars(document);
+  });
+})();
+
+/* ---- splash (first visit only, ~2.2s, localStorage) ---- */
+(function () {
+  var splash = document.getElementById('splash');
+  if (!splash) return;
+  var KEY = 'kohinn-splash-seen';
+  var timer = null;
+  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
+  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  function hide() {
+    splash.classList.add('done');
+    mark();
+    if (timer) { clearTimeout(timer); timer = null; }
+  }
+  splash.addEventListener('click', hide);
+  if (seen()) { splash.classList.add('done'); }
+  else { timer = setTimeout(hide, 2200); }
+})();
+
+
+/* =========================================================
+   LEGACY (unchanged): work detail pages / old gallery code.
+   Only activates on pages that contain the old markup.
+========================================================= */
+/* =========================================================
    日本語ページ・英語ページ共通のスクリプト
    <html lang="en"> のページは英語、それ以外は日本語で動きます。
 ========================================================= */

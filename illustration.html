@@ -1,128 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Kohinn | Illustration</title>
-  <meta name="description" content="Kohinn's illustration portfolio featuring original characters and fan art.">
-
-  <!-- OGP & hreflang -->
-  <meta property="og:title" content="Kohinn | Illustration Gallery">
-  <meta property="og:description" content="Illustration portfolio featuring original characters, VTubers, and fan art.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://studio.kohinn-art.workers.dev/illustration">
-  <meta property="og:image" content="https://studio.kohinn-art.workers.dev/img/og_image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="en" href="https://studio.kohinn-art.workers.dev/illustration">
-  <link rel="alternate" hreflang="ja" href="https://studio.kohinn-art.workers.dev/illustration_jp">
-  <link rel="alternate" hreflang="x-default" href="https://studio.kohinn-art.workers.dev/illustration">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
-  <link rel="preload" href="works_en.json" as="fetch" crossorigin>
-  <link rel="stylesheet" href="style.css">
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-V286NXLCKF');
-  </script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kohinn | Illustration</title>
+<meta name="description" content="Kohinn's illustration portfolio featuring original characters and fan art." />
+<meta property="og:title" content="Kohinn | Illustration" />
+<meta property="og:description" content="Kohinn's illustration portfolio featuring original characters and fan art." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://studio.kohinn-art.workers.dev/img/og_image.png" />
+<link rel="alternate" hreflang="en" href="https://studio.kohinn-art.workers.dev/illustration.html" /><link rel="alternate" hreflang="ja" href="https://studio.kohinn-art.workers.dev/illustration_jp.html" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V286NXLCKF');</script>
 </head>
-<body class="v2">
-<div class="splash" id="splash" hidden>
-  <div class="splash-logo"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></div>
-  <div class="splash-bar"><i></i></div>
+<body>
+<div class="splash" id="splash" role="presentation" aria-hidden="true">
+      <div class="splash-logo"><span class="splash-K">K</span><span>o</span><span>h</span><span class="wm-i">ı</span><span>n</span><span>n</span></div>
+      <p class="splash-sub">Illustrator</p>
+      <div class="splash-bar"><i></i></div>
+      <p class="splash-skip">TAP TO SKIP</p>
+    </div>
+<div class="viewport">
+
+      <div class="site">
+        <header class="s-head">
+          <div class="s-head-in">
+            <a class="logo" href="index.html" aria-label="Kohinn — Illustrator"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">Illustrator</span></a>
+            <div class="head-right">
+              <a href="contact.html" class="head-cta">Commission</a>
+              <button type="button" class="burger" aria-expanded="false"><span class="bars"><i></i><i></i><i></i></span><span>MENU</span></button>
+            </div>
+            <nav class="drawer">
+              <a class="d-link" href="index.html"><span>Home</span><span class="arr">›</span></a>
+              <a class="d-link on" href="illustration.html"><span>Illustration</span><span class="arr">›</span></a>
+              <a class="d-link" href="about.html"><span>About</span><span class="arr">›</span></a>
+              <a class="d-link" href="contact.html"><span>Contact</span><span class="arr">›</span></a>
+              <div class="d-sep"></div>
+              <div class="d-label">Links</div>
+              <a class="d-ext" href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://www.artstation.com/kohinn" target="_blank" rel="noopener">ArtStation<span class="arr">↗</span></a>
+              <a class="d-ext" href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skeb<span class="arr">↗</span></a>
+            <a class="d-ext" href="illustration_jp.html">日本語<span class="arr">›</span></a></nav>
+          </div>
+        </header>
+
+        <div class="wrap">
+          <div class="page-title">
+            <span class="kicker">Gallery</span>
+            <h1>Illustration</h1>
+            <p>A collection of fan art and original character illustrations.</p>
+          </div>
+
+          <div class="chips" style="margin-top:22px">
+            <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="fanart" aria-pressed="false">Fan art</button>
+            <button type="button" class="chip" data-filter="original" aria-pressed="false">Original</button>
+          </div>
+
+          <div class="works"><article class="work tile" data-cat="original"><div class="ph"><img src="thumbs/original-serena-bunny-m.webp" alt="Original character Serena in a bunny outfit" data-zoom><span class="cat-chip g">Original</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Serena</h3><p>Original character / Full body</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/oumiya-emma1-m.webp" alt="Fan art of Oumiya Emma (bust-up)" data-zoom><span class="cat-chip">Fan art</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Oumiya Emma</h3><p>VTuber fan art / Bust-up</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya5-m.webp" alt="Fan art of Zentreya (bust-up)" data-zoom><span class="cat-chip">Fan art</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuber fan art / Bust-up</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya4-m.webp" alt="Fan art of Zentreya (bust-up)" data-zoom><span class="cat-chip">Fan art</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuber fan art / Bust-up</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/zentreya3-m.webp" alt="Fan art of Zentreya (bust-up)" data-zoom><span class="cat-chip">Fan art</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Zentreya</h3><p>VTuber fan art / Bust-up</p></div></article><article class="work tile" data-cat="original"><div class="ph tall"><img src="thumbs/original-serena-m.webp" alt="Original character Serena, full-body standing illustration" data-zoom><span class="cat-chip g">Original</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Serena</h3><p>Original character / Full body</p></div></article><article class="work tile" data-cat="fanart"><div class="ph"><img src="thumbs/sunaffy-m.webp" alt="Fan art of Snuffy — full illustration with a beach background" data-zoom><span class="cat-chip">Fan art</span><span class="zoom-badge" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="#24333d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg></span></div><div class="meta"><h3>Snuffy</h3><p>Full illustration / With background</p></div></article><div class="tile-more tile" data-cat="all fanart original">
+              <h3>Sketches &amp; works in progress</h3>
+              <p>Rough sketches, WIPs and smaller pieces are posted as they happen:</p>
+              <p><a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X →</a><br><a href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram →</a></p>
+            </div></div>
+
+          <p class="fan-note">About fan art: The person a piece was drawn for is free to use it for personal use. Everyone else may use fan art for personal use only. Commercial use, use as source material or assets, and any use connected to earning money are prohibited. If you would like to use a piece commercially, please contact me in advance. If unauthorized commercial use is found, a usage fee may be charged. Where the rights holder (such as an agency) has its own guidelines, those guidelines take precedence.</p>
+
+          <div class="cta-band">
+            <div>
+              <h2>Like what you see?</h2>
+              <p>Commissions are taken at this quality level. Pricing and the order form are on the Contact page.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-green" href="contact.html">Go to Contact</a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="s-foot">
+          <div class="wrap s-foot-in">
+            <span class="foot-brand"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">Illustrator</span></span><span class="copy">© 2026 Kohinn</span>
+            <a class="foot-privacy" href="privacy.html">Privacy Policy</a>
+            <span class="rights">Unauthorized reproduction or use of the illustrations, text and other works on this site is prohibited. Use of this site's content for AI training is also prohibited.</span>
+            <span class="ext">
+              <a href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X</a>
+              <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+              <a href="https://www.instagram.com/kohinn.ver2/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
+              <a href="https://www.artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
+              <a href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skeb</a>
+            </span>
+            
+          </div>
+        </footer>
+      </div>
+    
 </div>
-
-
-<header class="header">
-  <div class="header-inner">
-    <div class="logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
-
-    <div class="lang"><a href="illustration_jp.html">JP</a> / <a href="illustration.html" class="active">EN</a></div>
-    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<nav class="menu" id="navMenu">
-  <div class="menu-inner">
-    <h2 class="menu-title">MENU</h2>
-    <ul class="menu-nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="illustration.html">Illustration</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <hr>
-    <ul class="menu-follow">
-      <li><a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener"><span class="icon icon-x"></span>X</a></li>
-      <li><a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener"><span class="icon icon-pixiv"></span>Pixiv</a></li>
-      <li><a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener"><span class="icon icon-instagram"></span>Instagram</a></li>
-      <li><a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener"><span class="icon icon-bluesky"></span>Bluesky</a></li>
-      <li><a href="https://artstation.com/kohinn" target="_blank" rel="noopener"><span class="icon icon-artstation"></span>ArtStation</a></li>
-    </ul>
-    <hr>
-  </div>
-</nav>
-
-<main>
-
-  <!-- =========================
-       Gallery (Auto-generated)
-  ========================== -->
-  <section class="illust-page">
-    <header class="section-head">
-      <h1 class="section-title">ILLUSTRATION</h1>
-      <p class="section-sub">Gallery</p>
-    </header>
-
-    <div class="filter-tabs">
-      <button data-filter="all" class="active">All</button>
-      <button data-filter="original">Original</button>
-      <button data-filter="fanart">Fan Art</button>
-    </div>
-
-    <div class="gallery" id="gallery"></div>
-
-    <p class="fan-note">About fan art: if you are the person depicted, please feel free to use the artwork for personal use. For everyone else, personal use only — commercial use, use as source material, or any use connected to revenue is prohibited. Even within personal use, uploading these illustrations to AI services or using them for AI training is prohibited. Where the rights holder has official guidelines, those guidelines take precedence.</p>
-
-    <!-- CTA after viewing gallery -->
-    <div class="about-cta">
-      <p class="about-cta-text">Interested in commissioning an illustration? Feel free to reach out.</p>
-      <a href="contact.html" class="btn btn-primary">Pricing &amp; Commissions</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-follow footer-follow-text">
-      <a href="https://twitter.com/V_Kohinn" target="_blank" rel="noopener">X</a>
-      <a href="https://bsky.app/profile/kohinnver2.bsky.social" target="_blank" rel="noopener">Bluesky</a>
-      <a href="https://instagram.com/kohinn.ver2" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.pixiv.net/users/92080067" target="_blank" rel="noopener">pixiv</a>
-      <a href="https://artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
-    </div>
-    <div class="footer-logo"><a href="index.html" class="wordmark" aria-label="Kohinn"><span class="wm"><span class="wm-k">K</span>oh<span class="wm-i">ı</span>nn</span><span class="wm-sub">Illustrator</span></a></div>
-    <nav class="footer-nav">
-      <a href="index.html">Home</a>
-      <a href="illustration.html">Illustration</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <p class="footer-privacy"><a href="privacy.html">Privacy Policy</a></p>
-    <p class="footer-copy">© 2026 Kohinn</p>
-    <p class="footer-rights">All illustrations and text on this site may not be reproduced or used without permission. Use of any content for AI training is also prohibited.</p>
-  </div>
-</footer>
-
 <script src="script.js"></script>
 </body>
 </html>
-
