@@ -580,3 +580,17 @@
   .site .burger { gap: 0; }
   .site .burger > span:not(.bars) { display: none; }
 }
+
+/* 2026-12 simplification: hide category chips, guide cards on home */
+.cat-chip { display: none !important; }
+.guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.guide-card {
+  display: block; text-decoration: none; background: #fff;
+  border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.guide-card:hover { border-color: var(--pale-line); transform: translateY(-2px); }
+.guide-card h3 { font-size: 17px; margin-bottom: 6px; }
+.guide-card p { font-size: 13px; color: var(--sub); line-height: 1.7; }
+.guide-card .go { display: inline-block; margin-top: 10px; font-weight: 700; color: var(--green-deep); }
+@media (max-width: 720px) { .guide-grid { grid-template-columns: 1fr; } }
