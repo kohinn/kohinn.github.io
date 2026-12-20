@@ -1,5 +1,20 @@
 [
   {
+    "id": "Zentreya6",
+    "title": "ENVTuber<br>「Zentreya」ファンアート",
+    "image": "images/zentreya-xmas.webp",
+    "thumb": "thumbs/zentreya6-t.webp",
+    "medium": "thumbs/zentreya6-m.webp",
+    "large": "thumbs/zentreya6-l.webp",
+    "w": 1600,
+    "h": 2263,
+    "date": "2026-12",
+    "series": "vtuber",
+    "description": "",
+    "tools": "CLIP STUDIO PAINT PRO",
+    "release": "2026年12月"
+  },
+  {
     "id": "original-serena-bunny",
     "title": "オリジナルキャラクター",
     "image": "images/serena-bunny.webp",
