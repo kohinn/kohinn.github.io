@@ -62,38 +62,6 @@
     "release": "Nov 2026"
   },
   {
-    "id": "Zentreya4",
-    "title": "ENVTuber<br>\"Zentreya\" Fan Art",
-    "image": "images/zentreya4.webp",
-    "thumb": "thumbs/zentreya4-t.webp",
-    "medium": "thumbs/zentreya4-m.webp",
-    "large": "thumbs/zentreya4-l.webp",
-    "w": 1600,
-    "h": 2263,
-    "date": "2026-11",
-    "series": "vtuber",
-    "description": "",
-    "tools": "CLIP STUDIO PAINT PRO",
-    "duration": "5 days",
-    "release": "Nov 2026"
-  },
-  {
-    "id": "Zentreya3",
-    "title": "ENVTuber<br>\"Zentreya\" Fan Art",
-    "image": "https://kohinn.github.io/kohinn-images/zen3.webp",
-    "date": "2026-11",
-    "thumb": "thumbs/zentreya3-t.webp",
-    "medium": "thumbs/zentreya3-m.webp",
-    "large": "thumbs/zentreya3-l.webp",
-    "w": 1600,
-    "h": 2263,
-    "series": "vtuber",
-    "description": "",
-    "tools": "CLIP STUDIO PAINT PRO",
-    "duration": "4 days",
-    "release": "Nov 2026"
-  },
-  {
     "id": "original-serena",
     "title": "Original Character",
     "image": "images/serena-sitting.webp",
