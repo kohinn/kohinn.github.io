@@ -1,5 +1,20 @@
 [
   {
+    "id": "Zentreya6",
+    "title": "ENVTuber<br>\"Zentreya\" Fan Art",
+    "image": "images/zentreya-xmas.webp",
+    "thumb": "thumbs/zentreya6-t.webp",
+    "medium": "thumbs/zentreya6-m.webp",
+    "large": "thumbs/zentreya6-l.webp",
+    "w": 1600,
+    "h": 2263,
+    "date": "2026-12",
+    "series": "vtuber",
+    "description": "",
+    "tools": "CLIP STUDIO PAINT PRO",
+    "release": "Dec 2026"
+  },
+  {
     "id": "original-serena-bunny",
     "title": "Original Character",
     "image": "images/serena-bunny.webp",
