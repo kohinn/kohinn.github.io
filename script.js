@@ -206,7 +206,7 @@ const LANG = document.documentElement.lang === "en" ? "en" : "ja";
 const I18N = {
   ja: {
     data: "works.json",
-    list: "illustration_jp.html",
+    list: "index_jp.html",
     detail: "work_detail.html",
     contact: "contact_jp.html",
     loading: "読み込み中...",
@@ -225,7 +225,7 @@ const I18N = {
   },
   en: {
     data: "works_en.json",
-    list: "illustration.html",
+    list: "index.html",
     detail: "work_detail_en.html",
     contact: "contact.html",
     loading: "Loading...",
@@ -588,3 +588,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+/* ---- v16: mobile sticky "go to form" button (Contact only) ---- */
+(function () {
+  var btn = document.querySelector('.sticky-form-btn');
+  var form = document.getElementById('form-contact');
+  if (!btn || !form || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    btn.classList.toggle('hide', entries[0].isIntersecting);
+  }, { rootMargin: '-40% 0px -40% 0px' }).observe(form);
+})();
