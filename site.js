@@ -8,22 +8,7 @@
   };
   var t = STR[LANG];
 
-  /* splash — first visit only */
-  var splash = document.getElementById('splash');
-  if (splash) {
-    var KEY = 'kohinn-splash-seen';
-    var seen = false;
-    try { seen = localStorage.getItem(KEY) === '1'; } catch (e) {}
-    var hide = function () {
-      splash.classList.add('done');
-      try { localStorage.setItem(KEY, '1'); } catch (e) {}
-    };
-    if (seen) { splash.classList.add('done'); }
-    else {
-      splash.addEventListener('click', hide);
-      setTimeout(hide, 2100);
-    }
-  }
+  /* loading indicator is handled by the inline script after #splash */
 
   /* hamburger drawer */
   var head = document.querySelector('.s-head');
