@@ -174,23 +174,7 @@
   });
 })();
 
-/* ---- splash (first visit only, ~2.2s, localStorage) ---- */
-(function () {
-  var splash = document.getElementById('splash');
-  if (!splash) return;
-  var KEY = 'kohinn-splash-seen';
-  var timer = null;
-  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
-  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
-  function hide() {
-    splash.classList.add('done');
-    mark();
-    if (timer) { clearTimeout(timer); timer = null; }
-  }
-  splash.addEventListener('click', hide);
-  if (seen()) { splash.classList.add('done'); }
-  else { timer = setTimeout(hide, 2200); }
-})();
+/* loading indicator is handled by the inline script after #splash */
 
 
 /* =========================================================
@@ -522,26 +506,6 @@ document.addEventListener("DOMContentLoaded", () => {
    lightbox, plan picker
 ========================================================= */
 document.addEventListener("DOMContentLoaded", () => {
-
-  /* ---- Splash: first visit only (localStorage flag) ---- */
-  const splash = document.getElementById("splash");
-  if (splash) {
-    let seen = false;
-    try { seen = !!localStorage.getItem("kohinn-splash-seen"); } catch (e) {}
-    if (!seen) {
-      splash.hidden = false;
-      let done = false;
-      const hide = () => {
-        if (done) return;
-        done = true;
-        splash.classList.add("done");
-        try { localStorage.setItem("kohinn-splash-seen", "1"); } catch (e) {}
-        setTimeout(() => { splash.hidden = true; }, 500);
-      };
-      const timer = setTimeout(hide, 2200);
-      splash.addEventListener("click", () => { clearTimeout(timer); hide(); });
-    }
-  }
 
   /* ---- Availability calendar ----
      Built by the module at the top of this file (buildCalendars),

@@ -13,18 +13,19 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" /></noscript>
 <link rel="stylesheet" href="style.css" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V286NXLCKF');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V286NXLCKF');window.addEventListener('load',function(){var f=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF';document.head.appendChild(s);};if(window.requestIdleCallback)requestIdleCallback(f,{timeout:3000});else setTimeout(f,1000);});</script>
 </head>
 <body>
 <div class="splash" id="splash" role="presentation" aria-hidden="true">
       <div class="splash-logo"><span class="splash-K">K</span><span>o</span><span>h</span><span class="wm-i">ı</span><span>n</span><span>n</span></div>
       <p class="splash-sub">Illustrator</p>
       <div class="splash-bar"><i></i></div>
-      <p class="splash-skip">TAP TO SKIP</p>
+      <p class="splash-skip" role="status">Loading…</p>
     </div>
+<script>(function(){var el=document.getElementById('splash');if(!el)return;var done=false;var show=setTimeout(function(){if(!done)el.classList.add('show');},600);var hide=function(){done=true;clearTimeout(show);el.classList.remove('show');};if(document.readyState==='complete')hide();else window.addEventListener('load',hide);setTimeout(hide,8000);})();</script>
 <div class="viewport">
 
       <div class="site"><header class="s-head">
@@ -68,6 +69,6 @@
         </footer></div>
     
 </div>
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
