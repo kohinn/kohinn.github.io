@@ -3,13 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kohinn | Contact</title>
-<meta name="description" content="Kohinn へのご依頼ページ。料金・オプション・よくある質問とお問い合わせフォーム。" />
-<meta property="og:title" content="Kohinn | Contact" />
-<meta property="og:description" content="Kohinn へのご依頼ページ。料金・オプション・よくある質問とお問い合わせフォーム。" />
+<title>依頼・お問い合わせ | Kohinn（こひん）</title>
+<meta name="description" content="Kohinn（こひん）へのイラスト依頼。腰上イラスト5,000〜10,000円、全身イラスト10,000〜20,000円。料金・流れ・依頼フォーム。" />
+<link rel="canonical" href="https://studio.kohinn-art.workers.dev/contact_jp.html" />
+<meta property="og:title" content="依頼・お問い合わせ | Kohinn（こひん）" />
+<meta property="og:description" content="Kohinn（こひん）へのイラスト依頼。腰上イラスト5,000〜10,000円、全身イラスト10,000〜20,000円。料金・流れ・依頼フォーム。" />
 <meta property="og:type" content="website" />
+<meta property="og:url" content="https://studio.kohinn-art.workers.dev/contact_jp.html" />
 <meta property="og:image" content="https://studio.kohinn-art.workers.dev/img/og_image.jpg" />
-<link rel="alternate" hreflang="en" href="https://studio.kohinn-art.workers.dev/contact.html" /><link rel="alternate" hreflang="ja" href="https://studio.kohinn-art.workers.dev/contact_jp.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="alternate" hreflang="en" href="https://studio.kohinn-art.workers.dev/contact.html" />
+<link rel="alternate" hreflang="ja" href="https://studio.kohinn-art.workers.dev/contact_jp.html" />
+<link rel="alternate" hreflang="x-default" href="https://studio.kohinn-art.workers.dev/contact.html" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,19 +31,18 @@
       <p class="splash-skip">TAP TO SKIP</p>
     </div>
 <div class="viewport">
-
-      <div class="site">
+<div class="site">
         <header class="s-head">
           <div class="s-head-in">
             <a class="logo" href="index_jp.html" aria-label="Kohinn — Illustrator"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">イラストレーター</span></a>
             <div class="head-right">
-              <a href="about_jp.html" class="head-about">プロフィール</a>
               <a href="#form-contact" class="head-cta"><span class="cta-long">依頼・お問い合わせ</span><span class="cta-short">依頼する</span></a>
               <a class="lang-pill" href="contact.html" aria-label="View this page in English"><span class="lp-cur">JP</span><span class="lp-sep">|</span><span>EN</span></a>
-              <button type="button" class="burger" aria-expanded="false"><span class="bars"><i></i><i></i><i></i></span><span>メニュー</span></button>
+              <button type="button" class="burger" aria-expanded="false"><span class="bars"><i></i><i></i><i></i></span><span class="burger-label">メニュー</span></button>
             </div>
             <nav class="drawer">
-              <a class="d-link" href="index_jp.html"><span>イラスト</span><span class="arr">›</span></a>
+              <a class="d-link" href="index_jp.html"><span>ホーム</span><span class="arr">›</span></a>
+              <a class="d-link" href="gallery_jp.html"><span>Gallery</span><span class="arr">›</span></a>
               <a class="d-link" href="about_jp.html"><span>プロフィール</span><span class="arr">›</span></a>
               <a class="d-link on" href="contact_jp.html"><span>依頼・お問い合わせ</span><span class="arr">›</span></a>
               <div class="d-sep"></div>
@@ -57,278 +61,180 @@
           <div class="page-title">
             <span class="kicker">ご依頼</span>
             <h1>依頼・お問い合わせ</h1>
-            <p class="status-line"><span class="status-open">受付中</span><span>返信は2日以内</span><span>納期は2〜3週間</span><span>希望納期は相談可</span></p>
-            <p>質問・相談は X の DM、正式な依頼・見積もりは下のフォームへ。料金と条件はすべてこのページにまとめています。</p>
           </div>
+
+
+          <p class="status-line">
+            <span class="open">ご依頼受付中</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>返信は2日以内</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>納期2〜3週間</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>希望納期は相談可</span>
+          </p>
         </div>
 
-
-        <section class="sec">
+        <section class="sec contact-sec" id="c-pricing">
           <div class="wrap">
             <div class="sec-head">
-              <h2>料金</h2><span class="en">プラン</span>
-              <p>用途に合わせて選んでください。カードを選ぶと下のフォームに反映されます。</p>
+              <h2>料金（ざっくり目安）</h2><span class="en">目安</span>
+              <p>内容によって前後するので、だいたいの値段帯として見てください。詳細が決まっている方は、内容を添えて見積もり相談いただけると助かります。プランをタップするとフォームに反映されます。</p>
             </div>
-            <div class="purpose-grid">
-              <button type="button" class="plan pick purpose-card" data-plan="icon">
-                <span class="body">
-                  <h3>SNSアイコン・バストアップ</h3>
-                  <span class="price"><span class="usd">5,000円〜</span></span>
-                  <span class="purpose-desc">プロフィールアイコン、ヘッダー、個人利用に。収益化・商用利用は利用範囲に応じて見積もりします。</span>
+            <div class="plan-list">
+              <button type="button" class="plan-row pick" data-plan="small">
+                <span class="plan-size s" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#047857"><path d="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z"/><path d="M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z"/></svg></span>
+                <span class="plan-main">
+                  <span class="pc-name">腰上イラスト</span>
+                  <span class="pc-use">アイコン・バストアップ・腰上まで。顔・表情・上半身が中心。背景なし〜簡易背景。</span>
+                  <span class="pc-ex">例：SNSアイコン、顔アップのサムネ、告知用カット</span>
                   <span class="pick-state">タップで選択</span>
                 </span>
+                <span class="pc-price">5,000〜10,000円</span>
               </button>
-              <button type="button" class="plan pick purpose-card" data-plan="thumbnail">
-                <span class="body">
-                  <h3>配信・動画サムネ／告知用イラスト</h3>
-                  <span class="price"><span class="usd">8,000円〜</span></span>
-                  <span class="purpose-desc">サムネイルや告知に合わせた構図・切り取りで制作します。文字を入れる余白の相談も可能です。</span>
+              <button type="button" class="plan-row pick" data-plan="large">
+                <span class="plan-size l" aria-hidden="true"><!-- Bootstrap Icons "person-standing", MIT License --><svg viewBox="0 0 16 16" fill="#047857"><path d="M8 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M6 6.75v8.5a.75.75 0 0 0 1.5 0V10.5a.5.5 0 0 1 1 0v4.75a.75.75 0 0 0 1.5 0v-8.5a.25.25 0 1 1 .5 0v2.5a.75.75 0 0 0 1.5 0V6.5a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v2.75a.75.75 0 0 0 1.5 0v-2.5a.25.25 0 0 1 .5 0"/></svg></span>
+                <span class="plan-main">
+                  <span class="pc-name">全身イラスト</span>
+                  <span class="pc-use">全身まで描く。立ち絵、ポーズ・衣装全体を見せる一枚絵。背景なし〜簡易背景。</span>
+                  <span class="pc-ex">例：立ち絵、全身構図のサムネ・告知、記念絵</span>
                   <span class="pick-state">タップで選択</span>
                 </span>
-              </button>
-              <button type="button" class="plan pick purpose-card" data-plan="standing">
-                <span class="body">
-                  <h3>立ち絵・キャラクター全身</h3>
-                  <span class="price"><span class="usd">8,000円〜</span></span>
-                  <span class="purpose-desc">背景なし（単色・透過）で、キャラクター資料や立ち絵として使える形に。表情差分などはオプションです。</span>
-                  <span class="pick-state">タップで選択</span>
-                </span>
-              </button>
-              <button type="button" class="plan pick purpose-card" data-plan="fullbg">
-                <span class="body">
-                  <h3>背景つき一枚絵</h3>
-                  <span class="price"><span class="usd">15,000円〜</span></span>
-                  <span class="purpose-desc">部屋・風景などの背景まで描く、場面のある一枚絵です。</span>
-                  <span class="pick-state">タップで選択</span>
-                </span>
+                <span class="pc-price">10,000〜20,000円</span>
               </button>
             </div>
-            <p class="plan-note purpose-note">最終金額は用途・利用範囲（個人／収益化配信・動画／商用・グッズ）・人数・背景・納期によってお見積もりします。まずは用途を教えてください。</p>
+            <p class="quote-note"><span>サムネ・配信用・告知用など用途はどちらのプランでも対応できます。料金は用途ではなく、描く範囲（腰上か全身か）と描き込み量で決まります。衣装や装飾が複雑な場合、ポーズが難しい場合は見積もりで上乗せ分を先に提示します。</span><span class="ex">例）全身＋しっかりした背景 ＝ 全身イラスト＋背景オプションで 17,000円〜</span></p>
+            <div class="opt-wrap">
+              <div class="opt-head">
+                <h3>オプション目安</h3>
+                <p>追加分のだいたいの目安です。最終金額は必ず見積もりで確定します。</p>
+              </div>
+              <div class="opt-grid">
+                <div class="opt-row"><span>表情差分（1点）</span><b>＋1,500円〜</b></div>
+                <div class="opt-row"><span>小物・衣装アレンジ</span><b>＋1,000〜3,000円</b></div>
+                <div class="opt-row"><span>背景をしっかり描く</span><b>＋7,000円〜</b></div>
+                <div class="opt-row"><span>キャラクター追加（1人）</span><b>＋5,000円〜</b></div>
+                <div class="opt-row"><span>商用利用（配信・動画・グッズ）</span><b>＋3,000円〜</b></div>
+                <div class="opt-row"><span>特急対応</span><b>基本料金の＋30%〜</b></div>
+              </div>
+            </div>
           </div>
         </section>
 
-        
-
-        <section class="sec">
+        <section class="sec contact-sec" id="c-process">
           <div class="wrap">
-            <div class="sec-head"><h2>流れ</h2><span class="en">流れ</span></div>
-            <div class="flow flow-4">
-              <div class="step"><span class="num">1</span><h3>相談・見積もり</h3><p>DMかフォームで内容を送る。2日以内に料金と日程（目安2〜3週間）を返信。</p><span class="arr">›</span></div>
-              <div class="step hot"><span class="num">2</span><h3>お支払い</h3><p>PayPal請求書で前払いが基本。その他の方法はご相談ください。入金後に制作開始。</p><span class="arr">›</span></div>
-              <div class="step"><span class="num">3</span><h3>制作</h3><p>ラフ確認あり。軽微な修正は1〜2回無料。</p><span class="arr">›</span></div>
+            <div class="sec-head"><h2>流れ</h2><span class="en">FLOW</span></div>
+            <div class="flow four">
+              <div class="step"><span class="num">1</span><h3>相談・見積もり</h3><p>フォームで内容を送ると、2日以内に見積もりを返信します。</p><span class="arr">›</span></div>
+              <div class="step hot"><span class="num">2</span><h3>お支払い（前払い）</h3><p>PayPal請求書で前払いが基本。その他の方法はご相談ください。入金後に制作開始します。</p><span class="arr">›</span></div>
+              <div class="step"><span class="num">3</span><h3>制作</h3><p>ラフ確認あり。軽微な修正1〜2回無料。納期2〜3週間。</p><span class="arr">›</span></div>
               <div class="step"><span class="num">4</span><h3>納品</h3><p>完成ファイルを納品。投稿時のクレジット歓迎。</p></div>
             </div>
-            <p class="plan-note">基本的にはご依頼順に対応いたしますが、納期の関係で制作順が前後する場合があります。</p>
+            <p class="plan-note">内容が固まっていなくても大丈夫です。分かる範囲でフォームから送ってください。見積もり・日程・お支払いまで、フォーム経由で進みます。</p>
           </div>
         </section>
 
-        <section class="sec" id="form-contact">
+        <section class="sec contact-sec" id="form-contact">
           <div class="wrap">
             <div class="sec-head">
               <h2>依頼フォーム</h2><span class="en">フォーム</span>
-              <p>正式な依頼と見積もり用です。キャラクター資料（設定資料・画像URL）があると見積もりが早くなります。</p>
+              <p>正式な依頼と見積もり用です。プランが決まっていなくても「相談」で送れます。分かる範囲の記入で大丈夫です。</p>
             </div>
             <form class="form-card" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="1faf647c-2bcd-4228-893e-3fa7fe0c7e55"><input type="hidden" name="subject" value="Kohinnサイトからのお問い合わせ"><input type="hidden" name="redirect" value="https://studio.kohinn-art.workers.dev/thanks_jp">
               <span class="form-badge">フォーム — 依頼・見積もり</span>
               <div class="f-grid">
                 <div class="f-field">
-                  <label><span>お名前</span><small>ハンドルネーム可</small></label>
-                  <input type="text" placeholder="例：YourName" autocomplete="off" name="name" required>
+                  <label><span>プラン</span><small>必須</small></label>
+                  <select class="plan-select" name="plan" required>
+                    <option value="small">腰上イラスト（5,000〜10,000円）</option>
+                    <option value="large">全身イラスト（10,000〜20,000円）</option>
+                    <option value="consult" selected>相談（決まっていない）</option>
+                  </select>
+                </div>
+                <div class="f-field">
+                  <label><span>用途（何に使いますか）</span><small>必須</small></label>
+                  <input type="text" required placeholder="例：SNSアイコン、配信サムネ、立ち絵、記念絵など" name="purpose" autocomplete="off" />
+                </div>
+                <div class="f-field">
+                  <label><span>利用範囲</span><small>必須</small></label>
+                  <select name="use" required>
+                    <option value="個人利用">個人利用</option>
+                    <option value="収益化配信・動画">収益化配信・動画</option>
+                    <option value="商用・グッズ">商用・グッズ</option>
+                  </select>
                 </div>
                 <div class="f-field">
                   <label><span>メールアドレス</span><small>返信先</small></label>
-                  <input type="email" placeholder="例：you@example.com" autocomplete="email" name="email" required>
+                  <input type="email" name="email" required placeholder="例：you@example.com" autocomplete="off" />
                 </div>
-                <div class="f-field">
-                  <label>用途</label>
-                  <select class="plan-select" name="plan" required>
-                    <option value="icon">SNSアイコン・バストアップ（5,000円〜）</option>
-                    <option value="thumbnail">配信・動画サムネ／告知用イラスト（8,000円〜）</option>
-                    <option value="standing">立ち絵・キャラクター全身（8,000円〜）</option>
-                    <option value="fullbg">背景つき一枚絵（15,000円〜）</option>
-                    <option value="other">その他・未定</option>
-                  </select>
-                </div>
-                <div class="f-field">
-                  <label>利用範囲</label>
-                  <select name="use" required>
-                    <option>個人利用</option>
-                    <option>収益化配信・動画</option>
-                    <option>商用・グッズ</option>
-                    <option>その他・未定</option>
-                  </select>
-                </div>
-                <div class="f-field">
-                  <label><span>希望納期</span><small>なければ空欄でOK</small></label>
-                  <input type="text" placeholder="例：2027-01-15 / 特になし" autocomplete="off" name="deadline">
-                </div>
-
                 <div class="f-field full">
-                  <label><span>キャラクター資料</span><small>設定資料・画像URL</small></label>
-                  <input type="text" placeholder="資料のURL（なければ空欄でOK）" autocomplete="off" name="references">
+                  <label><span>希望納期</span><small>あれば</small></label>
+                  <input class="deadline-input" type="date" name="deadline" lang="ja" aria-label="希望納期" />
                 </div>
                 <div class="f-field full">
                   <label>描いてほしい内容</label>
-                  <textarea placeholder="ポーズ・表情・衣装・雰囲気など、分かる範囲で。決まっていない部分は空けて大丈夫です。" name="message"></textarea>
+                  <textarea name="message" required placeholder="ポーズ・表情・衣装・雰囲気など、分かる範囲で。決まっていない部分は空けて大丈夫です。"></textarea>
                 </div>
               </div>
               <div class="hp-field" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
               <button type="submit" class="btn btn-green">送信する</button>
             </form>
-            
-            <p class="plan-note">2日以内に返信がない場合、確認漏れの可能性があります。お手数ですが、XのDMにて直接ご連絡ください。</p>
+<p class="plan-note">2日以内に返信がない場合、確認漏れの可能性があります。お手数ですが、フォームから再度ご連絡ください。</p>
           </div>
         </section>
 
-        <section class="sec">
+        <section class="sec contact-sec" id="c-details">
           <div class="wrap">
             <div class="sec-head"><h2>詳細・条件</h2><span class="en">詳細</span><p>細かい条件を1か所にまとめました。必要なものだけ開いてください。</p></div>
             <div class="acc">
               <details>
-                <summary>料金・オプション</summary>
+                <summary>お支払い</summary>
                 <div class="acc-body">
                   <ul>
-                    <li>SNSアイコン・バストアップ 5,000円〜／配信・動画サムネ・告知用 8,000円〜／立ち絵・キャラクター全身 8,000円〜／背景つき一枚絵 15,000円〜</li>
-                    <li>最終金額は用途・利用範囲・人数・背景・納期によってお見積もりします</li>
-                    <li>商用利用（配信・動画・グッズ）は内容に応じて見積もり</li>
-                    <li>表情差分・小物・特急は見積もり時に合わせて提示</li>
-                    <li>デザインの複雑さで最終料金が変わる場合があります（必ず見積もりで先に確定します）</li>
-                  </ul>
-                </div>
-              </details>
-              <details>
-                <summary>修正</summary>
-                <div class="acc-body">
-                  <ul>
-                    <li>軽微な修正（色・細部）は1〜2回無料</li>
-                    <li>ポーズ・構図の変更はラフ段階が一番しやすいので、早めにお伝えください</li>
-                    <li>大きな描き直しは追加料金の場合があります</li>
-                  </ul>
-                </div>
-              </details>
-              <details>
-                <summary>お支払い・進み方</summary>
-                <div class="acc-body">
-                  <ul>
-                    <li>お支払いは PayPal（請求書）が基本です（前払い）。銀行振込や、つなぐ等の仲介サービス経由をご希望の場合は、ご相談いただければ検討します</li>
+                    <li>お支払いは PayPal（請求書）が基本です（前払い）。銀行振込や仲介サービス経由など、その他の方法はご相談ください。対応できる方法と手数料の扱いは、見積もり時に確認します</li>
                     <li>入金後に制作開始。納期は目安2〜3週間</li>
                     <li>返信は2日以内</li>
                   </ul>
                 </div>
               </details>
               <details>
-                <summary>オプション</summary>
-                <div class="acc-body">
-                  <div class="opt-table">
-              <div class="opt-row"><span>背景追加</span><b>＋7,000円〜</b></div>
-              <div class="opt-row"><span>商用利用（配信・動画・グッズ）</span><b>＋3,000円〜</b></div>
-              <div class="opt-row"><span>表情差分（1表情ごと）</span><b>＋1,500円〜</b></div>
-              <div class="opt-row"><span>キャラクター追加（1人ごと）</span><b>＋5,000円〜</b></div>
-              <div class="opt-row"><span>特急対応</span><b>基本料金の＋30%〜</b></div>
-            </div>
-                  <p style="margin-top:10px">オプションの料金目安です。最終金額は必ず見積もりで確定します。</p>
-                </div>
-              </details>
-              <details>
-                <summary>すべてのご依頼に含まれるもの</summary>
-                <div class="acc-body">
-                  <ul>
-                    <li>ラフ確認</li>
-                    <li>軽微な修正（色・細部）は1〜2回無料</li>
-                    <li>完成ファイルの納品</li>
-                  </ul>
-                </div>
-              </details>
-              <details>
                 <summary>ご利用範囲・商用利用</summary>
-                <div class="acc-body">
-                  <ul>
-                    <li>商用利用（配信・動画・グッズ）は内容に応じて見積もり</li>
-                    <li>フォームの「利用範囲」で選んでください。未定の場合はその旨をご記入ください</li>
-                  </ul>
-                </div>
+                <div class="acc-body"><p>商用利用（配信・動画・グッズ）は＋3,000円〜が目安です。フォームで利用範囲を選んでください。最終金額と、含まれる権利の範囲は見積もりで確定します。</p></div>
               </details>
               <details>
                 <summary>R-18のご依頼</summary>
-                <div class="acc-body"><p>R-18のご依頼もご相談ください。内容によってはお受けできない場合があります。</p></div>
+                <div class="acc-body"><p>R-18のご依頼も受け付けています。フォームでその旨をお知らせください。内容の範囲と料金は、制作前に見積もりで確定します。</p></div>
               </details>
               <details>
                 <summary>対応が難しい内容</summary>
-                <div class="acc-body"><p>内容によってはお受けできない場合があります。描けるかどうか分からない段階でも、XのDMで気軽にご相談ください。</p></div>
+                <div class="acc-body"><p>内容によっては対応が難しい場合があります（複雑な背景、人数が多い、納期が極端に短いなど）。お受けできない場合は返信でお伝えしますので、まずは気軽にご相談ください。</p></div>
               </details>
               <details>
                 <summary>注意事項</summary>
                 <div class="acc-body">
                   <ul>
-                    <li>2日以内に返信がない場合、確認漏れの可能性があります。お手数ですが、XのDMにて直接ご連絡ください</li>
-                    <li>基本的にはご依頼順に対応いたしますが、納期の関係で制作順が前後する場合があります</li>
+                    <li>2日以内に返信がない場合、確認漏れの可能性があります。お手数ですが、フォームから再度ご連絡ください。</li>
+                    <li>基本的にはご依頼順に対応いたしますが、納期の関係で制作順が前後する場合があります。</li>
                   </ul>
                 </div>
               </details>
-
               <details>
-                <summary>ファンアートの利用について</summary>
+                <summary>ファンアートの利用</summary>
                 <div class="acc-body"><p>ファンアートについて：描かせていただいたご本人様は、個人利用の範囲で自由にお使いいただけます。その他の方は個人利用のみ可能です。商用利用、素材としての使用、収益につながる利用は禁止します。商用利用をご希望の場合は事前にご相談ください。無断の商用利用が確認された場合は、利用料をご請求する場合があります。なお、権利元（所属事務所等）にガイドラインがある場合は、そちらが優先されます。</p></div>
               </details>
             </div>
 
-            <div class="skeb-note">
-              <div>
-                <h3>リクエスト形式のご依頼はこちら</h3>
-                <p>Skebは事前の打ち合わせなしで始まるリクエスト形式です。アイデアを送るとそのまま制作に入ります。上のフォームとは別窓口です。</p>
-              </div>
-              <a class="btn btn-ghost" href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skebでリクエストする →</a>
-            </div>
-
-            <div class="cta-band">
-              <div>
-                <h2>迷ったら、まずDMから</h2>
-                <p>「これ描ける？」が一番多い最初のメッセージで、それで全然大丈夫です。</p>
-              </div>
-              <div class="btn-row">
-                <a class="btn btn-line-w" href="https://x.com/V_Kohinn" target="_blank" rel="noopener">X の DM で聞く</a>
-                <a class="btn btn-green" href="#form-contact">フォームに戻る</a>
-              </div>
-            </div>
           </div>
         </section>
-
-        <section class="sec">
-          <div class="wrap">
-            <div class="sec-head"><h2>よくある質問</h2><span class="en">FAQ</span><p>お問い合わせの前に、よくいただく質問への回答をまとめました。</p></div>
-            <div class="acc">
-              <details>
-                <summary>初めての依頼でも大丈夫ですか？</summary>
-                <div class="acc-body"><p>大丈夫です。ご相談いただく方の多くが初めての依頼です。進め方が分からない場合は、まずXのDMで気軽に聞いてください。フォームも、分かる範囲の記入で大丈夫です。</p></div>
-              </details>
-              <details>
-                <summary>資料は何を用意すればいいですか？</summary>
-                <div class="acc-body"><p>キャラクターの設定資料や参考画像があると一番助かります（画像URLでもOKです）。ない場合は、髪型・衣装・色などの文章での説明でも大丈夫です。</p></div>
-              </details>
-              <details>
-                <summary>納期の目安はどれくらいですか？</summary>
-                <div class="acc-body"><p>制作開始（入金後）から2〜3週間が目安です。希望納期がある場合はフォームにご記入ください。スケジュールによっては特急対応も見積もりできます。</p></div>
-              </details>
-              <details>
-                <summary>修正は何回まで無料ですか？</summary>
-                <div class="acc-body"><p>軽微な修正（色・細部）は1〜2回まで無料です。ポーズや構図の変更はラフ確認の段階が一番しやすいので、早めにお伝えください。</p></div>
-              </details>
-              <details>
-                <summary>支払いのタイミングと方法は？</summary>
-                <div class="acc-body"><p>前払いで、PayPal（請求書）が基本です。銀行振込や、つなぐ等の仲介サービス経由をご希望の場合は、ご相談いただければ検討します。</p></div>
-              </details>
-              <details>
-                <summary>商用利用したい場合はどうすればいいですか？</summary>
-                <div class="acc-body"><p>配信・動画・グッズなどの商用利用も可能です。内容に応じて見積もりしますので、フォームの「使用目的」で選ぶか、本文にご記入ください。</p></div>
-              </details>
-            </div>
-          </div>
-        </section>
-        <a class="sticky-form-btn" href="#form-contact">依頼フォームへ</a>
-        
 
         <footer class="s-foot">
           <div class="wrap s-foot-in">
+            <span class="foot-nav">
+              <a href="index_jp.html">ホーム</a>
+              <a href="gallery_jp.html">Gallery</a>
+              <a href="about_jp.html">プロフィール</a>
+              <a href="contact_jp.html">依頼・お問い合わせ</a>
+            </span>
             <span class="foot-brand"><span class="wm"><span class="wm-bigK">K</span>oh<span class="wm-i">ı</span>nn</span><span class="logo-sub">イラストレーター</span></span><span class="copy">© 2026 Kohinn</span>
             <a class="foot-privacy" href="privacy_jp.html">プライバシーポリシー</a>
             <span class="rights">当サイトに掲載されているイラスト・文章等の著作物の無断転載・無断使用を禁止します。また、AI学習への利用も禁止します。</span>
@@ -340,12 +246,11 @@
               <a href="https://www.artstation.com/kohinn" target="_blank" rel="noopener">ArtStation</a>
               <a href="https://skeb.jp/@V_Kohinn" target="_blank" rel="noopener">Skeb</a>
             </span>
-            
           </div>
         </footer>
+        <div class="contact-sticky"><a href="#form-contact">依頼フォームへ</a></div>
       </div>
-    
 </div>
-<script src="script.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
