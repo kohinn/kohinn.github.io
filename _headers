@@ -1,0 +1,17 @@
+# Cloudflare Workers static assets cache rules.
+# Artwork files keep the same name when replaced, so keep the lifetime
+# moderate (7 days) and allow stale-while-revalidate instead of immutable.
+/thumbs/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/images/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/style.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/site.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/script.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/favicon.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

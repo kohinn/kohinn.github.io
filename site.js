@@ -109,7 +109,23 @@
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); im.click(); }
       });
       im.addEventListener('click', function () {
-        lbImg.src = im.getAttribute('data-full') || im.getAttribute('src');
+        var full = im.getAttribute('data-full') || im.getAttribute('src');
+        var mid = im.getAttribute('data-mid');
+        /* staged load: show the already-loaded tile (then mid-size) immediately,
+           swap in the multi-MB original only once it has finished loading */
+        lbImg.src = im.currentSrc || im.getAttribute('src');
+        var token = (lbImg.dataset.token = String(Date.now()) + Math.random());
+        var stage = function (url, next) {
+          if (!url) return;
+          var pre = new Image();
+          pre.onload = function () {
+            if (lbImg.dataset.token !== token || lb.hidden) return;
+            lbImg.src = url;
+            if (next) stage(next);
+          };
+          pre.src = url;
+        };
+        if (mid && mid !== full) stage(mid, full); else stage(full);
         lbImg.alt = im.getAttribute('alt') || '';
         var tile = im.closest('.m-item');
         var cap = tile ? tile.querySelector('figcaption') : null;
