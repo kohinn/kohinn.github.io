@@ -2703,3 +2703,11 @@ body.lb-open { overflow: hidden; }
   .footer .footer-privacy { margin-top: 22px; }
   .footer .footer-rights { margin-top: 18px; }
 }
+
+/* ---- Footer 2026-12-30b: true centering (work_detail pages). */
+.footer .footer-inner { align-items: center; text-align: center; }
+.footer .footer-nav,
+.footer .footer-follow,
+.footer .footer-logo { margin-left: auto; margin-right: auto; justify-content: center; text-align: center; }
+.footer .footer-nav a,
+.footer .footer-follow a { text-align: center; }
