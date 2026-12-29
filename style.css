@@ -956,3 +956,19 @@ html, body { margin: 0; padding: 0; }
   .site .s-foot .foot-privacy { margin-top: 22px; }
   .site .s-foot .rights { margin-top: 18px; }
 }
+
+/* ---- Footer 2026-12-30b: true centering. Explicit auto inline
+   margins + centered text on nav/SNS grids so the groups sit on the
+   viewport center line on mobile and desktop. English nav labels
+   (Top / Gallery / About / Commission) in both languages. */
+.site .s-foot-in { width: 100%; box-sizing: border-box; align-items: center; text-align: center; }
+.site .s-foot .foot-nav,
+.site .s-foot .ext,
+.site .s-foot .foot-brand { margin-left: auto; margin-right: auto; justify-content: center; text-align: center; }
+.site .s-foot .foot-nav a,
+.site .s-foot .ext a { text-align: center; }
+@container (max-width: 560px) {
+  .site .s-foot .foot-nav,
+  .site .s-foot .ext,
+  .site .s-foot .foot-brand { width: min(340px, 100%); }
+}
