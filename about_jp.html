@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
 <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" /></noscript>
-<link rel="preload" as="image" href="thumbs/original-serena-t.webp" imagesrcset="thumbs/original-serena-t.webp 720w, thumbs/original-serena-m.webp 1100w" imagesizes="(max-width: 640px) 150px, 380px" fetchpriority="high" />
+<link rel="preload" as="image" href="thumbs/original-serena-t.webp" imagesrcset="thumbs/original-serena-t.webp 720w, thumbs/original-serena-m.webp 1100w" imagesizes="(max-width: 640px) 340px, 460px" fetchpriority="high" />
 <link rel="stylesheet" href="style.css" />
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V286NXLCKF');window.addEventListener('load',function(){var f=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-V286NXLCKF';document.head.appendChild(s);};if(window.requestIdleCallback)requestIdleCallback(f,{timeout:3000});else setTimeout(f,1000);});</script>
 </head>
@@ -61,29 +61,22 @@
         </header>
 
         <section class="profile-sec">
-          <div class="wrap">
-            <div class="profile-grid">
-              <div class="profile-main">
-                <span class="kicker">プロフィール</span>
-                <h1 class="profile-name">Kohinn</h1>
-              <p class="profile-yomi">こひん</p>
-                <span class="role-badge">イラストレーター</span>
-                <p class="profile-tag">大人っぽくて、ちょっと色気のあるキャラクターイラストを描いています。</p>
-                <dl class="profile-rows">
-              <div class="profile-row"><dt>描くもの</dt><dd>VTuber・OC</dd></div>
-              <div class="profile-row"><dt>活動</dt><dd>2023年〜</dd></div>
-              <div class="profile-row"><dt>対応言語</dt><dd>日本語・English</dd></div>
-                </dl>
-              </div>
-              <div class="bio">
-              <p>アニメ・ゲーム・VTuberなどのファンアートとオリジナルキャラクターを中心に、キャラクターイラストを描いています。</p>
-              <p>塗りはすっきりしたアニメ塗りで、キャラクターの色がぱっと目に入る仕上がりを心がけています。</p>
-              </div>
-              <figure class="profile-ph">
-                <img src="thumbs/original-serena-m.webp" srcset="thumbs/original-serena-t.webp 720w, thumbs/original-serena-m.webp 1100w" sizes="(max-width: 640px) 150px, 380px" width="1100" height="1556" loading="eager" decoding="async" fetchpriority="high" alt="Kohinn のオリジナルキャラクター・セレナ" />
-                <figcaption>看板キャラクター「セレナ」</figcaption>
-              </figure>
+          <div class="profile-stage">
+            <img class="stage-ghost" src="thumbs/original-serena-m.webp" alt="" aria-hidden="true" />
+            <figure class="stage-ph">
+              <img src="thumbs/original-serena-m.webp" srcset="thumbs/original-serena-t.webp 720w, thumbs/original-serena-m.webp 1100w" sizes="(max-width: 640px) 340px, 460px" width="1100" height="1556" loading="eager" decoding="async" fetchpriority="high" alt="Kohinn のオリジナルキャラクター・セレナ" />
+            </figure>
+            <p class="stage-caption">看板キャラクター「セレナ」</p>
+            <div class="stage-name">
+              <p class="stage-role">イラストレーター</p>
+              <h1 class="stage-h1"><span class="stage-kana">こひん</span><span class="stage-latin">Kohinn</span></h1>
             </div>
+          </div>
+          <div class="wrap profile-text">
+            <p class="profile-tag">大人っぽくて、ちょっと色気のあるキャラクターイラストを描いています。</p>
+            <p>アニメ・ゲーム・VTuberなどのファンアートとオリジナルキャラクターを中心に、キャラクターイラストを描いています。</p>
+            <p>塗りはすっきりしたアニメ塗りで、キャラクターの色がぱっと目に入る仕上がりを心がけています。</p>
+            <p class="profile-data"><span><b>描くもの：</b>VTuber・OC</span><span><b>活動：</b>2023年〜</span><span><b>対応言語：</b>日本語・English</span></p>
           </div>
         </section>
 
