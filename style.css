@@ -793,9 +793,22 @@ html, body { margin: 0; padding: 0; }
 /* Desktop only: on wide stages the ghost sat at the far left edge, away
    from the main illustration, so the translucent double layer barely
    showed. Pull it in behind the main figure, larger, like mobile.
+   The whole composition (ghost, main figure, vertical name, caption,
+   role label) is also held to a centred 1020px group — the same width
+   as .wrap below — so on wide screens the name and caption stay near
+   the illustration instead of drifting to the far edges. The dotted
+   stage background stays full-bleed. The max() floors keep the
+   original edge insets at and below 1020px, so narrower desktop and
+   tablet widths render exactly as before.
    Mobile (@container max-width below) is untouched. */
 @container (min-width: 561px) {
   .aboutstage-ghost { left: calc(50% - 430px); top: -24px; height: 620px; opacity: .15; }
+  .site .aboutstage-vname { right: max(44px, calc(50% - 466px)); }
+  .aboutstage-vsub { right: max(118px, calc(50% - 392px)); }
+  .aboutstage-role { right: max(44px, calc(50% - 466px)); }
+  /* .site prefix needed: the base .aboutstage-cap rule sits after this
+     block and would otherwise override a lone-class left here. */
+  .site .aboutstage-cap { left: max(28px, calc(50% - 482px)); }
 }
 .aboutstage-cap { position: absolute; left: 28px; bottom: 30px; font-size: 11.5px; color: var(--sub); letter-spacing: .06em; background: rgba(255,255,255,.78); padding: 4px 10px; border-radius: 999px; }
 .aboutintro { padding-top: 52px; padding-bottom: 8px; }
