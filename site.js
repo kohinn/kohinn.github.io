@@ -136,39 +136,21 @@
     });
   }
 
-  /* Home illustration flow — slow auto-scroll, seamless loop.
-     Pauses while the visitor touches / hovers / wheels, resumes after 2.5s.
-     prefers-reduced-motion: no auto movement, manual horizontal scroll only.
-     Cards are not interactive: no enlarge on tap (viewing is on Gallery). */
+  /* Home illustration flow — CSS transform marquee, infinite loop.
+     JS only pauses it while the visitor touches / hovers / wheels,
+     resuming after 2.5s idle. prefers-reduced-motion is handled in CSS
+     (no animation, manual horizontal scroll). Cards are not interactive:
+     no enlarge on tap (viewing is on Gallery). */
   var homeflow = document.getElementById('homeflow');
   if (homeflow) {
-    var hfTrack = homeflow.querySelector('.homeflow-track');
-    var hfReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var hfPauseUntil = 0;
-    var hfPause = function () { hfPauseUntil = performance.now() + 2500; };
+    var hfTimer = null;
+    var hfPause = function () {
+      homeflow.classList.add('is-paused');
+      if (hfTimer) clearTimeout(hfTimer);
+      hfTimer = setTimeout(function () { homeflow.classList.remove('is-paused'); }, 2500);
+    };
     ['pointerdown', 'touchstart', 'wheel', 'mouseenter'].forEach(function (ev) {
       homeflow.addEventListener(ev, hfPause, { passive: true });
     });
-    if (!hfReduce && hfTrack) {
-      /* keep the position in a variable: adding sub-pixel steps straight to
-         scrollLeft gets truncated to whole pixels in some browsers */
-      var hfPos = homeflow.scrollLeft;
-      homeflow.addEventListener('scroll', function () {
-        if (Math.abs(homeflow.scrollLeft - hfPos) > 2) hfPos = homeflow.scrollLeft;
-      }, { passive: true });
-      var hfLast = performance.now();
-      var hfTick = function (now) {
-        var dt = Math.min((now - hfLast) / 1000, 0.1);
-        hfLast = now;
-        if (now > hfPauseUntil) {
-          hfPos += 26 * dt;
-          var half = (hfTrack.scrollWidth + 16) / 2; /* one set of 6 cards + the 16px gap after it */
-          if (half > 0 && hfPos >= half) hfPos -= half;
-          homeflow.scrollLeft = hfPos;
-        }
-        requestAnimationFrame(hfTick);
-      };
-      requestAnimationFrame(hfTick);
-    }
   }
 })();
