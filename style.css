@@ -822,3 +822,77 @@ html, body { margin: 0; padding: 0; }
   .aboutsec .link-list { grid-template-columns: 1fr; gap: 14px; }
   .aboutsec .cta-band { margin-top: 48px; }
 }
+
+/* ---- Contact 2026-12-29: whitespace revision (JP + EN, mobile + desktop).
+   Anime-official standard: large space above/below headings, generous
+   card inner padding, clear gaps between cards/sections, wide
+   line-height, nothing touching. Scoped to contact classes only
+   (.contact-top / .contact-sec) so other pages are untouched, and
+   .site-prefixed so margins beat the `.site h2, .site p { margin: 0 }`
+   reset above. Wording, prices, form fields and destination unchanged. */
+.site .contact-top .page-title { padding: 76px 0 0; }
+.site .contact-top .page-title h1 { margin: 20px 0 0; line-height: 1.4; }
+.site .contact-top .status-line { margin-top: 34px; padding: 20px 26px; gap: 10px 20px; line-height: 1.9; }
+.site .contact-sec { padding: 84px 0 12px; }
+.site .contact-sec:last-of-type { padding-bottom: 24px; }
+.site .contact-sec .sec-head { margin-bottom: 36px; gap: 14px 16px; }
+.site .contact-sec .sec-head h2 { line-height: 1.45; }
+.site .contact-sec .sec-head p { line-height: 2; }
+.site .contact-sec .plan-list { gap: 24px; }
+.site .contact-sec .plan-row { padding: 30px 34px; column-gap: 24px; }
+.site .contact-sec .plan-main { gap: 8px; }
+.site .contact-sec .pc-use { line-height: 1.95; }
+.site .contact-sec .pc-ex { line-height: 1.9; }
+.site .contact-sec .plan-row .pick-state { margin-top: 6px; line-height: 1.8; }
+.site .contact-sec .quote-note { margin-top: 28px; padding: 24px 28px; line-height: 2; }
+.site .contact-sec .quote-note .ex { margin-top: 12px; }
+.site .contact-sec .opt-wrap { margin-top: 56px; }
+.site .contact-sec .opt-head { margin-bottom: 20px; gap: 10px 16px; }
+.site .contact-sec .opt-head h3 { line-height: 1.45; }
+.site .contact-sec .opt-head p { line-height: 1.95; }
+.site .contact-sec .opt-grid { gap: 16px; margin-top: 0; }
+.site .contact-sec .opt-grid .opt-row { padding: 18px 22px; line-height: 1.8; }
+.site .contact-sec .flow .step { padding: 28px 26px; }
+.site .contact-sec .flow .num { margin-bottom: 16px; }
+.site .contact-sec .flow h3 { margin-bottom: 10px; line-height: 1.5; }
+.site .contact-sec .flow p { line-height: 1.95; }
+.site .contact-sec .plan-note { margin-top: 24px; line-height: 1.95; }
+.site .contact-sec .form-card { padding: 40px 42px; }
+.site .contact-sec .form-badge { margin-bottom: 26px; }
+.site .contact-sec .f-grid { gap: 26px 24px; }
+.site .contact-sec .f-field { gap: 10px; }
+.site .contact-sec .f-field label { line-height: 1.7; }
+.site .contact-sec .f-field input,
+.site .contact-sec .f-field select,
+.site .contact-sec .f-field textarea { padding: 14px 16px; line-height: 1.6; }
+.site .contact-sec .f-field textarea { min-height: 120px; }
+.site .contact-sec .form-card .btn { margin-top: 30px; }
+.site .contact-sec .acc summary { padding: 24px 28px; min-height: 60px; line-height: 1.7; }
+.site .contact-sec .acc .acc-body { padding: 4px 28px 28px; line-height: 2; }
+.site .contact-sec .acc .acc-body li + li { margin-top: 10px; }
+@container (max-width: 560px) {
+  .site .contact-top .page-title { padding: 56px 0 0; }
+  .site .contact-top .page-title h1 { margin-top: 16px; }
+  .site .contact-top .status-line { margin-top: 26px; padding: 16px 18px; gap: 10px 14px; }
+  .site .contact-sec { padding: 60px 0 8px; }
+  .site .contact-sec:last-of-type { padding-bottom: 16px; }
+  .site .contact-sec .sec-head { margin-bottom: 28px; gap: 10px 12px; }
+  .site .contact-sec .plan-list { gap: 20px; }
+  .site .contact-sec .plan-row { padding: 24px 22px; column-gap: 16px; row-gap: 10px; }
+  .site .contact-sec .plan-main { gap: 7px; }
+  .site .contact-sec .quote-note { margin-top: 24px; padding: 20px 22px; }
+  .site .contact-sec .opt-wrap { margin-top: 48px; }
+  .site .contact-sec .opt-head { margin-bottom: 18px; }
+  .site .contact-sec .opt-grid { gap: 12px; }
+  .site .contact-sec .opt-grid .opt-row { padding: 16px 18px; }
+  .site .contact-sec .flow .step { padding: 22px 20px; column-gap: 14px; row-gap: 8px; }
+  .site .contact-sec .flow .num { margin-bottom: 0; }
+  .site .contact-sec .flow h3 { margin-bottom: 6px; }
+  .site .contact-sec .plan-note { margin-top: 20px; }
+  .site .contact-sec .form-card { padding: 28px 22px; }
+  .site .contact-sec .form-badge { margin-bottom: 22px; }
+  .site .contact-sec .f-grid { gap: 22px; }
+  .site .contact-sec .form-card .btn { margin-top: 26px; }
+  .site .contact-sec .acc summary { padding: 20px 22px; min-height: 56px; }
+  .site .contact-sec .acc .acc-body { padding: 2px 22px 24px; }
+}
