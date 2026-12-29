@@ -735,7 +735,7 @@ html, body { margin: 0; padding: 0; }
 .homeflow::-webkit-scrollbar { display: none; }
 .homeflow-track { display: flex; gap: 16px; width: max-content; }
 .homeflow-card { flex: 0 0 auto; width: 230px; height: 360px; margin: 0; border-radius: 16px; overflow: hidden; background: var(--soft); box-shadow: 0 6px 18px rgba(36,51,61,.14); }
-.homeflow-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+.homeflow-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; cursor: default; }
 /* Spacing scale follows anime official sites (Mahouka / Lycoris Recoil):
    heading with large breathing room, generous card padding, date split
    from the body by a thin divider, wide gaps, line-height ~2.
