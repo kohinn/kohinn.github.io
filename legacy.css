@@ -2657,3 +2657,49 @@ body.lb-open { overflow: hidden; }
   .avail-calendar { padding: 1rem .8rem 1.2rem; }
   .cal-day { font-size: .88rem; }
 }
+
+/* ---- Footer 2026-12-30: same tidy grouping as style.css footer
+   (work_detail pages). Nav first, then SNS, thin dividers between
+   groups, smaller muted secondary text, logo + copyright at bottom
+   center. Links, labels and URLs unchanged; no new text. */
+.footer { padding: 56px 24px 52px; }
+.footer .footer-inner {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0; max-width: 760px; margin: 0 auto; padding: 0; text-align: center;
+}
+.footer .footer-nav {
+  order: 1; display: flex; flex-wrap: nowrap; justify-content: center; align-items: center;
+  gap: 8px 38px; width: min(640px, 100%);
+  padding-bottom: 30px; border-bottom: 1px solid #d9e8eb;
+}
+.footer .footer-nav a { font-size: 13px; font-weight: 600; color: #24333d; padding: 6px 2px; white-space: nowrap; }
+.footer .footer-nav a:not(:last-child)::after { content: none; }
+.footer .footer-follow {
+  order: 2; display: flex; flex-wrap: nowrap; justify-content: center; align-items: center;
+  gap: 8px 34px; margin-top: 24px;
+}
+.footer .footer-follow a { font-size: 12.5px; font-weight: 500; color: #54656f; padding: 6px 2px; white-space: nowrap; }
+.footer .footer-logo {
+  order: 3; width: min(640px, 100%); margin: 30px 0 0; padding-top: 36px;
+  border-top: 1px solid #d9e8eb; text-align: center;
+}
+.footer .footer-logo .wordmark { align-items: center; font-size: 20px; }
+.footer .footer-privacy { order: 4; margin: 24px 0 0; }
+.footer .footer-privacy a { font-size: 11.5px; font-weight: 500; color: #54656f; }
+.footer .footer-copy { order: 5; margin: 8px 0 0; font-size: 11.5px; color: #8b9aa3; }
+.footer .footer-rights { order: 6; margin: 20px auto 0; font-size: 10.5px; line-height: 1.9; max-width: 560px; color: #a3b0b6; }
+@media (max-width: 768px) {
+  .footer { padding: 48px 20px 44px; }
+  .footer .footer-nav {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 10px;
+    width: min(360px, 100%); padding-bottom: 28px;
+  }
+  .footer .footer-nav a { text-align: center; padding: 7px 2px; white-space: normal; }
+  .footer .footer-follow {
+    flex-wrap: wrap; gap: 8px 10px; width: min(340px, 100%); margin-top: 22px;
+  }
+  .footer .footer-follow a { flex: 0 0 30%; text-align: center; padding: 7px 2px; }
+  .footer .footer-logo { width: min(360px, 100%); margin-top: 28px; padding-top: 34px; }
+  .footer .footer-privacy { margin-top: 22px; }
+  .footer .footer-rights { margin-top: 18px; }
+}
