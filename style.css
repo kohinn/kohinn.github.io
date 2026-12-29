@@ -732,16 +732,15 @@ html, body { margin: 0; padding: 0; }
 .hometag-text { font-size: 24px; font-weight: 900; line-height: 2; letter-spacing: .02em; }
 .homeflow-sec { padding: 6px 0 12px; }
 .homeflow { overflow: hidden; padding: 6px 28px 32px; }
-.homeflow-track { display: flex; gap: 16px; width: max-content; animation: homeflow-marquee 56.8s linear infinite; will-change: transform; }
-.homeflow.is-paused .homeflow-track { animation-play-state: paused; }
+.homeflow-track { display: flex; gap: 16px; width: max-content; animation: homeflow-marquee 56.8s linear infinite; will-change: transform; pointer-events: none; }
 @keyframes homeflow-marquee { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 8px)); } }
 @media (prefers-reduced-motion: reduce) {
   .homeflow { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .homeflow::-webkit-scrollbar { display: none; }
-  .homeflow-track { animation: none; }
+  .homeflow-track { animation: none; pointer-events: auto; }
 }
 .homeflow-card { flex: 0 0 auto; width: 230px; height: 360px; margin: 0; border-radius: 16px; overflow: hidden; background: var(--soft); box-shadow: 0 6px 18px rgba(36,51,61,.14); }
-.homeflow-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; cursor: default; }
+.homeflow-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; cursor: default; pointer-events: none; -webkit-user-drag: none; user-select: none; }
 /* Spacing scale follows anime official sites (Mahouka / Lycoris Recoil):
    heading with large breathing room, generous card padding, date split
    from the body by a thin divider, wide gaps, line-height ~2.
