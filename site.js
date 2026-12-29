@@ -139,25 +139,16 @@
   /* Home illustration flow — slow auto-scroll, seamless loop.
      Pauses while the visitor touches / hovers / wheels, resumes after 2.5s.
      prefers-reduced-motion: no auto movement, manual horizontal scroll only.
-     A swipe must not turn into a lightbox tap on release. */
+     Cards are not interactive: no enlarge on tap (viewing is on Gallery). */
   var homeflow = document.getElementById('homeflow');
   if (homeflow) {
     var hfTrack = homeflow.querySelector('.homeflow-track');
     var hfReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var hfPauseUntil = 0;
-    var hfDownX = null, hfMoved = false;
     var hfPause = function () { hfPauseUntil = performance.now() + 2500; };
     ['pointerdown', 'touchstart', 'wheel', 'mouseenter'].forEach(function (ev) {
       homeflow.addEventListener(ev, hfPause, { passive: true });
     });
-    homeflow.addEventListener('pointerdown', function (e) { hfDownX = e.clientX; hfMoved = false; }, { passive: true });
-    homeflow.addEventListener('pointermove', function (e) {
-      if (hfDownX !== null && Math.abs(e.clientX - hfDownX) > 8) hfMoved = true;
-    }, { passive: true });
-    homeflow.addEventListener('click', function (e) {
-      if (hfMoved) { e.preventDefault(); e.stopPropagation(); hfMoved = false; }
-      hfDownX = null;
-    }, true);
     if (!hfReduce && hfTrack) {
       /* keep the position in a variable: adding sub-pixel steps straight to
          scrollLeft gets truncated to whole pixels in some browsers */
@@ -171,7 +162,7 @@
         hfLast = now;
         if (now > hfPauseUntil) {
           hfPos += 26 * dt;
-          var half = (hfTrack.scrollWidth + 12) / 2; /* one set of 6 cards + gaps */
+          var half = (hfTrack.scrollWidth + 16) / 2; /* one set of 6 cards + the 16px gap after it */
           if (half > 0 && hfPos >= half) hfPos -= half;
           homeflow.scrollLeft = hfPos;
         }
