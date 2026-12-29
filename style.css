@@ -763,19 +763,55 @@ html, body { margin: 0; padding: 0; }
   100% { opacity: 0; transform: scale(1.09); }
 }
 
-/* marquee strip of existing artwork */
-.marquee { margin-top: 40px; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--soft); padding: 10px 0; }
-.marquee-track { display: flex; width: max-content; animation: marqueeMove 46s linear infinite; will-change: transform; }
-.marquee-set { display: flex; gap: 10px; padding-right: 10px; }
-.marquee-set img { width: 132px; height: 132px; object-fit: cover; object-position: center 18%; border-radius: 8px; flex: none; }
-@keyframes marqueeMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-/* NEWS */
+/* home artwork flow: one horizontal row, slow auto-scroll (JS-driven
+   scrollLeft so swipe/hover/focus can pause it; scrollable without JS) */
+.flow-sec { padding: 30px 0 6px; }
+.flow {
+  overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+}
+.flow::-webkit-scrollbar { display: none; }
+.flow-track { display: flex; width: max-content; }
+.flow-set { display: flex; gap: 16px; padding-right: 16px; }
+.flow-card {
+  flex: none; margin: 0; width: 340px; height: 520px;
+  border-radius: 16px; overflow: hidden; background: var(--soft);
+  box-shadow: 0 14px 34px rgba(23,66,84,.14);
+}
+.flow-card img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 12%;
+  cursor: zoom-in; -webkit-user-drag: none; user-select: none;
+}
+.flow-card img:focus-visible { outline: 3px solid var(--teal); outline-offset: -3px; }
+.flow-sec .fan-note { margin-top: 24px; }
+/* NEWS: one card per item */
 .news-sec { padding: 44px 0 4px; }
-.news-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.news-list li { display: flex; gap: 20px; align-items: baseline; padding: 14px 6px; border-bottom: 1px solid var(--line); }
-.news-list time { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 13.5px; letter-spacing: .06em; color: var(--green-deep); white-space: nowrap; }
-.news-list a { color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 500; line-height: 1.75; }
+.news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.news-list li {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px 22px 18px; box-shadow: 0 10px 26px rgba(23,66,84,.08);
+  position: relative; overflow: hidden;
+}
+.news-list li::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
+  background: var(--grad);
+}
+.news-list li:nth-child(odd) { transform: rotate(-.5deg); }
+.news-list li:nth-child(even) { transform: rotate(.45deg); }
+.news-list li:hover { transform: rotate(0); }
+.news-list li { transition: transform .25s ease; }
+.news-list time {
+  display: inline-block; font-family: "Zen Kaku Gothic New", sans-serif;
+  font-weight: 900; font-size: 14px; letter-spacing: .07em; color: var(--green-deep);
+  background: var(--pale); border: 1px solid var(--pale-line); border-radius: 999px;
+  padding: 3px 12px; margin-bottom: 10px;
+}
+.news-list a {
+  display: block; color: var(--ink); text-decoration: none;
+  font-size: 15.5px; font-weight: 700; line-height: 1.75;
+}
 .news-list a:hover { color: var(--green-deep); text-decoration: underline; text-underline-offset: 3px; }
 
 /* Guideline OK/NG */
@@ -809,7 +845,7 @@ html, body { margin: 0; padding: 0; }
 @media (prefers-reduced-motion: reduce) {
   .hero-art .ha { animation: none; }
   .hero-art .ha1 { opacity: 1; }
-  .marquee-track { animation: none; }
+  .news-list li { transform: none; transition: none; }
   .reveal-init { opacity: 1; transform: none; transition: none; }
 }
 
@@ -819,10 +855,12 @@ html, body { margin: 0; padding: 0; }
   .page-hero { padding: 30px 0 22px; }
   .v35-hero .home-hero-in { grid-template-columns: 1fr; gap: 22px; }
   .hero-art { height: 230px; }
-  .marquee-set img { width: 96px; height: 96px; }
+  .flow-sec { padding-top: 22px; }
+  .flow-card { width: 300px; height: 460px; }
+  .flow-set { gap: 12px; padding-right: 12px; }
   .news-sec { padding: 32px 0 2px; }
-  .news-list li { flex-direction: column; gap: 2px; padding: 12px 2px; }
-  .news-list a { font-size: 13.5px; }
+  .news-list li { padding: 16px 18px 14px; }
+  .news-list a { font-size: 14.5px; }
   .guide-sec { padding: 26px 0 2px; }
   .okng { grid-template-columns: 1fr; gap: 12px; }
   .okng-col { padding: 16px 17px; }

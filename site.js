@@ -127,7 +127,7 @@
         };
         if (mid && mid !== full) stage(mid, full); else stage(full);
         lbImg.alt = im.getAttribute('alt') || '';
-        var tile = im.closest('.m-item');
+        var tile = im.closest('.m-item, .flow-card');
         var cap = tile ? tile.querySelector('figcaption') : null;
         lbCap.textContent = cap ? cap.textContent : '';
         lbCap.style.display = lbCap.textContent ? '' : 'none';
@@ -151,4 +151,67 @@
     });
   }, { threshold: 0.05 });
   els.forEach(function (el) { el.classList.add('reveal-init'); io.observe(el); });
+})();
+
+/* v35: home artwork flow — slow auto-scroll via scrollLeft so manual
+   swipe, hover and keyboard focus can pause it without fighting a
+   CSS transform. The track holds two identical sets; wrapping by one
+   set width makes the loop seamless. Reduced motion: no auto move,
+   the row stays manually scrollable. */
+(function () {
+  'use strict';
+  var flow = document.getElementById('art-flow');
+  if (!flow) return;
+  var set = flow.querySelector('.flow-set');
+  if (!set) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var SPEED = 26; /* px per second */
+  var paused = false, resumeTimer = null, visible = true;
+  var pos = flow.scrollLeft; /* float accumulator: scrollLeft alone truncates sub-pixel steps */
+  var last = null, downX = null, downScroll = 0, suppressClick = false;
+
+  function setWidth() { return set.offsetWidth; }
+  function pause() { paused = true; last = null; }
+  function scheduleResume(ms) {
+    clearTimeout(resumeTimer);
+    resumeTimer = setTimeout(function () { pos = flow.scrollLeft; paused = false; last = null; }, ms || 2500);
+  }
+  flow.addEventListener('mouseenter', pause);
+  flow.addEventListener('mouseleave', function () { scheduleResume(400); });
+  flow.addEventListener('focusin', pause);
+  flow.addEventListener('focusout', function () { scheduleResume(400); });
+  flow.addEventListener('pointerdown', function (e) {
+    pause(); downX = e.clientX; downScroll = flow.scrollLeft;
+  });
+  window.addEventListener('pointerup', function () {
+    if (downX !== null && Math.abs(flow.scrollLeft - downScroll) > 8) suppressClick = true;
+    downX = null; scheduleResume(2500);
+  });
+  flow.addEventListener('touchstart', pause, { passive: true });
+  flow.addEventListener('touchend', function () { scheduleResume(2500); }, { passive: true });
+  flow.addEventListener('wheel', function () { pause(); scheduleResume(2500); }, { passive: true });
+  /* a swipe that scrolled the row should not also open the lightbox */
+  flow.addEventListener('click', function (e) {
+    if (suppressClick) { suppressClick = false; e.stopPropagation(); e.preventDefault(); }
+  }, true);
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      visible = entries[0].isIntersecting; last = null;
+    }, { threshold: 0.05 }).observe(flow);
+  }
+
+  function tick(now) {
+    requestAnimationFrame(tick);
+    if (paused || !visible || document.hidden) { last = null; return; }
+    if (last === null) { last = now; return; }
+    var dt = Math.min(now - last, 100) / 1000;
+    last = now;
+    pos += SPEED * dt;
+    var w = setWidth();
+    if (w > 0 && pos >= w) pos -= w;
+    flow.scrollLeft = pos;
+  }
+  requestAnimationFrame(tick);
 })();
