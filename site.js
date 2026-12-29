@@ -136,21 +136,9 @@
     });
   }
 
-  /* Home illustration flow — CSS transform marquee, infinite loop.
-     JS only pauses it while the visitor touches / hovers / wheels,
-     resuming after 2.5s idle. prefers-reduced-motion is handled in CSS
-     (no animation, manual horizontal scroll). Cards are not interactive:
-     no enlarge on tap (viewing is on Gallery). */
-  var homeflow = document.getElementById('homeflow');
-  if (homeflow) {
-    var hfTimer = null;
-    var hfPause = function () {
-      homeflow.classList.add('is-paused');
-      if (hfTimer) clearTimeout(hfTimer);
-      hfTimer = setTimeout(function () { homeflow.classList.remove('is-paused'); }, 2500);
-    };
-    ['pointerdown', 'touchstart', 'wheel', 'mouseenter'].forEach(function (ev) {
-      homeflow.addEventListener(ev, hfPause, { passive: true });
-    });
-  }
+  /* Home illustration flow is a pure CSS transform marquee (see style.css):
+     it never pauses on touch / hover / wheel, so the loop always keeps
+     moving. prefers-reduced-motion is handled in CSS (no animation,
+     manual horizontal scroll). Cards are not interactive: no enlarge
+     on tap (viewing is on Gallery). */
 })();
