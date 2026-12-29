@@ -786,33 +786,27 @@ html, body { margin: 0; padding: 0; }
 }
 .flow-card img:focus-visible { outline: 3px solid var(--teal); outline-offset: -3px; }
 .flow-sec .fan-note { margin-top: 24px; }
-/* NEWS: one card per item */
+/* NEWS: one dark card per item, big day number (pattern E) */
 .news-sec { padding: 44px 0 4px; }
-.news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.news-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .news-list li {
-  background: #fff; border: 1px solid var(--line); border-radius: 16px;
-  padding: 20px 22px 18px; box-shadow: 0 10px 26px rgba(23,66,84,.08);
-  position: relative; overflow: hidden;
+  background: linear-gradient(120deg, #0e3b3f 0%, #0f5a63 55%, #116a7a 100%);
+  border-radius: 16px; box-shadow: 0 12px 28px rgba(14,59,63,.22);
+  transition: transform .25s ease, box-shadow .25s ease;
 }
-.news-list li::before {
-  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
-  background: var(--grad);
-}
-.news-list li:nth-child(odd) { transform: rotate(-.5deg); }
-.news-list li:nth-child(even) { transform: rotate(.45deg); }
-.news-list li:hover { transform: rotate(0); }
-.news-list li { transition: transform .25s ease; }
-.news-list time {
-  display: inline-block; font-family: "Zen Kaku Gothic New", sans-serif;
-  font-weight: 900; font-size: 14px; letter-spacing: .07em; color: var(--green-deep);
-  background: var(--pale); border: 1px solid var(--pale-line); border-radius: 999px;
-  padding: 3px 12px; margin-bottom: 10px;
-}
+.news-list li:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(14,59,63,.28); }
 .news-list a {
-  display: block; color: var(--ink); text-decoration: none;
-  font-size: 15.5px; font-weight: 700; line-height: 1.75;
+  display: flex; align-items: center; gap: 20px;
+  padding: 18px 24px; color: #fff; text-decoration: none;
 }
-.news-list a:hover { color: var(--green-deep); text-decoration: underline; text-underline-offset: 3px; }
+.news-list time {
+  flex: none; display: flex; flex-direction: column; align-items: center;
+  line-height: 1.15; font-family: "Zen Kaku Gothic New", sans-serif;
+}
+.news-ym { font-size: 11px; font-weight: 700; letter-spacing: .14em; opacity: .75; }
+.news-day { font-size: 36px; font-weight: 900; }
+.news-text { font-size: 15.5px; font-weight: 700; line-height: 1.75; }
+.news-list a:hover .news-text { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Guideline OK/NG */
 .guide-sec { padding: 36px 0 4px; }
@@ -859,10 +853,71 @@ html, body { margin: 0; padding: 0; }
   .flow-card { width: 300px; height: 460px; }
   .flow-set { gap: 12px; padding-right: 12px; }
   .news-sec { padding: 32px 0 2px; }
-  .news-list li { padding: 16px 18px 14px; }
-  .news-list a { font-size: 14.5px; }
+  .news-list a { padding: 15px 18px; gap: 15px; }
+  .news-day { font-size: 30px; }
+  .news-text { font-size: 14.5px; }
   .guide-sec { padding: 26px 0 2px; }
   .okng { grid-template-columns: 1fr; gap: 12px; }
   .okng-col { padding: 16px 17px; }
   .drawer a.d-link .d-en { font-size: 15px; }
+}
+
+/* ---- About re-layout: who Kohinn is (profile) / record / links / CTA,
+   each kept as its own section ---- */
+.profile-sec { padding: 46px 0 10px; background: linear-gradient(180deg, #f0faf5 0%, #ffffff 82%); }
+.profile-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 20px 48px;
+  grid-template-areas: "main ph" "bio ph"; align-items: start;
+}
+.profile-main { grid-area: main; }
+.profile-grid .bio { grid-area: bio; }
+.profile-ph { grid-area: ph; }
+.profile-name { font-size: 56px; font-weight: 900; letter-spacing: .02em; line-height: 1.05; margin-top: 12px; }
+.profile-yomi { color: var(--sub); font-size: 13.5px; letter-spacing: .32em; margin-top: 6px; }
+.role-badge {
+  display: inline-block; margin-top: 16px; background: var(--grad-btn); color: #fff;
+  font-weight: 800; font-size: 12px; letter-spacing: .1em; border-radius: 999px; padding: 6px 15px;
+}
+.profile-tag { font-size: 16.5px; font-weight: 700; line-height: 1.85; margin-top: 18px; max-width: 30em; }
+.profile-rows { margin: 24px 0 0; border-top: 1px solid var(--line); }
+.profile-row { display: flex; gap: 18px; padding: 11px 2px; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.7; }
+.profile-row dt { flex: none; width: 92px; font-weight: 800; color: var(--green-deep); font-size: 12.5px; letter-spacing: .06em; padding-top: 2px; }
+.profile-row dd { margin: 0; color: var(--ink); }
+.profile-grid .bio p { font-size: 14.5px; color: var(--sub); line-height: 1.95; margin-bottom: 12px; }
+.profile-grid .bio p:last-child { margin-bottom: 0; }
+.profile-ph { margin: 0; position: relative; }
+.profile-ph::after { content: ""; position: absolute; right: -10px; bottom: 26px; width: 46px; height: 46px; border-right: 3px solid var(--teal); border-bottom: 3px solid var(--teal); border-bottom-right-radius: 10px; }
+.profile-ph img { width: 100%; height: 540px; object-fit: cover; object-position: center 6%; border-radius: 16px; box-shadow: 0 18px 40px rgba(23,66,84,.16); }
+.profile-ph figcaption { text-align: center; font-size: 12px; color: var(--sub); margin-top: 10px; }
+.record-row {
+  display: flex; align-items: center; gap: 20px;
+  border: 1px solid var(--line); border-radius: 12px; padding: 16px 22px; background: #fff;
+}
+.record-year { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 900; font-size: 20px; color: var(--green-deep); }
+.record-text { font-size: 14.5px; font-weight: 700; }
+.link-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.link-chip {
+  display: flex; align-items: center; gap: 11px; text-decoration: none; background: #fff;
+  border: 1px solid var(--line); border-radius: 999px; padding: 7px 19px 7px 7px;
+}
+.link-chip:hover { border-color: var(--pale-line); background: var(--pale); }
+.link-chip .link-ic { width: 38px; height: 38px; }
+.link-chip .link-ic svg { width: 19px; height: 19px; }
+.link-chip-body { display: flex; flex-direction: column; line-height: 1.3; }
+.link-chip b { font-size: 14px; }
+.link-chip small { font-size: 10.5px; color: var(--faint); font-weight: 700; letter-spacing: .08em; }
+.cta-sec { padding-top: 36px; }
+.cta-sec .cta-band { margin-top: 0; }
+@container (max-width: 560px) {
+  .profile-sec { padding: 32px 0 4px; }
+  .profile-grid { grid-template-columns: minmax(0, 1fr) 150px; gap: 16px 18px; grid-template-areas: "main ph" "bio bio"; }
+  .profile-name { font-size: 38px; margin-top: 9px; }
+  .role-badge { margin-top: 12px; }
+  .profile-tag { font-size: 14.5px; margin-top: 14px; }
+  .profile-rows { margin-top: 18px; }
+  .profile-row { gap: 10px; font-size: 13px; padding: 9px 2px; }
+  .profile-row dt { width: 78px; }
+  .profile-ph img { height: 302px; border-radius: 12px; }
+  .profile-ph::after { width: 30px; height: 30px; right: -5px; }
+  .record-row { padding: 14px 18px; gap: 16px; }
 }
