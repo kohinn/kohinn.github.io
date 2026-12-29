@@ -781,9 +781,9 @@ html, body { margin: 0; padding: 0; }
   background: radial-gradient(circle, rgba(16,185,129,.16) 1.5px, transparent 1.6px) 0 0 / 22px 22px,
               linear-gradient(180deg, #eefaf5 0%, #ffffff 92%); }
 .aboutstage-ghost { position: absolute; left: -90px; top: 6px; height: 580px; width: auto; opacity: .15; }
-.aboutstage-main { position: absolute; left: 50%; transform: translateX(-62%); top: 28px; height: 520px; width: auto; border-radius: 20px;
-  -webkit-mask-image: linear-gradient(180deg, #000 76%, transparent 98%);
-          mask-image: linear-gradient(180deg, #000 76%, transparent 98%); }
+.aboutstage-main { position: absolute; left: 50%; transform: translateX(-62%); top: 28px; height: 520px; width: auto;
+  -webkit-mask-image: linear-gradient(180deg, #000 84%, transparent 99%);
+          mask-image: linear-gradient(180deg, #000 84%, transparent 99%); }
 .site .aboutstage-vname { position: absolute; right: 44px; top: 52px; writing-mode: vertical-rl;
   font-size: 52px; font-weight: 900; letter-spacing: .16em; line-height: 1.25; color: #123c38; margin: 0; }
 .aboutstage-vsub { position: absolute; right: 118px; top: 60px; writing-mode: vertical-rl;
@@ -804,7 +804,7 @@ html, body { margin: 0; padding: 0; }
 @container (max-width: 560px) {
   .aboutstage { height: 520px; }
   .aboutstage-ghost { left: -110px; height: 540px; }
-  .aboutstage-main { transform: translateX(-64%); top: 24px; height: 445px; border-radius: 16px; }
+  .aboutstage-main { transform: translateX(-64%); top: 24px; height: 445px; }
   .site .aboutstage-vname { right: 24px; top: 44px; font-size: 44px; }
   .aboutstage-vsub { right: 88px; top: 52px; }
   .aboutstage-role { right: 24px; bottom: 28px; }
