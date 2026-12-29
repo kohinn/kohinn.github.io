@@ -736,24 +736,32 @@ html, body { margin: 0; padding: 0; }
 .homeflow-track { display: flex; gap: 16px; width: max-content; }
 .homeflow-card { flex: 0 0 auto; width: 230px; height: 360px; margin: 0; border-radius: 16px; overflow: hidden; background: var(--soft); box-shadow: 0 6px 18px rgba(36,51,61,.14); }
 .homeflow-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
-.homenews { padding: 44px 0 48px; }
-.homenews-h { font-size: 22px; font-weight: 900; margin: 6px 0 20px; }
-.homenews-list { display: flex; flex-direction: column; gap: 16px; }
-.homenews-item { background: #fff; border: 1px solid var(--pale-line); border-radius: 14px; padding: 20px 22px; box-shadow: 0 3px 10px rgba(36,51,61,.05); }
-.homenews-date { font-size: 11px; font-weight: 800; letter-spacing: .14em; color: var(--green-deep); margin-bottom: 7px; }
-.homenews-text { font-size: 14.5px; font-weight: 700; line-height: 1.9; }
-.homecta { margin-top: 40px; margin-bottom: 8px; background: var(--wash); border: 1px solid var(--line); border-radius: 16px; padding: 32px 24px; text-align: center; }
-.homecta-h { font-size: 16px; font-weight: 900; margin-bottom: 18px; }
+/* Spacing scale follows anime official sites (Mahouka / Lycoris Recoil):
+   heading with large breathing room, generous card padding, date split
+   from the body by a thin divider, wide gaps, line-height ~2.
+   .site prefixes are required: ".site h2/p { margin: 0 }" (lines 29-30)
+   outranks lone class selectors and had zeroed these margins, so the
+   heading touched the first NEWS card. */
+.homenews { padding: 56px 0 56px; }
+.site .homenews-h { font-size: 24px; font-weight: 900; margin: 12px 0 40px; }
+.homenews-list { display: flex; flex-direction: column; gap: 28px; }
+.homenews-item { background: #fff; border: 1px solid var(--pale-line); border-radius: 14px; padding: 32px 36px; box-shadow: 0 3px 10px rgba(36,51,61,.05); }
+.site .homenews-date { font-size: 11px; font-weight: 800; letter-spacing: .14em; color: var(--green-deep); padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--pale-line); }
+.homenews-text { font-size: 14.5px; font-weight: 700; line-height: 2; }
+.homecta { margin-top: 44px; margin-bottom: 8px; background: var(--wash); border: 1px solid var(--line); border-radius: 16px; padding: 32px 24px; text-align: center; }
+.site .homecta-h { font-size: 16px; font-weight: 900; margin-bottom: 18px; }
 @container (max-width: 560px) {
   .hometag { padding: 52px 0 44px; }
   .hometag .wrap { padding-left: 44px; padding-right: 20px; }
   .hometag .wrap::before { left: 20px; top: 2px; bottom: 2px; }
   .hometag-text { font-size: 18px; line-height: 2; }
   .homeflow { padding: 6px 20px 28px; }
-  .homenews { padding: 36px 0 40px; }
+  .homenews { padding: 44px 0 48px; }
   .homenews .wrap { padding-left: 20px; padding-right: 20px; }
-  .homenews-h { margin-bottom: 18px; }
-  .homenews-item { padding: 18px 20px; }
+  .site .homenews-h { margin-bottom: 36px; }
+  .homenews-list { gap: 24px; }
+  .homenews-item { padding: 26px 24px; }
+  .site .homenews-date { padding-bottom: 10px; margin-bottom: 14px; }
   .homenews-text { font-size: 14px; }
-  .homecta { margin-top: 36px; padding: 28px 20px; }
+  .homecta { margin-top: 40px; padding: 28px 20px; }
 }
