@@ -1008,7 +1008,7 @@ html, body { margin: 0; padding: 0; }
 .homehero { padding: 68px 0 52px; text-align: center; }
 .site .homehero-small { font-size: 13px; font-weight: 800; letter-spacing: .28em; color: var(--sub); margin: 0; }
 .site .homehero-name { font-size: clamp(56px, 10vw, 84px); font-weight: 900; line-height: 1.1; letter-spacing: .01em; margin: 10px 0 0; }
-.homehero-k { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.homehero-name .wm { font-size: inherit; }
 .homehero-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 22px 0 0; padding: 0; }
 .homehero-chips li { font-size: 13px; font-weight: 800; color: var(--green-deep); background: var(--pale); border: 1px solid var(--pale-line); border-radius: 999px; padding: 7px 14px; }
 @container (max-width: 560px) {
