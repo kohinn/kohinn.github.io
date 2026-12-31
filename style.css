@@ -74,17 +74,17 @@
 .s-head.open .burger .bars i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 .drawer {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  position: absolute; top: 0; left: 0; width: 100%; height: 100dvh; z-index: 60; overflow-y: auto;
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100vw; height: 100dvh; z-index: 60; overflow-y: auto;
   background: linear-gradient(180deg, #f4fbf8 0%, #ffffff 55%);
   padding: 26px 24px 30px; box-sizing: border-box;
   opacity: 0; visibility: hidden; pointer-events: none;
-  clip-path: circle(0% at calc(100% - 50px) 29px);
+  clip-path: circle(0% at calc(50% + 460px) 29px);
   transition: clip-path .45s ease, opacity .3s ease, visibility 0s linear .45s;
 }
 .drawer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }
 .s-head.open .drawer {
   opacity: 1; visibility: visible; pointer-events: auto;
-  clip-path: circle(150% at calc(100% - 50px) 29px);
+  clip-path: circle(150% at calc(50% + 460px) 29px);
   transition: clip-path .45s ease, opacity .3s ease;
 }
 .drawer .d-logo { display: flex; flex-direction: column; align-items: center; gap: .12em; font-size: 30px; margin-bottom: 30px; }
@@ -531,6 +531,10 @@
 .contact-sticky.away { opacity: 0; pointer-events: none; transform: translateY(12px); }
 
 /* ---------- site mobile layout (narrow frame) — compact, overview-first ---------- */
+@container (max-width: 1020px) {
+  .drawer { clip-path: circle(0% at calc(100% - 50px) 29px); }
+  .s-head.open .drawer { clip-path: circle(150% at calc(100% - 50px) 29px); }
+}
 @container (max-width: 560px) {
   .site { font-size: 14px; }
   .wrap { padding: 0 16px; }
