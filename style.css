@@ -86,6 +86,8 @@
 }
 .drawer a.d-ext:hover { background: var(--soft); color: var(--ink); }
 .drawer a.d-ext .arr { margin-left: auto; color: var(--faint); }
+.drawer .d-ic { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--wash); border: 1px solid var(--line); }
+.drawer .d-ic svg { width: 16px; height: 16px; display: block; }
 
 /* hero — light gradient wash, no dark blocks */
 .hero { background: var(--wash); color: var(--ink); padding: 54px 0 50px; position: relative; overflow: hidden; }
@@ -992,3 +994,12 @@ html, body { margin: 0; padding: 0; }
   .site .m-item { grid-column: auto; grid-row: auto; padding: 0; }
   .site .m-item.m-wide { grid-column: 1 / -1; }
 }
+
+
+/* Footer SNS 2026-12-31: icon-only row. Official brand icons in
+   40px circles, one horizontal row on desktop and mobile;
+   names remain as aria-label / title. */
+.site .s-foot .ext { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 10px; width: auto; }
+.site .s-foot .ext a { flex: none; width: 40px; height: 40px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 1px solid var(--line); }
+.site .s-foot .ext a:hover { background: var(--pale); }
+.site .s-foot .ext a svg { width: 20px; height: 20px; display: block; }
