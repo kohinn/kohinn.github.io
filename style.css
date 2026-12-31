@@ -39,8 +39,9 @@
 }
 .s-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
 .s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; box-sizing: border-box; width: 100%; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
-.logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 0; }
-.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .16em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
+.logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: center; gap: 4px; padding: 7px 0; }
+.logo .wm { font-size: 26px; }
+.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .34em; text-indent: .34em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
 /* Original wordmark: standard sans letterforms, tuned tracking,
    and the dot of the "i" replaced by a green-to-blue gradient disc. */
 .wm { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .09em; line-height: 1; white-space: nowrap; display: inline-flex; align-items: baseline; }
@@ -1008,8 +1009,8 @@ html, body { margin: 0; padding: 0; }
 
 /* ---- Home 2026-12-31: name hero (D案). Name as the title, categories as chips. ---- */
 .homehero { padding: 68px 0 52px; text-align: center; }
-.site .homehero-small { font-size: 13px; font-weight: 800; letter-spacing: .28em; color: var(--sub); margin: 14px 0 0; }
-.site .homehero-name { font-size: clamp(56px, 10vw, 84px); font-weight: 900; line-height: 1.1; letter-spacing: .01em; margin: 0; }
+.site .homehero-small { font-size: 11px; font-weight: 700; letter-spacing: .42em; text-indent: .42em; color: #7d8f98; margin: 16px 0 0; text-transform: uppercase; }
+.site .homehero-name { font-size: clamp(64px, 12vw, 96px); font-weight: 900; line-height: 1.1; letter-spacing: .01em; margin: 0; }
 .homehero-name .wm { font-size: inherit; }
 .homehero-k { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .homehero-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 22px 0 0; padding: 0; }
