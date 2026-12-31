@@ -1007,7 +1007,7 @@ html, body { margin: 0; padding: 0; }
 
 /* ---- Home 2026-12-31: name hero (D案). Name as the title, categories as chips. ---- */
 .homehero { padding: 68px 0 52px; text-align: center; }
-.site .homehero-small { font-size: 13px; font-weight: 800; letter-spacing: .34em; color: #a9b8bd; margin: 14px 0 0; text-transform: uppercase; }
+.site .homehero-small { font-size: 13px; font-weight: 800; letter-spacing: .28em; color: var(--sub); margin: 14px 0 0; }
 .site .homehero-name { font-size: clamp(56px, 10vw, 84px); font-weight: 900; line-height: 1.1; letter-spacing: .01em; margin: 0; }
 .homehero-name .wm { font-size: inherit; }
 .homehero-k { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
