@@ -38,7 +38,7 @@
   background: rgba(255,255,255,.96); backdrop-filter: blur(8px);
 }
 .s-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
-.s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; box-sizing: border-box; width: 100%; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
+.s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 82px 0 28px; box-sizing: border-box; width: 100%; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
 .logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: center; gap: .12em; padding: 7px 0; font-size: 26px; }
 .logo .wm { font-size: 1em; }
 .logo .logo-sub { font-size: .11em; }
@@ -64,7 +64,7 @@
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font: inherit;
   background: #fff; border: 1px solid var(--line); border-radius: 50%; padding: 0;
   width: 44px; height: 44px; min-height: 44px; flex: none;
-  color: var(--ink); position: relative; z-index: 70;
+  color: var(--ink); position: absolute; top: 7px; right: 28px; z-index: 70;
 }
 .burger-label { display: none; }
 .burger .bars { display: inline-flex; flex-direction: column; gap: 4px; }
@@ -78,13 +78,13 @@
   background: linear-gradient(180deg, #f4fbf8 0%, #ffffff 55%);
   padding: 26px 24px 30px; box-sizing: border-box;
   opacity: 0; visibility: hidden; pointer-events: none;
-  clip-path: circle(0% at calc(100% - 40px) 36px);
+  clip-path: circle(0% at calc(100% - 50px) 29px);
   transition: clip-path .45s ease, opacity .3s ease, visibility 0s linear .45s;
 }
 .drawer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); }
 .s-head.open .drawer {
   opacity: 1; visibility: visible; pointer-events: auto;
-  clip-path: circle(150% at calc(100% - 40px) 36px);
+  clip-path: circle(150% at calc(100% - 50px) 29px);
   transition: clip-path .45s ease, opacity .3s ease;
 }
 .drawer .d-logo { display: flex; flex-direction: column; align-items: center; gap: .12em; font-size: 30px; margin-bottom: 30px; }
@@ -534,7 +534,8 @@
 @container (max-width: 560px) {
   .site { font-size: 14px; }
   .wrap { padding: 0 16px; }
-  .s-head-in { padding: 0 16px; min-height: 50px; gap: 8px; }
+  .s-head-in { padding: 0 66px 0 16px; min-height: 50px; gap: 8px; }
+  .burger { top: 5px; right: 16px; }
   .wm { font-size: 18px; }
   .logo { font-size: 22px; }
   .head-cta { padding: 8px 13px; font-size: 11.5px; }
