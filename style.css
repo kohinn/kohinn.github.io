@@ -39,20 +39,20 @@
 }
 .s-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
 .s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; box-sizing: border-box; width: 100%; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
-.logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: center; gap: .18em; padding: 7px 0; font-size: 26px; }
+.logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: center; gap: .12em; padding: 7px 0; font-size: 26px; }
 .logo .wm { font-size: 1em; }
-.logo .logo-sub { font-size: .26em; }
-.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .34em; text-indent: .34em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
+.logo .logo-sub { font-size: .11em; }
+.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .30em; text-indent: .30em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
 /* Original wordmark: standard sans letterforms, tuned tracking,
    and the dot of the "i" replaced by a green-to-blue gradient disc. */
 .wm { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .09em; line-height: 1; white-space: nowrap; display: inline-flex; align-items: baseline; }
-.wm-i { position: relative; display: inline-block; width: .30em; height: .54em; margin-right: .09em; }
-.wm-i::before { content: ""; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: .175em; height: 100%; border-radius: .02em; background: var(--ink, #24333d); }
-.wm-i::after { content: ""; position: absolute; left: 50%; top: -.30em; transform: translateX(-50%); width: .17em; height: .17em; border-radius: 50%; background: linear-gradient(120deg, #10b981 0%, #0ea5a5 52%, #38bdf8 100%); }
+.wm-i { position: relative; display: inline-block; width: .26em; height: .52em; margin-right: .09em; }
+.wm-i::before { content: ""; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: .125em; height: 100%; border-radius: .01em; background: var(--ink, #24333d); }
+.wm-i::after { content: ""; position: absolute; left: 50%; top: -.28em; transform: translateX(-50%); width: .15em; height: .15em; border-radius: 50%; background: linear-gradient(120deg, #10b981 0%, #0ea5a5 52%, #38bdf8 100%); }
 .wm-bigK, .splash-logo .splash-K { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.foot-brand { display: inline-flex; flex-direction: column; align-items: center; gap: .18em; font-size: 21px; }
+.foot-brand { display: inline-flex; flex-direction: column; align-items: center; gap: .12em; font-size: 21px; }
 .foot-brand .wm { font-size: 1em; }
-.foot-brand .logo-sub { font-size: .26em; letter-spacing: .34em; text-indent: .34em; color: #a9b8bd; }
+.foot-brand .logo-sub { font-size: .11em; letter-spacing: .30em; text-indent: .30em; color: #a9b8bd; }
 .s-foot .wm { font-size: 15px; }
 .head-right { margin-left: auto; display: flex; align-items: center; gap: 10px; flex: none; }
 .head-cta {
@@ -1012,7 +1012,7 @@ html, body { margin: 0; padding: 0; }
 
 /* ---- Home 2026-12-31: name hero (D案). Name as the title, categories as chips. ---- */
 .homehero { padding: 68px 0 52px; text-align: center; }
-.site .homehero-small { font-size: clamp(17px, 3.12vw, 25px); font-weight: 700; letter-spacing: .34em; text-indent: .34em; color: #a9b8bd; margin: .18em 0 0; text-transform: uppercase; }
+.site .homehero-small { font-size: clamp(7px, 1.32vw, 11px); font-weight: 700; letter-spacing: .30em; text-indent: .30em; color: #a9b8bd; margin: clamp(8px, 1.44vw, 12px) 0 0; text-transform: uppercase; }
 .site .homehero-name { font-size: clamp(64px, 12vw, 96px); font-weight: 900; line-height: 1.1; letter-spacing: .01em; margin: 0; }
 .homehero-name .wm { font-size: inherit; }
 .homehero-k { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -1020,5 +1020,5 @@ html, body { margin: 0; padding: 0; }
 .homehero-chips li { font-size: 13px; font-weight: 800; color: var(--green-deep); background: var(--pale); border: 1px solid var(--pale-line); border-radius: 999px; padding: 7px 14px; }
 @container (max-width: 560px) {
   .homehero { padding: 52px 0 44px; }
-  .site .homehero-small { letter-spacing: .34em; }
+  .site .homehero-small { letter-spacing: .30em; }
 }
