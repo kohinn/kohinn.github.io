@@ -40,7 +40,7 @@
 .s-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--grad); }
 .s-head-in { display: flex; align-items: center; gap: 14px; padding: 0 28px; box-sizing: border-box; width: 100%; max-width: 1020px; margin: 0 auto; min-height: 58px; position: relative; }
 .logo { text-decoration: none; color: var(--ink); display: inline-flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 0; }
-.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .34em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
+.logo-sub { font-size: 7px; font-weight: 700; letter-spacing: .16em; color: #a9b8bd; line-height: 1; white-space: nowrap; text-transform: uppercase; }
 /* Original wordmark: standard sans letterforms, tuned tracking,
    and the dot of the "i" replaced by a green-to-blue gradient disc. */
 .wm { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .09em; line-height: 1; white-space: nowrap; display: inline-flex; align-items: baseline; }
