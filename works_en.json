@@ -1,5 +1,20 @@
 [
   {
+    "id": "femme-soule",
+    "title": "\"Femme Soule\" Fan Art",
+    "image": "images/femme-soule.webp",
+    "thumb": "thumbs/femme-soule-t.webp",
+    "medium": "thumbs/femme-soule-m.webp",
+    "large": "thumbs/femme-soule-l.webp",
+    "w": 1600,
+    "h": 2262,
+    "date": "2026-12",
+    "series": "fanart",
+    "description": "",
+    "tools": "CLIP STUDIO PAINT PRO",
+    "release": "Dec 2026"
+  },
+  {
     "id": "Zentreya6",
     "title": "ENVTuber<br>\"Zentreya\" Fan Art",
     "image": "images/zentreya-xmas.webp",
