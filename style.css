@@ -19,7 +19,7 @@
   --grad: linear-gradient(120deg, #10b981 0%, #0ea5a5 52%, #38bdf8 100%);
   --grad-btn: linear-gradient(120deg, #059669 0%, #0891b2 100%);
   --wash: linear-gradient(135deg, #e7f8f0 0%, #e2f5f6 55%, #e1f1fd 100%);
-  background: #fff; color: var(--ink);
+  background: #fff; color: var(--ink); overflow-x: clip;
   font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
   font-size: 15px; line-height: 1.7;
   animation: siteIn .3s ease;
