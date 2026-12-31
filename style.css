@@ -44,8 +44,9 @@
 /* Original wordmark: standard sans letterforms, tuned tracking,
    and the dot of the "i" replaced by a green-to-blue gradient disc. */
 .wm { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .09em; line-height: 1; white-space: nowrap; display: inline-flex; align-items: baseline; }
-.wm-i { position: relative; display: inline-block; }
-.wm-i::after { content: ""; position: absolute; left: calc(50% - .045em); top: .03em; transform: translateX(-50%); width: .17em; height: .17em; border-radius: 50%; background: linear-gradient(120deg, #10b981 0%, #0ea5a5 52%, #38bdf8 100%); }
+.wm-i { position: relative; display: inline-block; width: .30em; height: .54em; margin-right: .09em; color: transparent; }
+.wm-i::before { content: ""; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: .175em; height: 100%; border-radius: .02em; background: var(--ink, #24333d); }
+.wm-i::after { content: ""; position: absolute; left: 50%; top: -.30em; transform: translateX(-50%); width: .17em; height: .17em; border-radius: 50%; background: linear-gradient(120deg, #10b981 0%, #0ea5a5 52%, #38bdf8 100%); }
 .wm-bigK, .splash-logo .splash-K { background: linear-gradient(120deg, #10b981, #0ea5a5 52%, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .foot-brand { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; }
 .foot-brand .logo-sub { font-size: 6px; letter-spacing: .3em; color: #a9b8bd; }
