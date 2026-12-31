@@ -86,6 +86,8 @@
 }
 .drawer a.d-ext:hover { background: var(--soft); color: var(--ink); }
 .drawer a.d-ext .arr { margin-left: auto; color: var(--faint); }
+.drawer .d-ic { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--wash); border: 1px solid var(--line); }
+.drawer .d-ic svg { width: 16px; height: 16px; display: block; }
 
 /* hero — light gradient wash, no dark blocks */
 .hero { background: var(--wash); color: var(--ink); padding: 54px 0 50px; position: relative; overflow: hidden; }
